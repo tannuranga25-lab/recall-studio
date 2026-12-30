@@ -1,4 +1,4 @@
-import { ModelFields } from "./Learning.jsx";
+=import { ModelFields } from "./Learning.jsx";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import {
   LayoutDashboard,
@@ -50,7 +50,7 @@ export function Header({
     ? verified
       ? "API connected"
       : "Keys configured"
-    : "Offline free mode";
+    : "Add API key";
   return (
     <header className="topbar">
       <div className="nav-inner">
@@ -320,7 +320,7 @@ export function KeysDialog({ keys, save, close, managed, models }) {
     {
       id: "gemini",
       label: "Google Gemini",
-      detail: "Recommended · AI grading & coaching",
+      detail: "Recommended · Primary AI grading & coaching",
       href: "https://aistudio.google.com/apikey",
       stepsTitle: "How to get a Gemini API key (Google AI Studio)",
       steps: [
@@ -329,7 +329,7 @@ export function KeysDialog({ keys, save, close, managed, models }) {
         "Open “API keys” / “Get API key” from the menu (if not already there).",
         "Click “Create API key”. If asked for a project, choose “Create API key in new project”.",
         "Click the Copy icon next to the new key.",
-        "Come back here, paste it in the Google Gemini box above, and click “Save keys”.",
+        "Come back here, paste it in the Google Gemini box above, and click “Save & connect”.",
       ],
     },
     {
@@ -344,7 +344,7 @@ export function KeysDialog({ keys, save, close, managed, models }) {
         "Open “API Keys” from the console menu (if not already there).",
         "Click “Create API Key”, type a name like “Recall Studio”, and click Submit.",
         "Copy the key right away — Groq shows it only once.",
-        "Come back here, paste it in the Groq box above, and click “Save keys”.",
+        "Come back here, paste it in the Groq box above, and click “Save & connect”.",
       ],
     },
   ];
@@ -357,10 +357,10 @@ export function KeysDialog({ keys, save, close, managed, models }) {
         </div>
       </div>
       <div className="modal-main">
-        <h2>Your API keys</h2>
+        <h2>Connect AI to get started</h2>
         <p className="muted modal-lede">
-          Start free with local grading, or connect a provider for AI feedback
-          on your explanations.
+          Add a free <strong>Google Gemini</strong> or <strong>Groq</strong> key
+          for real semantic grading, Hinglish coaching, and viva questions.
         </p>
 
         <div
@@ -371,11 +371,13 @@ export function KeysDialog({ keys, save, close, managed, models }) {
             padding: "4px 10px",
             borderRadius: "999px",
             marginBottom: "14px",
-            background: hasSavedKey ? "#e6f4ea" : "#f1f3f5",
-            color: hasSavedKey ? "#137333" : "#495057",
+            background: hasSavedKey ? "#e6f4ea" : "#fff4e5",
+            color: hasSavedKey ? "#137333" : "#9a5b00",
           }}
         >
-          {hasSavedKey ? "Connected" : "Using local offline grading"}
+          {hasSavedKey
+            ? "AI provider connected"
+            : "API key required for AI feedback"}
         </div>
 
         {providers.map(({ id, label, detail, href, stepsTitle, steps }) => (
@@ -455,6 +457,7 @@ export function KeysDialog({ keys, save, close, managed, models }) {
             type="button"
             disabled={checking}
             className="button white"
+            style={{ fontSize: "12px", opacity: 0.78 }}
             onClick={async () => {
               setChecking(true);
               try {
@@ -464,7 +467,9 @@ export function KeysDialog({ keys, save, close, managed, models }) {
               }
             }}
           >
-            {hasSavedKey ? "Switch to offline" : "Continue offline"}
+            {hasSavedKey
+              ? "Switch to offline mode"
+              : "Skip for now (basic offline)"}
           </button>
           <button
             type="button"
@@ -472,7 +477,8 @@ export function KeysDialog({ keys, save, close, managed, models }) {
             disabled={checking || !hasDraftKey}
             onClick={apply}
           >
-            {checking ? <LoaderCircle className="spin" /> : <Check />}Save keys
+            {checking ? <LoaderCircle className="spin" /> : <Check />}Save &amp;
+            connect
           </button>
         </div>
       </div>

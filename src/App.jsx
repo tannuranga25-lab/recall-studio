@@ -112,7 +112,14 @@ export default function App() {
         if (config.managed) return;
         const initial = loadKeys();
         const providers = Object.keys(initial).filter((k) => initial[k]);
-        if (!providers.length) return;
+        if (!providers.length) {
+          let skipped = false;
+          try {
+            skipped = sessionStorage.getItem("recall_keys_prompt_seen") === "1";
+          } catch {}
+          if (!skipped) setDialog((d) => d || "keys");
+          return;
+        }
         const results = await Promise.allSettled(
           providers.map((k) => checkKey(k, initial[k])),
         );
@@ -193,6 +200,11 @@ export default function App() {
     setVerified(!!providers.length && !failed.length);
     setKeys(next);
     const stored = storage.write("keys", next);
+    if (!providers.length) {
+      try {
+        sessionStorage.setItem("recall_keys_prompt_seen", "1");
+      } catch {}
+    }
     closeDialog();
     notify(
       [
@@ -583,7 +595,12 @@ export default function App() {
           managed={deployment.managed}
           keys={personalKeys}
           save={saveKeys}
-          close={closeDialog}
+          close={() => {
+            try {
+              sessionStorage.setItem("recall_keys_prompt_seen", "1");
+            } catch {}
+            closeDialog();
+          }}
         />
       )}
       {dialog === "dashboard" && (
