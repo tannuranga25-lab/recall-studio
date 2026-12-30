@@ -280,16 +280,28 @@ export function Dialog({ title, drawer, close, children, locked = false }) {
 }
 export function KeysDialog({ keys, save, close, managed, models }) {
   const [chosen, setChosen] = useState(models);
-  const [draft, setDraft] = useState(keys),
-    [show, setShow] = useState({}),
-    [checking, setChecking] = useState(false);
+  const [draft, setDraft] = useState({
+    groq: keys?.groq || "",
+    gemini: keys?.gemini || "",
+  });
+  const [show, setShow] = useState({});
+  const [checking, setChecking] = useState(false);
+
+  const hasSavedKey = Boolean(keys?.gemini || keys?.groq);
+  const hasDraftKey = Boolean(draft.gemini.trim() || draft.groq.trim());
+
   async function apply() {
     setChecking(true);
-    await save(
-      { groq: draft.groq.trim(), gemini: draft.gemini.trim() },
-      chosen,
-    );
+    try {
+      await save(
+        { groq: draft.groq.trim(), gemini: draft.gemini.trim() },
+        chosen,
+      );
+    } finally {
+      setChecking(false);
+    }
   }
+
   if (managed)
     return (
       <Dialog title="Provider settings" close={close}>
@@ -303,6 +315,34 @@ export function KeysDialog({ keys, save, close, managed, models }) {
         </div>
       </Dialog>
     );
+
+  const providers = [
+    {
+      id: "gemini",
+      label: "Google Gemini",
+      detail: "Recommended · AI grading & coaching",
+      href: "https://aistudio.google.com/apikey",
+      stepsTitle: "How to get a free Gemini key (3 steps)",
+      steps: [
+        "Click “Get key” and sign in with your Google account.",
+        "Click “Create API key” (accept the prompt if asked).",
+        "Copy the key and paste it above.",
+      ],
+    },
+    {
+      id: "groq",
+      label: "Groq",
+      detail: "Optional · Fast voice transcription & backup grading",
+      href: "https://console.groq.com/keys",
+      stepsTitle: "How to get a free Groq key (3 steps)",
+      steps: [
+        "Click “Get key” and sign in with Google or email.",
+        "Open “API Keys” and click “Create API Key”.",
+        "Copy the key and paste it above.",
+      ],
+    },
+  ];
+
   return (
     <Dialog title="API Keys" close={close} locked={checking}>
       <div className="modal-banner">
@@ -316,23 +356,40 @@ export function KeysDialog({ keys, save, close, managed, models }) {
           Start free with local grading, or connect a provider for AI feedback
           on your explanations.
         </p>
-        {[
-          [
-            "groq",
-            "Groq",
-            "Whisper transcription & optional grading",
-            "https://console.groq.com/keys",
-          ],
-          [
-            "gemini",
-            "Google Gemini",
-            "Preferred AI grader",
-            "https://aistudio.google.com/apikey",
-          ],
-        ].map(([id, label, detail, href]) => (
+
+        <div
+          style={{
+            display: "inline-block",
+            fontSize: "12px",
+            fontWeight: 600,
+            padding: "4px 10px",
+            borderRadius: "999px",
+            marginBottom: "14px",
+            background: hasSavedKey ? "#e6f4ea" : "#f1f3f5",
+            color: hasSavedKey ? "#137333" : "#495057",
+          }}
+        >
+          {hasSavedKey ? "Connected" : "Using local offline grading"}
+        </div>
+
+        {providers.map(({ id, label, detail, href, stepsTitle, steps }) => (
           <div className="key-field" key={id}>
             <div className="field-top">
-              <label htmlFor={"key-" + id}>{label}</label>
+              <label htmlFor={"key-" + id}>
+                {label}{" "}
+                {keys?.[id] && (
+                  <span
+                    style={{
+                      fontSize: "11px",
+                      fontWeight: 600,
+                      color: "#137333",
+                      marginLeft: "6px",
+                    }}
+                  >
+                    • Connected
+                  </span>
+                )}
+              </label>
               <a href={href} target="_blank" rel="noreferrer">
                 Get key <ExternalLink size={12} />
               </a>
@@ -349,6 +406,7 @@ export function KeysDialog({ keys, save, close, managed, models }) {
                 onChange={(e) => setDraft({ ...draft, [id]: e.target.value })}
               />
               <button
+                type="button"
                 className="icon-button"
                 onClick={() => setShow({ ...show, [id]: !show[id] })}
                 aria-label={(show[id] ? "Hide " : "Show ") + label + " key"}
@@ -356,30 +414,64 @@ export function KeysDialog({ keys, save, close, managed, models }) {
                 {show[id] ? <EyeOff /> : <Eye />}
               </button>
             </div>
+            <details style={{ marginTop: "6px", fontSize: "12px" }}>
+              <summary className="muted" style={{ cursor: "pointer" }}>
+                {stepsTitle}
+              </summary>
+              <ol
+                className="muted"
+                style={{
+                  margin: "6px 0 0 18px",
+                  padding: 0,
+                  lineHeight: 1.5,
+                }}
+              >
+                {steps.map((step, i) => (
+                  <li key={i}>{step}</li>
+                ))}
+              </ol>
+            </details>
           </div>
         ))}
-        <ModelFields models={chosen} change={setChosen} />
+
+        <details style={{ marginTop: "14px" }}>
+          <summary
+            className="muted"
+            style={{ cursor: "pointer", fontSize: "13px", fontWeight: 500 }}
+          >
+            Advanced: Provider models
+          </summary>
+          <div style={{ marginTop: "8px" }}>
+            <ModelFields models={chosen} change={setChosen} />
+          </div>
+        </details>
+
         <p className="privacy-note">
           <KeyRound size={14} />
-          Keys stay in this browser. Connected providers receive the audio or
-          text they process.
+          Keys stay only in this browser. Connected providers receive the audio
+          or text they process.
         </p>
+
         <div className="modal-actions">
           <button
+            type="button"
             disabled={checking}
             className="button white"
             onClick={async () => {
               setChecking(true);
-              await save({ groq: "", gemini: "" });
+              try {
+                await save({ groq: "", gemini: "" });
+              } finally {
+                setChecking(false);
+              }
             }}
           >
-            {keys.groq || keys.gemini
-              ? "Switch to offline"
-              : "Continue offline"}
+            {hasSavedKey ? "Switch to offline" : "Continue offline"}
           </button>
           <button
+            type="button"
             className="button blue"
-            disabled={checking || !(draft.groq.trim() || draft.gemini.trim())}
+            disabled={checking || !hasDraftKey}
             onClick={apply}
           >
             {checking ? <LoaderCircle className="spin" /> : <Check />}Save keys

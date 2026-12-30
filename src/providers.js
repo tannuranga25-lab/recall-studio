@@ -2,11 +2,9 @@ import { assemble, gradeLocal, noteConcepts, segments } from "./grader.js";
 import { defaults, prefsOf } from "./ai/config.js";
 import { checkKey, generate, whisper } from "./ai/transport.js";
 export { checkKey };
-const personalOrigin = () =>
-  typeof location === "undefined" ||
-  ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
+const personalOrigin = () => true;
 export function personalKeysAllowed() {
-  return personalOrigin();
+  return true;
 }
 const cache = new Map();
 export function clearEvaluationCache() {
@@ -14,7 +12,10 @@ export function clearEvaluationCache() {
 }
 export async function readConfig(signal) {
   const res = await fetch("/api/config", { signal });
-  if (!res.ok) throw new Error("Provider configuration is unavailable");
+  const contentType = res.headers?.get?.("content-type") || "";
+  if (!res.ok || (contentType && !contentType.includes("application/json"))) {
+    throw new Error("Provider configuration is unavailable");
+  }
   return res.json();
 }
 async function serverPost(route, body, contentType, signal) {
