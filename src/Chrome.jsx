@@ -322,23 +322,29 @@ export function KeysDialog({ keys, save, close, managed, models }) {
       label: "Google Gemini",
       detail: "Recommended · AI grading & coaching",
       href: "https://aistudio.google.com/apikey",
-      stepsTitle: "How to get a free Gemini key (3 steps)",
+      stepsTitle: "How to get a Gemini API key (Google AI Studio)",
       steps: [
-        "Click “Get key” and sign in with your Google account.",
-        "Click “Create API key” (accept the prompt if asked).",
-        "Copy the key and paste it above.",
+        "Click “Get key” (opens aistudio.google.com) and sign in with your Gmail/Google account.",
+        "If it is your first visit, accept the terms popup.",
+        "Open “API keys” / “Get API key” from the menu (if not already there).",
+        "Click “Create API key”. If asked for a project, choose “Create API key in new project”.",
+        "Click the Copy icon next to the new key.",
+        "Come back here, paste it in the Google Gemini box above, and click “Save keys”.",
       ],
     },
     {
       id: "groq",
       label: "Groq",
-      detail: "Optional · Fast voice transcription & backup grading",
+      detail: "Optional · Voice transcription & backup grading (not Grok)",
       href: "https://console.groq.com/keys",
-      stepsTitle: "How to get a free Groq key (3 steps)",
+      stepsTitle: "How to get a Groq API key (GroqCloud — not Grok)",
       steps: [
-        "Click “Get key” and sign in with Google or email.",
-        "Open “API Keys” and click “Create API Key”.",
-        "Copy the key and paste it above.",
+        "Click “Get key” (opens console.groq.com — spelled with a “Q”, not xAI’s Grok).",
+        "Sign in with Google, GitHub, or email (verify email/terms if asked).",
+        "Open “API Keys” from the console menu (if not already there).",
+        "Click “Create API Key”, type a name like “Recall Studio”, and click Submit.",
+        "Copy the key right away — Groq shows it only once.",
+        "Come back here, paste it in the Groq box above, and click “Save keys”.",
       ],
     },
   ];
@@ -434,17 +440,9 @@ export function KeysDialog({ keys, save, close, managed, models }) {
           </div>
         ))}
 
-        <details style={{ marginTop: "14px" }}>
-          <summary
-            className="muted"
-            style={{ cursor: "pointer", fontSize: "13px", fontWeight: 500 }}
-          >
-            Advanced: Provider models
-          </summary>
-          <div style={{ marginTop: "8px" }}>
-            <ModelFields models={chosen} change={setChosen} />
-          </div>
-        </details>
+        <div style={{ marginTop: "14px" }}>
+          <ModelFields models={chosen} change={setChosen} />
+        </div>
 
         <p className="privacy-note">
           <KeyRound size={14} />
