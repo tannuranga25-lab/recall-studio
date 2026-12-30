@@ -11,6 +11,7 @@ import { defaults, preferences, prefsOf } from "./ai/config.js";
 import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, Info, X } from "lucide-react";
 import { Header, Hero, HistoryDrawer, KeysDialog } from "./Chrome.jsx";
+import { ApiSetupPage } from "./ApiSetupPage.jsx";
 import { Feedback } from "./Feedback.jsx";
 import { Pipeline, Speak, Transcribe, Compare } from "./Practice.jsx";
 import {
@@ -46,6 +47,17 @@ export default function App() {
     })),
     [revision, setRevision] = useState(null),
     [verified, setVerified] = useState(false);
+  const [setupDone, setSetupDone] = useState(() => {
+    if (personalKeysAllowed()) {
+      const saved = loadKeys();
+      if (saved?.gemini || saved?.groq) return true;
+    }
+    try {
+      return sessionStorage.getItem("recall_setup_done") === "1";
+    } catch {
+      return false;
+    }
+  });
   const [dialog, setDialog] = useState(""),
     [step, setStep] = useState(0);
   const [blind, setBlind] = useState(true),
@@ -112,14 +124,7 @@ export default function App() {
         if (config.managed) return;
         const initial = loadKeys();
         const providers = Object.keys(initial).filter((k) => initial[k]);
-        if (!providers.length) {
-          let skipped = false;
-          try {
-            skipped = sessionStorage.getItem("recall_keys_prompt_seen") === "1";
-          } catch {}
-          if (!skipped) setDialog((d) => d || "keys");
-          return;
-        }
+        if (!providers.length) return;
         const results = await Promise.allSettled(
           providers.map((k) => checkKey(k, initial[k])),
         );
@@ -200,11 +205,6 @@ export default function App() {
     setVerified(!!providers.length && !failed.length);
     setKeys(next);
     const stored = storage.write("keys", next);
-    if (!providers.length) {
-      try {
-        sessionStorage.setItem("recall_keys_prompt_seen", "1");
-      } catch {}
-    }
     closeDialog();
     notify(
       [
@@ -472,6 +472,36 @@ export default function App() {
     );
     return ok;
   }
+
+  if (
+    !deployment.managed &&
+    !setupDone &&
+    !personalKeys?.gemini &&
+    !personalKeys?.groq
+  ) {
+    return (
+      <ApiSetupPage
+        keys={personalKeys}
+        models={options.models || defaults}
+        save={async (next, selectedModels) => {
+          await saveKeys(next, selectedModels);
+          try {
+            sessionStorage.setItem("recall_setup_done", "1");
+          } catch {}
+          setDialog("");
+          setSetupDone(true);
+        }}
+        skip={() => {
+          try {
+            sessionStorage.setItem("recall_setup_done", "1");
+          } catch {}
+          setDialog("");
+          setSetupDone(true);
+        }}
+      />
+    );
+  }
+
   return (
     <>
       <Header
@@ -595,12 +625,7 @@ export default function App() {
           managed={deployment.managed}
           keys={personalKeys}
           save={saveKeys}
-          close={() => {
-            try {
-              sessionStorage.setItem("recall_keys_prompt_seen", "1");
-            } catch {}
-            closeDialog();
-          }}
+          close={closeDialog}
         />
       )}
       {dialog === "dashboard" && (
