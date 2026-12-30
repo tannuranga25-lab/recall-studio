@@ -1,0 +1,114 @@
+None
+JavaScript
+None
+console.log("Third"); 
+Output: 
+First 
+Second 
+Third 
+Asynchronous JavaScript 
+Asynchronous programming allows an operation to be started without making the entire JavaScript 
+program wait for that operation to finish before other work can continue. 
+Example: 
+console.log("Start"); 
+setTimeout(() => { 
+    console.log("Delayed"); 
+}, 2000); 
+ 
+console.log("End"); 
+Output: 
+Start 
+End 
+Delayed 
+The delayed callback runs later. 
+ 
+37. EVENT LOOP
+
+JavaScript
+JavaScript
+37.1 Definition 
+The event loop is a mechanism that coordinates JavaScript's call stack and asynchronous task queues 
+so that callbacks can be executed when the call stack becomes available. 
+JavaScript execution is commonly described using: 
+1. Call Stack 
+2. Web/host APIs 
+3. Task queues 
+4. Event Loop 
+ 
+37.2 Call Stack 
+The call stack is the structure used by the JavaScript engine to keep track of currently executing 
+function calls. 
+Example: 
+function one() { 
+    two(); 
+} 
+ 
+function two() { 
+    console.log("Hello"); 
+} 
+ 
+one(); 
+The calls are managed through the call stack. 
+ 
+37.3 How the Event Loop Works 
+Consider: 
+console.log("A");
+
+None
+ 
+setTimeout(() => { 
+    console.log("B"); 
+}, 0); 
+ 
+console.log("C"); 
+Output: 
+A 
+C 
+B 
+ 
+Why? 
+1. console.log("A") executes. 
+2. setTimeout() registers the callback with the host environment. 
+3. JavaScript continues. 
+4. console.log("C") executes. 
+5. When the timer callback is ready and the call stack is empty, the callback is placed into the appropriate 
+task queue and later processed. 
+6. The callback executes and prints B. 
+Important point 
+setTimeout(..., 0) does not mean "execute immediately." 
+It means the callback can be scheduled after the specified minimum delay and after the necessary event-loop 
+conditions are satisfied. 
+ 
+38. CALLBACKS 
+38.1 Definition
+
+JavaScript
+JavaScript
+JavaScript
+A callback is a function passed as an argument to another function so that it can be called later or 
+when a particular operation is completed. 
+Example 1 
+function greet(name, callback) { 
+    console.log("Hello " + name); 
+    callback(); 
+} 
+ 
+function done() { 
+    console.log("Task completed"); 
+} 
+ 
+greet("Rahul", done); 
+Example 2 
+setTimeout(function() { 
+    console.log("Hello after 2 seconds"); 
+}, 2000); 
+The function passed to setTimeout() is a callback. 
+39. CALLBACK HELL 
+When many asynchronous operations depend on one another, callbacks can become deeply nested and 
+difficult to maintain. 
+Example: 
+first(function(result1) { 
+    second(result1, function(result2) { 
+        third(result2, function(result3) { 
+            fourth(result3, function(result4) { 
+                console.log(result4);

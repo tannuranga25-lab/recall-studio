@@ -1,0 +1,186 @@
+JavaScript
+None
+parent.addEventListener("click", () => { 
+    console.log("Parent"); 
+}, true); 
+The third argument true enables the capturing phase for this listener. 
+ 
+23. EVENT BUBBLING VS CAPTURING 
+Event Bubbling 
+Event Capturing 
+Event travels from target toward parent 
+elements 
+Event travels from parent elements toward 
+target 
+Occurs after the capturing phase 
+Occurs before the target phase 
+Commonly used when handling events 
+through parent elements 
+Can be used when an outer element needs to 
+handle the event first 
+Default event listeners normally use 
+bubbling 
+Capture can be enabled using the capture 
+option 
+Easy way to remember 
+Capturing: 
+Parent → Child 
+ 
+Bubbling: 
+Child → Parent 
+ 
+24. DEBUGGING JAVASCRIPT 
+24.1 What is Debugging? 
+Definition: Debugging is the process of finding, understanding, and correcting errors or unexpected behavior 
+in a program.
+
+HTML
+Modern browsers provide Developer Tools that help developers debug JavaScript and inspect web pages. 
+ 
+25. BROWSER DEVELOPER TOOLS 
+Most modern browsers provide Developer Tools. 
+They can usually be opened by: 
+● Right-clicking a webpage and selecting Inspect 
+● Pressing F12 
+● Using the browser's Developer Tools shortcut 
+Important tools for this unit include: 
+● Elements 
+● Console 
+● Sources / Debugger 
+ 
+26. INSPECTING ELEMENTS 
+26.1 Elements Panel 
+The Elements panel allows developers to inspect the HTML structure of a webpage. 
+It can be used to: 
+● View HTML elements 
+● View attributes 
+● Inspect CSS 
+● Temporarily modify HTML and CSS 
+● Understand the DOM structure 
+Example 
+Suppose the page contains: 
+<h1 id="title">Welcome</h1>
+
+None
+JavaScript
+JavaScript
+Using the Elements panel, a developer can inspect this element and see: 
+h1 
+ └── id="title" 
+     └── Welcome 
+This is useful when an element is not appearing or behaving as expected. 
+ 
+27. USING THE CONSOLE 
+27.1 Console 
+The Console is used to display messages, warnings, and JavaScript errors. It can also be used to execute 
+JavaScript code directly. 
+Example 
+console.log("Testing JavaScript"); 
+The message appears in the browser console. 
+console.error() 
+console.error("Something went wrong"); 
+This displays an error message. 
+ 
+28. ANALYZING CONSOLE ERRORS 
+Consider:
+
+JavaScript
+None
+JavaScript
+const name = userName; 
+ 
+console.log(name); 
+If userName has not been declared, the browser may display: 
+ReferenceError: userName is not defined 
+The error message helps the developer identify: 
+● The type of error 
+● The variable or operation causing the error 
+● The location of the error 
+Common JavaScript errors 
+Error 
+Meaning 
+ReferenceEr
+ror 
+A variable or function cannot be found 
+TypeError 
+An operation is performed on an inappropriate 
+value 
+SyntaxError 
+The JavaScript code has invalid syntax 
+ 
+29. DEBUGGING USING BREAKPOINTS 
+29.1 Breakpoint 
+Definition: A breakpoint is a point in a program where the browser temporarily pauses JavaScript execution so 
+that the developer can examine the program state. 
+For example: 
+function calculate(a, b) {
+
+None
+    const result = a + b; 
+    return result; 
+} 
+ 
+console.log(calculate(10, 20)); 
+A developer can place a breakpoint inside the function and inspect the values of: 
+a 
+b 
+result 
+This helps identify where the program is producing an unexpected result. 
+ 
+30. BASIC DEBUGGING PROCESS 
+When a JavaScript program does not work correctly: 
+1. Open the browser's Developer Tools. 
+2. Check the Console for errors. 
+3. Inspect the relevant HTML element using Elements. 
+4. Check whether the JavaScript selector is correct. 
+5. Check variable values using console.log(). 
+6. Use breakpoints when the execution flow needs to be examined. 
+7. Correct the error. 
+8. Run the program again. 
+ 
+31. UNIT SUMMARY 
+● The DOM represents an HTML document as a hierarchical tree of objects. 
+● JavaScript uses the DOM to access and modify webpage elements. 
+● getElementById() selects an element using its ID. 
+● getElementsByTagName() selects elements using their tag name. 
+● querySelector() selects the first element matching a CSS selector.
+
+None
+● querySelectorAll() selects all elements matching a CSS selector. 
+● innerHTML changes HTML content inside an element. 
+● textContent changes text content. 
+● setAttribute() and getAttribute() are used to modify and read attributes. 
+● The style property can modify an element's inline styles. 
+● createElement() creates a new DOM element. 
+● appendChild() adds an element to the DOM. 
+● remove() removes an element from the DOM. 
+● Events allow JavaScript to respond to user actions. 
+● addEventListener() attaches event handlers. 
+● The event object provides information about an event. 
+● Event bubbling moves from the target toward its ancestors. 
+● Event capturing moves from ancestors toward the target. 
+● Browser Developer Tools help developers inspect elements, analyze console errors, and debug 
+JavaScript. 
+Quick Concept Flow 
+                    DOM 
+                     | 
+        +------------+------------+ 
+        |                         | 
+   DOM Structure             DOM Access 
+        |                         | 
+ Parent / Child          +--------+---------+ 
+ Sibling                |        |         | 
+                        ID       Tag      CSS Selectors 
+                                         | 
+                                  querySelector() 
+                                  querySelectorAll() 
+                                         | 
+                                  DOM Manipulation 
+                                         | 
+                         +---------------+---------------+ 
+                         |       |       |       |       | 
+                     Content  Attributes Style  Create  Remove 
+                         | 
+                    Event Handling 
+                         | 
+              +----------+----------+

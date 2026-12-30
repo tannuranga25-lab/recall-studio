@@ -1,0 +1,228 @@
+None
+UNIT III 
+FEW-SHOT PROMPTING AND ADVANCED PATTERNS 
+1. Introduction to Few-Shot Prompting 
+Meaning: 
+Few-shot prompting is a technique in which we provide an AI model with a few examples of the expected input 
+and output before asking it to perform a new task. 
+These examples help the AI understand the format, style and pattern of the expected response. 
+Example: 
+Suppose we want AI to identify whether a sentence expresses a positive or negative feeling. 
+Prompt: 
+Identify the sentiment of each sentence. 
+ 
+Example 1: 
+Input: I love this book. 
+Output: Positive 
+ 
+Example 2: 
+Input: This movie is boring. 
+Output: Negative 
+ 
+Now classify: 
+Input: I really enjoyed the class. 
+Output: 
+Expected Output: Positive. 
+Types of Prompting 
+Type 
+Meaning 
+Zero-shot prompting Giving instructions without examples. 
+One-shot prompting Providing one example. 
+Few-shot prompting Providing two or more examples.
+
+None
+Advantages of Few-Shot Prompting: 
+1. Improves the accuracy of responses for pattern-based tasks. 
+2. Helps AI understand the required format. 
+3. Reduces confusion. 
+4. Provides consistent outputs. 
+5. Makes complex tasks easier to explain. 
+Applications: 
+● Sentiment analysis. 
+● Text classification. 
+● Question answering. 
+● Translation. 
+● Content generation. 
+2. Chain-of-Thought (CoT) Prompting 
+Meaning: 
+Chain-of-Thought prompting is a technique that encourages an AI model to break a complex problem into smaller 
+logical steps before providing an answer. 
+It is useful for mathematical problems, reasoning and problem-solving tasks. 
+Example: 
+Prompt: 
+A shopkeeper has 50 apples. 
+He sells 20 apples in the morning 
+and 15 apples in the evening. 
+ 
+How many apples are left? 
+Explain the solution step by step. 
+Solution: 
+● Total apples = 50. 
+● Apples sold = 20 + 15 = 35. 
+● Remaining apples = 50 - 35 = 15. 
+Answer: 15 apples. 
+Advantages: 
+1. Helps solve complex problems. 
+2. Encourages structured reasoning. 
+3. Makes problem-solving easier to follow. 
+4. Helps identify mistakes. 
+5. Useful for mathematical and logical tasks. 
+Applications:
+
+● Mathematics. 
+● Logical reasoning. 
+● Data analysis. 
+● Planning. 
+● Complex question answering. 
+Note: Asking an AI to explain its reasoning does not guarantee that the explanation is correct. Always verify 
+important answers. 
+3. ReAct Prompting 
+Meaning: 
+ReAct stands for Reasoning and Acting. 
+It is a prompting technique in which an AI system combines reasoning with actions or tool usage to solve a 
+problem. 
+Instead of only generating an answer, the system can take actions such as searching the internet, using a 
+calculator or accessing information through tools. 
+ReAct Working Pattern: 
+1. Thought 
+Identify the problem and decide what is needed. 
+2. Action 
+Perform an action using an available tool. 
+3. Observation 
+Receive and examine the result. 
+4. Final Answer 
+Provide the response based on the available information. 
+Example: 
+User asks: What is the current weather in Delhi? 
+● Thought: I need current weather information. 
+● Action: Search for Delhi's current weather. 
+● Observation: Receive the weather information. 
+● Final Answer: Explain the current weather. 
+Advantages: 
+1. Connects AI with external tools. 
+2. Helps solve real-world problems. 
+3. Can use updated information. 
+4. Supports multi-step tasks. 
+5. Improves task completion when reliable tools are available. 
+Applications:
+
+None
+● Internet research. 
+● Travel planning. 
+● Mathematical calculations. 
+● Data retrieval. 
+● Scheduling. 
+4. Gameplay Pattern 
+Meaning: 
+The Gameplay Pattern is a prompting technique in which AI is instructed to behave like a game, player, game 
+master or interactive character. 
+It makes learning and interaction more interesting through rules, challenges, levels, points and rewards. 
+Example: 
+Prompt: 
+Act as a quiz game master. 
+ 
+Ask me 5 general knowledge questions. 
+Give me 10 points for each correct answer. 
+Give me three lives. 
+Show my score after every question. 
+The AI behaves like a quiz game master and interacts with the user. 
+Important Elements: 
+1. Rules – Instructions for playing the game. 
+2. Roles – Player, teacher or game master. 
+3. Challenges – Questions or tasks. 
+4. Points – Rewards for correct answers. 
+5. Levels – Different stages of difficulty. 
+6. Feedback – Information about performance. 
+Advantages: 
+● Makes learning enjoyable. 
+● Increases user engagement. 
+● Encourages active participation. 
+● Supports interactive learning. 
+● Motivates users through rewards. 
+Applications: 
+● Educational quizzes. 
+● Language learning. 
+● Interview preparation. 
+● Skill development. 
+● Interactive storytelling.
+
+None
+5. Template Pattern 
+Meaning: 
+The Template Pattern is a prompting technique in which a predefined structure or format is used to generate 
+consistent responses. 
+It helps users create outputs in a specific format by filling in the required information. 
+Example: 
+Prompt: 
+Create a professional email using this template: 
+ 
+Subject: [Email Subject] 
+ 
+Dear [Recipient Name], 
+ 
+[Main Message] 
+ 
+[Closing Statement] 
+ 
+Regards, 
+[Your Name] 
+The AI follows the given structure while generating the email. 
+Important Components: 
+● Fixed structure. 
+● Placeholders. 
+● Clear instructions. 
+● Consistent formatting. 
+● Reusable format. 
+Advantages: 
+1. Saves time. 
+2. Maintains consistency. 
+3. Reduces formatting mistakes. 
+4. Makes prompts reusable. 
+5. Produces organised outputs. 
+Applications: 
+● Email writing. 
+● Resume creation. 
+● Reports. 
+● Meeting summaries. 
+● Business proposals.
+
+None
+6. Meta-Language Pattern 
+Meaning: 
+Meta-Language is a prompting technique in which special symbols, keywords or structured instructions are used 
+to communicate how an AI should interpret and organise information. 
+It creates a clear structure between different parts of a prompt. 
+Example: 
+#ROLE 
+You are an English teacher. 
+ 
+#TASK 
+Explain the importance of communication skills. 
+ 
+#FORMAT 
+Give 5 bullet points. 
+ 
+#TONE 
+Use simple English. 
+ 
+#AUDIENCE 
+College students. 
+Here, the labels such as ROLE, TASK, FORMAT and TONE help organise the instructions. 
+Common Elements: 
+● Role – Defines who the AI should act as. 
+● Task – Explains what the AI should do. 
+● Context – Provides background information. 
+● Format – Defines the output structure. 
+● Constraints – Explains limitations or requirements. 
+Advantages: 
+1. Makes instructions clear. 
+2. Organises complex prompts. 
+3. Reduces ambiguity. 
+4. Improves output consistency. 
+5. Makes prompts easier to modify. 
+Applications: 
+● Professional writing. 
+● Educational content. 
+● Report generation. 
+● Content creation. 
+● Structured data generation.

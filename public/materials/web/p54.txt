@@ -1,0 +1,163 @@
+HTML
+JavaScript
+UNIT 2: THE DOCUMENT OBJECT MODEL (DOM) 
+1. THE DOCUMENT OBJECT MODEL (DOM) 
+1.1 What is the DOM? 
+Definition: The Document Object Model (DOM) is a programming interface that represents an HTML or XML 
+document as a structured tree of objects, allowing JavaScript to access and modify the document. 
+When a browser loads an HTML page, it creates a DOM representation of that page. JavaScript can then use 
+the DOM to: 
+● Find HTML elements 
+● Change their content 
+● Change their attributes 
+● Change their styles 
+● Create new elements 
+● Remove existing elements 
+● Respond to user actions 
+In simple words 
+HTML creates the webpage, while the DOM provides JavaScript with a way to work with that webpage. 
+For example: 
+● HTML creates a button. 
+● DOM allows JavaScript to find that button. 
+● JavaScript can then change the button or respond when it is clicked. 
+Example 
+<h1 id="title">Hello Student</h1> 
+JavaScript can access this element through the DOM: 
+const heading = document.getElementById("title"); 
+ 
+console.log(heading);
+
+HTML
+None
+Here, document represents the current web page. 
+ 
+2. DOM AND ITS STRUCTURE 
+2.1 Hierarchical Tree Structure 
+Definition: A DOM tree is a hierarchical structure in which each part of an HTML document is represented as 
+a node connected through parent-child relationships. 
+Consider the following HTML: 
+<html> 
+    <body> 
+        <h1>Hello</h1> 
+        <p>Welcome to JavaScript</p> 
+    </body> 
+</html> 
+The browser represents it approximately as: 
+Document 
+   | 
+   └── html 
+       | 
+       ├── head 
+       | 
+       └── body 
+           | 
+           ├── h1 
+           | 
+           └── p 
+The DOM is called a tree structure because elements are arranged in a hierarchical parent-child relationship.
+
+HTML
+2.2 Parent, Child and Sibling 
+Consider: 
+<body> 
+    <h1>Welcome</h1> 
+    <p>Hello Student</p> 
+</body> 
+Here: 
+● body is the parent of h1 and p. 
+● h1 and p are children of body. 
+● h1 and p are siblings because they have the same parent. 
+Important Point 
+Understanding parent-child relationships is important because JavaScript can use these relationships to 
+navigate and manipulate the DOM. 
+ 
+3. ACCESSING DOM ELEMENTS 
+Before modifying an HTML element, JavaScript normally needs to select or access that element. 
+JavaScript provides several methods for accessing DOM elements. 
+This unit covers: 
+1. getElementById() 
+2. getElementsByTagName() 
+3. querySelector() 
+4. querySelectorAll() 
+ 
+3.1 getElementById() 
+Definition: getElementById() is a DOM method used to find an element whose id attribute matches the 
+specified ID.
+
+HTML
+JavaScript
+HTML
+JavaScript
+None
+Example 
+HTML: 
+<h1 id="title">Welcome</h1> 
+JavaScript: 
+const heading = document.getElementById("title"); 
+ 
+console.log(heading); 
+Here, "title" is the ID of the element. 
+Another Example 
+<p id="message">Hello Student</p> 
+ 
+const message = document.getElementById("message"); 
+ 
+message.textContent = "Welcome to BCA"; 
+The paragraph text will change to: 
+Welcome to BCA 
+Important Point 
+An id is normally used to identify a particular element, so getElementById() is useful when a specific 
+element is known by its ID.
+
+HTML
+JavaScript
+None
+JavaScript
+4. getElementsByTagName() 
+Definition: getElementsByTagName() is a DOM method used to select elements based on their HTML tag 
+name. 
+Example 
+HTML: 
+<p>First paragraph</p> 
+<p>Second paragraph</p> 
+<p>Third paragraph</p> 
+JavaScript: 
+const paragraphs = document.getElementsByTagName("p"); 
+ 
+console.log(paragraphs.length); 
+Output: 
+3 
+All <p> elements are selected. 
+Accessing an Element 
+const paragraphs = document.getElementsByTagName("p"); 
+ 
+console.log(paragraphs[0]); 
+The first paragraph is accessed using index 0. 
+Important Point 
+getElementsByTagName() is useful when we want to select elements based on their HTML tag.
+
+JavaScript
+None
+HTML
+JavaScript
+None
+ 
+5. querySelector() 
+Definition: querySelector() is a DOM method that returns the first element matching a specified CSS 
+selector. 
+It can use selectors such as: 
+● ID selector 
+● Class selector 
+● Tag selector 
+Example 1 – ID Selector 
+const heading = document.querySelector("#title"); 
+Here: 
+#title 
+is an ID selector. 
+Example 2 – Class Selector 
+<p class="message">Hello</p> 
+ 
+const message = document.querySelector(".message"); 
+Here: 
+.message 
+is a class selector.

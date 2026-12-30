@@ -1,0 +1,62 @@
+What is a Shell? | Effective Shell 
+6 
+System Calls 
+System calls are mechanisms through which programs request services from the operating 
+system kernel. 
+Examples of system calls: 
+● read() – Reads data. 
+● write() – Writes data. 
+● open() – Opens a file. 
+● fork() – Creates a new process. 
+● exec() – Executes a new program. 
+● exit() – Terminates a process. 
+Popular Operating Systems 
+● Microsoft Windows: A widely used operating system for personal computers, business 
+applications and gaming. 
+● macOS: Apple's operating system designed for Mac computers. 
+● iOS: Apple's operating system for iPhones. 
+● Android: A mobile operating system based on the Linux kernel. 
+● Linux: An open-source operating system widely used in servers, desktops, embedded 
+systems and cloud computing. 
+2. Linux Fundamentals 
+History and Philosophy of Unix/Linux 
+● Unix: Developed in the 1970s and influenced many modern operating systems. 
+● Linux: Created by Linus Torvalds in 1991. 
+● Linux is open-source software, meaning its source code can be viewed, modified and 
+distributed under applicable licenses. 
+● Linux follows many Unix-inspired principles, including modularity, multitasking and the 
+use of small tools that work together. 
+Filesystem Hierarchy Standard (FHS) 
+The Linux filesystem organizes files and directories in a hierarchical structure starting from the 
+root directory /.
+
+Linux-systems 
+Directory 
+Purpose 
+/ 
+Root directory, the starting point of the filesystem. 
+/home 
+Stores users' personal files. 
+/root 
+Home directory of the root user. 
+/etc 
+Contains system configuration files. 
+/bin 
+Contains essential command binaries. 
+/sbin 
+Contains system administration utilities. 
+/var 
+Stores variable data such as logs. 
+/tmp 
+Stores temporary files. 
+/usr 
+Contains applications, utilities and shared resources. 
+/dev 
+Contains device-related files. 
+/proc 
+Provides virtual information about processes and the 
+kernel. 
+/mnt 
+Commonly used as a temporary mount location. 
+/boot 
+Contains files required for booting the system.

@@ -1,0 +1,115 @@
+Navigating the Filesystem 
+Command 
+Use 
+Example 
+pwd 
+Shows current directory. 
+pwd 
+ls 
+Lists files and directories. 
+ls 
+ls -l 
+Displays detailed file information. ls -l 
+ls -a 
+Displays hidden files. 
+ls -a 
+cd 
+Changes directory. 
+cd /home 
+cd .. 
+Moves to parent directory. 
+cd .. 
+cd ~ 
+Moves to user's home directory. cd ~ 
+find 
+Searches files and directories. 
+find /home -name 
+"*.txt" 
+3. The Shell and Scripting Basics 
+What is a Shell? 
+A shell is a command-line interface (CLI) that allows users to interact with the operating system 
+by typing commands. 
+The Linux command line for beginners | Ubuntu 
+Linux Overview (3.1) > Linux Operating System | Cisco Press 
+A Simple Guide to Linux Shell Scripting With Bash | Petri 
+7
+
+None
+None
+● Bash (Bourne Again Shell): A commonly used shell in Linux. 
+● It executes commands, scripts and programs. 
+● It supports variables, loops, conditions and functions. 
+Bash Command Structure 
+A command generally follows this structure: 
+command [options] [arguments] 
+Example: 
+ls -l /home 
+● 
+ls – Command. 
+● -l – Option. 
+● /home – Argument. 
+Input/Output Redirection 
+Redirection allows commands to use files instead of standard input or output. 
+Symbo
+l 
+Meaning 
+Example 
+> 
+Redirects output and overwrites a 
+file. 
+ls > files.txt 
+>> 
+Appends output to a file. 
+echo "Hello" >> 
+files.txt 
+< 
+Takes input from a file. 
+sort < names.txt
+
+None
+None
+None
+2> 
+Redirects error output. 
+ls missing 2> 
+error.txt 
+Piping 
+A pipe (|) sends the output of one command to another command. 
+Example: 
+ls | sort 
+Explanation: The output of ls is passed to sort, which sorts the output. 
+Other examples: 
+cat file.txt | grep "Linux" 
+ps aux | grep firefox 
+Scripting Basics 
+A shell script is a file containing multiple commands that can be executed together. 
+Example: 
+#!/bin/bash 
+ 
+echo "Hello, Linux!" 
+● 
+#!/bin/bash – Specifies the interpreter. 
+● echo – Displays text.
+
+None
+None
+None
+Variables 
+Variables store values that can be used in scripts. 
+name="Student" 
+echo $name 
+Output: Student 
+Control Structures 
+1. If-Else 
+Used to make decisions. 
+if [ 10 -gt 5 ]; then 
+    echo "Greater" 
+else 
+    echo "Smaller" 
+fi 
+2. For Loop 
+Used to repeat instructions. 
+for i in 1 2 3 
+do 
+    echo $i 
+done

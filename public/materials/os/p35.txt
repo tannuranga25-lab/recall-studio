@@ -1,0 +1,27 @@
+None
+free 
+Displays memory and swap usage. 
+free -h 
+Displays memory in human-readable 
+format. 
+/proc/memin
+fo 
+Provides detailed memory information. 
+Example: 
+free -h 
+cat /proc/meminfo 
+Page Replacement: LRU-Like Approach 
+When memory pressure requires reclaiming pages, Linux uses memory reclaim mechanisms to 
+identify pages that can be freed. 
+● Linux tracks page usage and activity. 
+● Memory reclaim considers pages that are less actively used. 
+● Linux uses LRU-related techniques, including active and inactive lists in traditional 
+reclaim mechanisms, to help select pages for reclaim. 
+Goal: Free memory while minimizing the impact on running applications. 
+9. Virtual File System (VFS) 
+What is VFS? 
+The Virtual File System (VFS) is a layer in the Linux kernel that provides a common interface for 
+interacting with different filesystem types. 
+Linux — Filesystems Introduction, Part One | by Tony | Medium 
+Linux File System Architecture: A Deep Dive into VFS, Inodes, and Storage - DEV Community 
+ext4 Demystified: From On-Disk Layout to Hands-On Inspection | by DevOpsIsRil | Medium

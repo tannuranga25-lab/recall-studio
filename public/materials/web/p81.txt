@@ -1,0 +1,163 @@
+None
+UNIT 3: INTRODUCTION TO REACT 
+This unit introduces React, its basic philosophy, important features, project setup, functional components, JSX, 
+state, props, events, conditional rendering, and basic component lifecycle concepts using the useEffect 
+Hook. 
+ 
+1. INTRODUCTION TO REACT 
+1.1 What is React? 
+Definition: React is a JavaScript library used for building user interfaces, especially interactive and 
+component-based web applications. 
+React was originally developed by Facebook (now Meta) and is widely used for creating modern web 
+applications. 
+React allows developers to divide a user interface into small, reusable parts called components. 
+Example 
+A webpage can be divided into components such as: 
+Web Page 
+   | 
+   +── Header 
+   | 
+   +── Navigation 
+   | 
+   +── Main Content 
+   | 
+   +── Footer 
+Each part can be developed as a separate React component. 
+Simple Example
+
+None
+None
+function Welcome() { 
+    return <h1>Welcome to React</h1>; 
+} 
+Here, Welcome is a React functional component. 
+ 
+2. CORE PHILOSOPHY OF REACT 
+React follows a few important ideas that make user interface development easier. 
+2.1 Component-Based Development 
+A user interface is divided into small, independent and reusable components. 
+For example, an e-commerce application may contain: 
+App 
+ | 
+ +── Header 
+ +── ProductList 
+ |      | 
+ |      +── Product 
+ |      +── Product 
+ | 
+ +── Cart 
+ +── Footer 
+Each component can have its own logic and appearance. 
+2.2 Declarative UI 
+Definition: Declarative programming describes what the user interface should look like, while React 
+handles the process of updating the actual DOM. 
+For example:
+
+None
+None
+function App() { 
+    return <h1>Hello Student</h1>; 
+} 
+The developer describes the required UI, and React manages the necessary DOM updates. 
+2.3 Reusable Components 
+A component can be used multiple times. 
+function Student() { 
+    return <p>BCA Student</p>; 
+} 
+ 
+function App() { 
+    return ( 
+        <div> 
+            <Student /> 
+            <Student /> 
+            <Student /> 
+        </div> 
+    ); 
+} 
+The same Student component is reused three times. 
+ 
+3. KEY FEATURES OF REACT 
+The important features covered in this unit are: 
+1. Component-based architecture 
+2. Virtual DOM 
+3. JSX
+
+None
+3.1 Component-Based Architecture 
+Definition: Component-based architecture is an approach in which a user interface is divided into independent 
+and reusable components. 
+A component generally represents a specific part of the user interface. 
+Benefits 
+● Components can be reused. 
+● Large applications become easier to manage. 
+● Code can be organized into smaller parts. 
+● Individual components can be developed and maintained separately. 
+ 
+4. VIRTUAL DOM 
+4.1 What is Virtual DOM? 
+Definition: The Virtual DOM is an in-memory representation of the UI that React uses to determine which 
+parts of the actual DOM need to be updated. 
+When the state of a React component changes, React creates an updated representation of the UI and 
+compares it with the previous representation. 
+React can then update the required parts of the actual DOM. 
+Simple Understanding 
+Suppose a page contains: 
+Page 
+ | 
+ +── Header 
+ +── Counter 
+ +── Footer 
+If only the counter value changes, React determines which part of the UI needs to be updated instead of 
+treating the whole interface as changed. 
+Important Point
+
+None
+The Virtual DOM is not the actual browser DOM. It is a representation used by React to efficiently manage UI 
+updates. 
+ 
+5. JSX 
+5.1 What is JSX? 
+Definition: JSX (JavaScript XML) is a syntax extension for JavaScript that allows developers to write 
+HTML-like markup inside JavaScript code. 
+Example 
+function App() { 
+    return <h1>Hello React</h1>; 
+} 
+The code looks similar to HTML, but it is written inside a JavaScript file. 
+JSX makes React components easier to read and write. 
+ 
+6. SETTING UP A REACT ENVIRONMENT 
+Before creating a React application, some basic tools are required. 
+The important tools are: 
+● Node.js 
+● npm 
+● Vite 
+ 
+6.1 Node.js 
+Definition: Node.js is a JavaScript runtime environment that allows JavaScript code to run outside the 
+browser.
+
+Shell
+Shell
+Shell
+Node.js is commonly used in React development for running development tools and managing project 
+dependencies. 
+ 
+6.2 npm 
+Definition: npm (Node Package Manager) is a package manager used to install, manage, and share 
+JavaScript packages. 
+npm is installed along with Node.js. 
+To check whether Node.js is installed: 
+node --version 
+To check npm: 
+npm --version 
+If the commands return version numbers, Node.js and npm are available. 
+ 
+7. CREATING A REACT PROJECT WITH VITE 
+7.1 What is Vite? 
+Definition: Vite is a modern development tool used to create and run frontend projects, including React 
+applications. 
+It provides a development server and project setup that makes development convenient. 
+Creating a React Project 
+A React project can be created using: 
+npm create vite@latest my-react-app

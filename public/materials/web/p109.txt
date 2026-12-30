@@ -1,0 +1,86 @@
+None
+None
+UNIT 4: BUILDING INTERACTIVE WEB 
+APPLICATIONS WITH REACT 
+This unit focuses on building more complete React applications. It covers global state management using 
+useContext, client-side routing with React Router, form handling and validation, API integration, styling with 
+CSS Modules and Tailwind CSS, and basic optimization and deployment. 
+ 
+1. ADVANCED STATE MANAGEMENT 
+1.1 The Need for Global State 
+In a React application, data can be passed from a parent component to a child using props. 
+However, consider a large application: 
+App 
+ | 
+ +── Header 
+ | 
+ +── Main 
+ |    | 
+ |    +── Product 
+ |         | 
+ |         +── Button 
+ | 
+ +── Footer 
+Suppose App has some data that is required by Button. 
+The data may have to pass through several components: 
+App → Main → Product → Button
+
+None
+This is called prop drilling. 
+ 
+2. PROP DRILLING 
+2.1 Definition 
+Prop drilling is the process of passing data through multiple intermediate components using props 
+when those components do not actually need the data themselves. 
+Example 
+function App() { 
+    const username = "Rahul"; 
+ 
+    return <Main username={username} />; 
+} 
+ 
+function Main({ username }) { 
+    return <Profile username={username} />; 
+} 
+ 
+function Profile({ username }) { 
+    return <h2>Hello {username}</h2>; 
+} 
+Here, Main receives username only to pass it to Profile. 
+As an application becomes larger, this can make the code difficult to manage. 
+ 
+3. useContext HOOK 
+3.1 Definition 
+useContext is a React Hook used to access shared data from a Context without passing that data 
+through every intermediate component using props.
+
+None
+Context is useful when several components need access to the same data. 
+Common examples include: 
+● User information 
+● Theme information 
+● Language preference 
+● Application settings 
+ 
+4. CREATING AND USING CONTEXT 
+React provides createContext() to create a Context. 
+Example 
+import { createContext, useContext } from "react"; 
+ 
+const UserContext = createContext(); 
+ 
+function App() { 
+    return ( 
+        <UserContext.Provider value="Rahul"> 
+            <Profile /> 
+        </UserContext.Provider> 
+    ); 
+} 
+ 
+function Profile() { 
+    const username = useContext(UserContext); 
+ 
+    return <h2>Hello {username}</h2>; 
+} 
+Explanation 
+The important parts are:

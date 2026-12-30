@@ -1,0 +1,104 @@
+● Definition: Security system controlling incoming and outgoing network traffic based 
+on rules.
+ 
+● Types:
+ 
+○ Network Firewalls: Protect entire network.
+ 
+○ Host-based Firewalls: Protect individual computers.
+ 
+● Functions:
+ 
+○ Block unauthorized access.
+ 
+○ Filter traffic by IP, port, or protocol.
+ 
+● Example: Linux iptables or ufw.
+ 
+ 
+2.2 VPN (Virtual Private Network) 
+● Definition: Creates a secure, encrypted tunnel between your device and a remote 
+server.
+ 
+● Benefits:
+ 
+○ Protects data on public networks.
+ 
+○ Hides IP address, ensures privacy.
+ 
+○ Allows secure remote access to corporate networks.
+ 
+● Protocols: OpenVPN, IPSec, WireGuard.
+ 
+ 
+2.3 SSL / TLS (Secure Sockets Layer / Transport Layer Security) 
+1. Overview
+
+● SSL (Secure Sockets Layer) and its successor TLS (Transport Layer Security) are 
+protocols for secure communication over the Internet.
+ 
+● Provide encryption, authentication, and integrity for data transmitted between a client and 
+a server.
+ 
+● Widely used in HTTPS websites, email servers, and VPNs.
+ 
+● TLS is the modern, more secure version of SSL.
+ 
+2. Objectives of SSL/TLS 
+1. Encryption – Protects data from eavesdropping.
+ 
+2. Authentication – Ensures the server (and optionally client) is who it claims to be.
+ 
+3. Data Integrity – Ensures data is not tampered with during transmission.
+ 
+3. How SSL/TLS Works 
+3.1 Handshake Process 
+The SSL/TLS handshake establishes a secure connection between client and server. 
+Steps: 
+1. Client Hello:
+ 
+○ Client sends supported SSL/TLS versions and cipher suites.
+ 
+2. Server Hello:
+ 
+○ Server chooses protocol version and cipher suite.
+ 
+○ Sends its digital certificate (public key).
+ 
+3. Certificate Verification:
+ 
+○ Client verifies the certificate using Certificate Authority (CA).
+
+4. Key Exchange:
+ 
+○ Client and server agree on a session key for encryption.
+ 
+○ Methods: RSA, Diffie-Hellman, or ECDHE.
+ 
+5. Finished Messages:
+ 
+○ Both parties confirm the session key is established.
+ 
+○ Encrypted communication begins.
+ 
+3.2 Types of Encryption 
+1. Symmetric Encryption – Fast encryption for actual data transmission.
+ 
+○ Same key used for encrypting and decrypting.
+ 
+2. Asymmetric Encryption (Public/Private Keys) – Used during handshake to securely 
+exchange session key.
+ 
+○ Public key encrypts; private key decrypts.
+ 
+3. Hashing – Ensures integrity using algorithms like SHA-256.
+ 
+4. Components of SSL/TLS 
+Component 
+Function 
+Certificate 
+Digital identity of server, issued by CA 
+Public Key / Private Key 
+Used for asymmetric encryption during handshake 
+Session Key 
+Temporary symmetric key used for encrypting data

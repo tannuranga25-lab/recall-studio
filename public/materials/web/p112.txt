@@ -1,0 +1,180 @@
+None
+None
+None
+None
+createContext() 
+Creates a context. 
+UserContext.Provider 
+Provides a value to components inside it. 
+useContext(UserContext) 
+Reads the value from the context. 
+Data Flow 
+UserContext.Provider 
+        | 
+        ↓ 
+    Profile 
+        | 
+        ↓ 
+ useContext() 
+        | 
+        ↓ 
+     "Rahul" 
+Important Point 
+Context helps avoid unnecessary prop drilling when data needs to be shared by many components. 
+ 
+5. CLIENT-SIDE ROUTING 
+5.1 What is Routing?
+
+None
+Definition: Routing is the process of determining which UI or component should be displayed for a particular 
+URL. 
+For example, a web application may have: 
+/          → Home 
+/about     → About 
+/products  → Products 
+/contact   → Contact 
+Traditional websites may request a new page from the server when navigating between pages. 
+In a React application, client-side routing allows the application to display different components based on the 
+URL without requiring a complete page reload. 
+ 
+6. REACT ROUTER 
+6.1 Definition 
+React Router is a library used to implement client-side routing in React applications. 
+The important concepts in this unit are: 
+● BrowserRouter 
+● Route 
+● Link 
+● useNavigate 
+ 
+7. BrowserRouter 
+7.1 Definition 
+BrowserRouter is a React Router component that enables client-side routing using the browser's 
+URL. 
+It normally wraps the part of the application that needs routing.
+
+None
+None
+Example 
+import { BrowserRouter } from "react-router-dom"; 
+ 
+function App() { 
+    return ( 
+        <BrowserRouter> 
+            {/* Application routes */} 
+        </BrowserRouter> 
+    ); 
+} 
+ 
+8. Route 
+8.1 Definition 
+Route defines which React component should be displayed when a particular URL path matches. 
+Example 
+import { BrowserRouter, Routes, Route } from "react-router-dom"; 
+ 
+function App() { 
+    return ( 
+        <BrowserRouter> 
+            <Routes> 
+                <Route path="/" element={<Home />} /> 
+                <Route path="/about" element={<About />} /> 
+            </Routes> 
+        </BrowserRouter> 
+    ); 
+} 
+Here:
+
+None
+None
+/        → Home 
+/about  → About 
+ 
+9. Link 
+9.1 Definition 
+Link is a React Router component used to navigate between routes without performing a full browser 
+page reload. 
+Example 
+import { Link } from "react-router-dom"; 
+ 
+function Navigation() { 
+    return ( 
+        <nav> 
+            <Link to="/">Home</Link> 
+            <Link to="/about">About</Link> 
+        </nav> 
+    ); 
+} 
+The to property specifies the destination route. 
+Important Point 
+Link is generally preferred for navigation within a React application because it works with client-side routing. 
+ 
+10. useNavigate 
+10.1 Definition
+
+None
+None
+None
+useNavigate is a React Router Hook used to navigate to another route programmatically from 
+JavaScript code. 
+It is useful when navigation needs to happen after an action such as form submission or a button click. 
+Example 
+import { useNavigate } from "react-router-dom"; 
+ 
+function Login() { 
+    const navigate = useNavigate(); 
+ 
+    function handleLogin() { 
+        navigate("/dashboard"); 
+    } 
+ 
+    return ( 
+        <button onClick={handleLogin}> 
+            Login 
+        </button> 
+    ); 
+} 
+After the button is clicked, the application navigates to: 
+/dashboard 
+ 
+11. BASIC ROUTING EXAMPLE 
+import { 
+    BrowserRouter, 
+    Routes, 
+    Route, 
+    Link 
+} from "react-router-dom";
+
+None
+ 
+function Home() { 
+    return <h1>Home Page</h1>; 
+} 
+ 
+function About() { 
+    return <h1>About Page</h1>; 
+} 
+ 
+function App() { 
+    return ( 
+        <BrowserRouter> 
+            <nav> 
+                <Link to="/">Home</Link> 
+                <Link to="/about">About</Link> 
+            </nav> 
+ 
+            <Routes> 
+                <Route path="/" element={<Home />} /> 
+                <Route path="/about" element={<About />} /> 
+            </Routes> 
+        </BrowserRouter> 
+    ); 
+} 
+Flow 
+Browser URL 
+     ↓ 
+React Router 
+     ↓ 
+Matching Route 
+     ↓ 
+React Component 
+     ↓ 
+UI displayed

@@ -1,0 +1,97 @@
+None
+Prompt: 
+Act as an environmental science teacher. 
+ 
+Create a 7-slide presentation 
+on Environmental Protection. 
+ 
+Include: 
+1. Introduction. 
+2. Causes of pollution. 
+3. Types of pollution. 
+4. Effects on the environment. 
+5. Prevention methods. 
+6. Real-world examples. 
+7. Conclusion. 
+ 
+Use simple English and suggest 
+relevant images for each slide. 
+Copilot can help generate the presentation content and, in supported versions, create or organise slides. 
+Benefits of Microsoft Copilot 
+1. Saves time. 
+2. Improves productivity. 
+3. Supports creative thinking. 
+4. Helps generate professional content. 
+5. Simplifies complex tasks. 
+6. Supports learning and research. 
+Limitations of Copilot 
+1. May generate incorrect information. 
+2. Requires internet access for many features. 
+3. Some features require a paid subscription. 
+4. May misunderstand unclear prompts. 
+5. Generated content needs human review. 
+Important Differences – Unit IV 
+1. Prompt Creation vs Prompt Refinement 
+Prompt Creation 
+Prompt Refinement 
+Developing an initial prompt. 
+Improving an existing prompt.
+
+Focuses on giving 
+instructions. 
+Focuses on improving results. 
+First stage of prompting. 
+Usually follows testing. 
+Example: Write about AI. 
+Example: Explain AI in education with five examples. 
+2. Prompt Effectiveness vs Prompt Refinement 
+Prompt Effectiveness 
+Prompt Refinement 
+Measures the quality of a prompt's 
+output. 
+Improves the quality of the prompt. 
+Focuses on evaluation. 
+Focuses on modification. 
+Checks accuracy and relevance. 
+Adds context, examples and 
+instructions. 
+3. AI vs Microsoft Copilot 
+Artificial Intelligence 
+Microsoft Copilot 
+A broad field of computer science. 
+An AI-powered assistant. 
+Includes machine learning, NLP and other 
+technologies. 
+Uses AI to assist users with tasks. 
+Has many applications. 
+Supports writing, research and productivity 
+tasks. 
+Example: ChatGPT, image recognition systems. Example: Microsoft Copilot. 
+Quick Revision: Important Definitions 
+Term 
+One-Line Definition 
+Few-Shot Prompting 
+Giving AI a few examples before asking it to perform a task.
+
+Chain-of-Thought 
+Encouraging step-by-step problem-solving. 
+ReAct 
+Combining reasoning with actions and tool usage. 
+Gameplay Pattern 
+Using game-based instructions to make AI interaction 
+interactive. 
+Template Pattern 
+Using a predefined structure for generating responses. 
+Meta-Language 
+Using labels and structured instructions to organise prompts. 
+Recipe Pattern 
+Asking AI to provide step-by-step instructions. 
+Alternative Approaches Asking AI to suggest multiple solutions. 
+Prompt Refinement 
+Improving a prompt to get better results. 
+Prompt Effectiveness Measuring how well a prompt achieves its purpose. 
+Capstone Project 
+A practical project combining learned skills. 
+Microsoft Copilot 
+An AI assistant that supports productivity and content 
+generation.

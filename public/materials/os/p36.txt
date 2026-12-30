@@ -1,0 +1,57 @@
+6 
+VFS allows applications to work with different filesystems using common operations such as: 
+● open() 
+● read() 
+● write() 
+● close() 
+The application does not need to know the specific filesystem implementation for each 
+operation. 
+10. Linux File Systems 
+ext4 (Fourth Extended Filesystem) 
+ext4 is a commonly used Linux filesystem. 
+» Igor Brzeżek ITBlog 
+Linux Kernel - Virtual File System | PDF 
+📁 Hard Disks and File Systems 
+5 
+Features of ext4: 
+● Supports large files and filesystems. 
+● Uses journaling. 
+● Supports extents for efficient storage of file data. 
+● Supports filesystem metadata management. 
+● Provides filesystem reliability and performance improvements. 
+Journaling 
+Journaling records certain filesystem changes in a journal before they are applied to the 
+filesystem. 
+Purpose: Helps filesystem recovery and consistency after unexpected shutdowns or crashes. 
+Inodes 
+An inode is a filesystem data structure that stores metadata about a file.
+
+None
+An inode generally contains: 
+● File permissions. 
+● Owner and group. 
+● File size. 
+● Timestamps. 
+● References to data blocks. 
+Important: An inode does not normally store the filename. Filenames are stored in directory 
+entries that associate names with inode numbers. 
+Directory Structure 
+Directories organize files and other directories in a hierarchical structure. 
+● Root directory: / 
+● Parent directory: Directory containing another directory or file. 
+● Subdirectory: Directory inside another directory. 
+Free Space Management 
+Linux filesystems manage available disk space to allocate storage for files. 
+● Track free blocks. 
+● Allocate blocks to files. 
+● Release blocks when files are deleted. 
+● Maintain filesystem metadata. 
+Disk Scheduling and I/O Scheduler 
+The I/O scheduler manages how disk I/O requests are processed and ordered. 
+● Helps manage storage requests. 
+● May improve throughput or latency. 
+● Different schedulers are suited to different storage devices and workloads. 
+Mounting and Unmounting File Systems 
+Mounting: Attaches a filesystem to a directory called a mount point. 
+Example: 
+sudo mount /dev/sdb1 /mnt

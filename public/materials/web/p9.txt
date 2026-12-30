@@ -1,0 +1,182 @@
+JavaScript
+5.1 Definition 
+A data type defines the kind of value that a variable can contain and the operations that can be 
+performed on that value. 
+JavaScript data types are broadly divided into: 
+1. Primitive data types 
+2. Non-primitive data types 
+ 
+6. PRIMITIVE DATA TYPES 
+Primitive values represent single, simple values. 
+The main JavaScript primitive types are: 
+1. Number 
+2. String 
+3. Boolean 
+4. Undefined 
+5. Null 
+6. BigInt 
+7. Symbol 
+ 
+6.1 Number 
+The number type represents numeric values, including integers and floating-point numbers. 
+let age = 20; 
+let price = 99.50; 
+6.2 String 
+A string represents a sequence of characters. 
+Strings can be written using: 
+● Single quotes 
+● Double quotes 
+● Backticks
+
+JavaScript
+JavaScript
+JavaScript
+None
+JavaScript
+let name = "Rahul"; 
+let city = 'Lucknow'; 
+let message = `Hello`; 
+6.3 Boolean 
+Boolean represents one of two logical values: 
+● true 
+● false 
+let isLoggedIn = true; 
+let isAdmin = false; 
+6.4 Undefined 
+A variable that has been declared but has not been assigned a value has the value undefined. 
+let age; 
+console.log(age); 
+Output: 
+undefined 
+6.5 Null 
+null represents the intentional absence of a value. 
+let selectedUser = null; 
+It means that currently there is no user value stored. 
+6.6 BigInt 
+BigInt is used for integers larger than the safe range of the normal Number type.
+
+JavaScript
+JavaScript
+JavaScript
+let bigNumber = 123456789012345678901234567890n; 
+The n at the end represents a BigInt literal. 
+6.7 Symbol 
+A Symbol creates a unique primitive value. 
+let id = Symbol("id"); 
+Symbols are commonly used when unique property keys are required. 
+ 
+7. NON-PRIMITIVE DATA TYPES 
+Complex values can contain collections or structured data. 
+Important examples include: 
+● Objects 
+● Arrays 
+● Functions 
+7.1 Object 
+An object stores data in key-value pairs. 
+let student = { 
+    name: "Rahul", 
+    age: 20, 
+    course: "BCA" 
+}; 
+Here: 
+● name → key
+
+JavaScript
+JavaScript
+JavaScript
+None
+JavaScript
+● "Rahul" → value 
+● age → key 
+● 20 → value 
+Accessing a property: 
+console.log(student.name); 
+7.2 Array 
+An array stores multiple values in an ordered collection. 
+let fruits = ["Apple", "Mango", "Banana"]; 
+Array indexes start from 0. 
+console.log(fruits[0]); 
+Output: 
+Apple 
+7.3 Function 
+Functions are also values in JavaScript. 
+function greet() { 
+    console.log("Hello"); 
+} 
+A function can be stored in a variable:
+
+JavaScript
+const greet = function() { 
+    console.log("Hello"); 
+}; 
+ 
+ 
+ 
+8. OPERATORS IN JAVASCRIPT 
+An operator is a symbol or keyword used to perform an operation on one or more values or expressions. 
+This unit covers: 
+1. Arithmetic operators 
+2. Comparison operators 
+3. Logical operators 
+9. ARITHMETIC OPERATORS 
+Arithmetic operators perform mathematical calculations. 
+Operator 
+Meaning 
+Example 
++ 
+Addition 
+10 + 5 
+- 
+Subtraction 
+10 - 5 
+* 
+Multiplication 
+10 * 5 
+/ 
+Division 
+10 / 5 
+% 
+Remainder 
+10 % 3 
+** 
+Exponentiation 
+2 ** 3 
+Example 1
+
+JavaScript
+JavaScript
+let a = 10; 
+let b = 5; 
+ 
+console.log(a + b); 
+console.log(a - b); 
+console.log(a * b); 
+console.log(a / b); 
+ 
+10. COMPARISON OPERATORS 
+Comparison operators compare values and normally produce a Boolean result. 
+Operator 
+Meaning 
+== 
+Loose equality 
+=== 
+Strict equality 
+!= 
+Loose inequality 
+!== 
+Strict inequality 
+> 
+Greater than 
+< 
+Less than 
+>= 
+Greater than or equal 
+to 
+<= 
+Less than or equal to 
+ 
+Example 
+let age = 20; 
+ 
+console.log(age >= 18); 
+Output:

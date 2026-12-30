@@ -1,0 +1,18 @@
+|          |          | 
+            Events    Event Object  Propagation 
+                                    | 
+                              +-----+-----+ 
+                              |           | 
+                           Capturing   Bubbling 
+                                    
+                         Debugging 
+                             | 
+                    Developer Tools 
+                             | 
+                  +----------+----------+ 
+                  |                     | 
+               Elements              Console 
+                                       | 
+                                    Errors 
+                                       | 
+                                  Breakpoints

@@ -1,0 +1,76 @@
+Module 2 
+Prompt Patterns and Design Techniques 
+Prompt patterns are structured approaches to designing prompts that guide AI to produce high-quality, accurate, and 
+relevant outputs. Design techniques enhance prompt effectiveness for specific tasks. 
+ 
+1. Chain-of-Thought (CoT) Prompting 
+Definition 
+● Chain-of-Thought prompting is a technique where you instruct the AI to reason step-by-step before providing the 
+final answer.
+ 
+● Encourages structured reasoning, rather than jumping directly to a conclusion.
+ 
+Purpose 
+1. Helps AI handle complex reasoning tasks (math, logic, multi-step problem-solving).
+ 
+2. Reduces errors caused by skipping intermediate steps.
+ 
+3. Makes AI’s reasoning transparent for verification.
+ 
+How it Works 
+● Instead of asking:
+
+
+ “What is 25 × 17?”
+
+ 
+● You prompt:
+
+
+ “Explain step by step how to calculate 25 × 17, then give the final answer.”
+
+ 
+Benefits 
+● Improves accuracy for multi-step problems.
+ 
+● Generates intermediate reasoning that can be verified or corrected.
+ 
+● Useful in teaching, reasoning explanations, and decision-making tasks.
+
+None
+None
+Example 
+Prompt: 
+You are a math tutor. Solve 48 ÷ 6 × (2 + 4) step by step. Show all your 
+reasoning before giving the answer. 
+AI Output (Example): 
+1. First, calculate inside the parentheses: 2 + 4 = 6
+ 
+2. Then, divide: 48 ÷ 6 = 8
+ 
+3. Finally, multiply: 8 × 6 = 48
+ Answer: 48
+ 
+ 
+2. Question Refinement 
+Definition 
+● Question Refinement is a prompt design technique where the initial question or task is rephrased or clarified to 
+make it more precise, specific, and answerable by the AI.
+ 
+Purpose 
+1. Reduces ambiguity in AI prompts.
+ 
+2. Helps AI provide relevant, accurate, and complete responses.
+ 
+3. Enables iterative improvement of prompts based on AI’s responses.
+ 
+How it Works 
+● Start with a general or vague question.
+ 
+● Analyze AI output.
+ 
+● Refine the question by adding context, constraints, or clarifying instructions.
+ 
+Example 
+Initial Prompt (Vague): 
+Tell me about climate change.

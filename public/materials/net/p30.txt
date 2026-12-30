@@ -1,0 +1,130 @@
+Flow Identification 
+Not available 
+Uses Flow Label field in 
+header for packet flow 
+identification 
+Checksum Field 
+Present 
+Not present 
+Address Classes 
+Has address classes (A, 
+B, C, D, E) 
+No concept of address 
+classes 
+ 
+ 
+Data Communication and Transport Layer Basics 
+ 
+1. How Applications Send and Receive Data 
+1.1 Overview 
+● Applications communicate over networks using sockets, which are endpoints for 
+sending/receiving data.
+ 
+● Sockets can use TCP (reliable) or UDP (fast, connectionless) protocols.
+ 
+ 
+1.2 Sending Data
+
+1. Application creates a socket.
+ 
+2. Specifies protocol (TCP/UDP) and destination IP/port.
+ 
+3. Sends data using:
+ 
+○ send() or write() in TCP
+ 
+○ sendto() in UDP
+ 
+1.3 Receiving Data 
+1. Application binds a socket to a local port.
+ 
+2. Waits for incoming packets using:
+ 
+○ recv() in TCP
+ 
+○ recvfrom() in UDP
+ 
+3. Processes received data.
+ 
+Key Points: 
+● Applications don’t need to manage low-level packet routing; handled by TCP/IP stack.
+ 
+● Ports allow multiple applications to use the same network interface.
+ 
+
+Differences between TCP and UDP 
+What is Transmission Control Protocol (TCP)? 
+TCP (Transmission Control Protocol) is one of the main protocols of the Internet protocol suite. 
+It lies between the Application and Network Layers which are used in providing reliable delivery 
+services. It is a connection-oriented protocol for communications that helps in the exchange of 
+messages between different devices over a network. The Internet Protocol (IP), which establishes 
+the technique for sending data packets between computers, works with TCP.
+
+Transmission Control Protocol 
+Features of TCP 
+● TCP keeps track of the segments being transmitted or received by assigning numbers 
+to every single one of them. 
+● Flow control limits the rate at which a sender transfers data. This is done to ensure 
+reliable delivery. 
+● TCP implements an error control mechanism for reliable data transfer. 
+● TCP takes into account the level of congestion in the network. 
+Applications of TCP 
+● World Wide Web (WWW) : When you browse websites, TCP ensures reliable data 
+transfer between your browser and web servers. 
+● Email : TCP is used for sending and receiving emails. Protocols like SMTP (Simple 
+Mail Transfer Protocol) handle email delivery across servers.
+
+● File Transfer Protocol (FTP) : FTP relies on TCP to transfer large files securely. 
+Whether you’re uploading or downloading files, TCP ensures data integrity. 
+●  
+Advantages of TCP 
+● It is reliable for maintaining a connection between Sender and Receiver. 
+● It is responsible for sending data in a particular sequence. 
+● Its operations are not dependent on Operating System . 
+● It allows and supports many routing protocols. 
+● It can reduce the speed of data based on the speed of the receiver. 
+Disadvantages of TCP 
+● It is slower than UDP and it takes more bandwidth. 
+● Slower upon starting of transfer of a file. 
+What is User Datagram Protocol (UDP)? 
+User Datagram Protocol (UDP) is a Transport Layer protocol. UDP is a part of the Internet 
+Protocol suite, referred to as the UDP/IP suite. Unlike TCP, it is an unreliable and connectionless 
+protocol. So, there is no need to establish a connection before data transfer. The UDP helps to 
+establish low-latency and loss-tolerating connections establish over the network. The UDP 
+enables process-to-process communication.
+
+User Datagram Protocol 
+Features of UDP 
+● Used for simple request-response communication when the size of data is less and 
+hence there is lesser concern about flow and error control. 
+● It is a suitable protocol for multicasting as UDP supports packet Application of UDP 
+● Real-Time Multimedia Streaming : UDP is ideal for streaming audio and video 
+content. Its low-latency nature ensures smooth playback, even if occasional data loss 
+occurs. 
+● Online Gaming : Many online games rely on UDP for fast communication between 
+players. 
+● Routing Update Protocols : Some routing protocols, like RIP (Routing Information 
+Protocol), utilize UDP for exchanging routing information among routers. 
+Advantages of UDP 
+● It does not require any connection for sending or receiving data. 
+● Broadcast and Multicast are available in UDP. 
+● UDP can operate on a large range of networks. 
+Disadvantages of UDP 
+● We can not have any way to acknowledge the successful transfer of data.
+
+● UDP cannot have the mechanism to track the sequence of data. 
+● UDP is connectionless, and due to this, it is unreliable to transfer  
+Where TCP is Used? 
+● Sending Emails 
+● Transferring Files 
+● Web Browsing 
+Where UDP is Used? 
+● Gaming 
+● Video Streaming 
+● Online Video Chats 
+Differences between TCP and UDP 
+Basis 
+Transmission Control Protocol 
+(TCP) 
+User Datagram Protocol 
+(UDP)

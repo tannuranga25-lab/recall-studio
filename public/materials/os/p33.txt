@@ -1,0 +1,56 @@
+None
+They help prevent conflicts when multiple processes access shared data. 
+Process Control and Monitoring 
+Command 
+Purpose 
+ps 
+Displays process information. 
+ps aux 
+Displays detailed information about running 
+processes. 
+top 
+Displays live process and system resource 
+information. 
+kill 
+Sends a signal to a process. 
+nice 
+Starts a process with a specified scheduling priority. 
+renice 
+Changes the nice value of an existing process. 
+Examples: 
+ps aux 
+top 
+kill 1234 
+nice -n 10 command 
+Note: kill sends a signal to a process. It does not always immediately terminate the process. 
+8. Memory Concepts 
+Physical Memory
+
+Physical memory refers to the actual RAM installed in a computer. 
+Virtual Memory 
+Virtual memory is a memory management technique that provides processes with virtual 
+address spaces and allows the OS to manage memory beyond the available physical RAM. 
+Memory Management in Linux 
+Linux manages memory using: 
+● Physical RAM. 
+● Virtual address spaces. 
+● Page tables. 
+● Paging. 
+● Demand paging. 
+● Swap space. 
+Paging 
+Paging divides memory into fixed-size units. 
+● Pages: Units of virtual memory. 
+● Frames: Units of physical memory. 
+The operating system maps virtual pages to physical memory frames. 
+Demand Paging 
+Demand paging loads pages into physical memory when they are needed rather than loading 
+every page at the beginning of program execution. 
+Swap Space 
+Swap space is disk storage used by Linux to support memory management. 
+● Helps when physical memory is under pressure. 
+● Can store memory pages that are not currently needed in RAM. 
+● Is slower than RAM. 
+Monitoring Memory Usage 
+Command 
+Purpose

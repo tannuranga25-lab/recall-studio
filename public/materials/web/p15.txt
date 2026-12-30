@@ -1,0 +1,82 @@
+None
+JavaScript
+None
+JavaScript
+None
+true 
+ 
+ 
+10.1 == vs === 
+== compares values after possible type conversion. 
+console.log(5 == "5"); 
+Output: 
+true 
+=== compares both value and type. 
+console.log(5 === "5"); 
+Output: 
+false 
+ 
+11. LOGICAL OPERATORS 
+Logical operators are used to combine or modify conditions. 
+Operator 
+Name 
+Meaning
+
+JavaScript
+JavaScript
+None
+JavaScript
+&& 
+AND 
+Both conditions should be 
+true 
+` 
+ 
+` 
+! 
+NOT 
+Reverses a Boolean result 
+ 
+11.1 AND (&&) 
+let age = 20; 
+let hasId = true; 
+ 
+console.log(age >= 18 && hasId); 
+Both conditions are true, so the result is true. 
+ 
+11.2 OR (||) 
+let isStudent = false; 
+let isEmployee = true; 
+ 
+console.log(isStudent || isEmployee); 
+At least one condition is true. 
+Result: 
+true 
+11.3 NOT (!) 
+let isLoggedIn = false;
+
+None
+JavaScript
+console.log(!isLoggedIn); 
+Result: 
+true 
+12. CONTROL STRUCTURES 
+12.1 Definition 
+Control structures are programming constructs that control the order in which statements are 
+executed. 
+They are mainly used for: 
+● Decision making 
+● Repetition 
+This unit covers: 
+● if 
+● if...else 
+● else if 
+● switch 
+● loops 
+13. if STATEMENT 
+The if statement executes a block of code when a condition is true. 
+Syntax 
+if (condition) { 
+    // statements 
+} 
+Example 1

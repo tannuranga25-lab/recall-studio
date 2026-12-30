@@ -1,0 +1,25 @@
+JavaScript
+HTML
+JavaScript
+None
+Example 3 – Tag Selector 
+const paragraph = document.querySelector("p"); 
+This selects the first <p> element. 
+Important Point 
+If multiple elements match the selector, querySelector() returns only the first matching element. 
+ 
+6. querySelectorAll() 
+Definition: querySelectorAll() is a DOM method that returns all elements matching a specified CSS 
+selector. 
+Example 
+HTML: 
+<p class="message">First</p> 
+<p class="message">Second</p> 
+<p class="message">Third</p> 
+JavaScript: 
+const messages = document.querySelectorAll(".message"); 
+ 
+console.log(messages.length); 
+Output: 
+3 
+All three elements are selected.

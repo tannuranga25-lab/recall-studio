@@ -1,0 +1,117 @@
+JavaScript
+JavaScript
+Loop 
+Main Use 
+for 
+Useful when iteration is controlled by initialization, condition and 
+update 
+while 
+Useful when repetition depends mainly on a condition 
+do...while 
+Useful when the body must execute at least once 
+ 
+22. FUNCTIONS 
+22.1 Definition 
+A function is a reusable block of code designed to perform a specific task. 
+Functions help reduce code duplication and improve program organization. 
+General Syntax 
+function functionName(parameters) { 
+    // function body 
+} 
+23. FUNCTION DECLARATION 
+A function declaration defines a function using the function keyword. 
+Example 1 
+function greet() { 
+    console.log("Hello!"); 
+} 
+greet(); 
+Example 2 – Parameter
+
+JavaScript
+JavaScript
+JavaScript
+None
+function greet(name) { 
+    console.log("Hello " + name); 
+} 
+ 
+greet("Rahul"); 
+Example 3 – Multiple Parameters 
+function add(a, b) { 
+    console.log(a + b); 
+} 
+ 
+add(10, 20); 
+Example 4 – Return Value 
+function add(a, b) { 
+    return a + b; 
+} 
+ 
+let result = add(10, 20); 
+ 
+console.log(result); 
+Output: 
+30 
+ 
+24. Parameters and Arguments 
+A parameter is a variable listed in a function definition. 
+An argument is the actual value passed to the function when it is called.
+
+JavaScript
+JavaScript
+None
+function greet(name) { 
+    console.log(name); 
+} 
+ 
+greet("Rahul"); 
+Here: 
+● name → parameter 
+● "Rahul" → argument 
+25. return STATEMENT 
+The return statement sends a value back from a function. 
+function square(number) { 
+    return number * number; 
+} 
+ 
+let result = square(5); 
+ 
+console.log(result); 
+Output: 
+25 
+ 
+26. FUNCTION EXPRESSION 
+Definition 
+A function expression is a function that is created and assigned to a variable.
+
+JavaScript
+JavaScript
+JavaScript
+Example 1 
+const add = function(a, b) { 
+    return a + b; 
+}; 
+ 
+console.log(add(10, 20)); 
+Example 2 
+const message = function() { 
+    return "Welcome to JavaScript"; 
+}; 
+ 
+console.log(message()); 
+ 
+27. FUNCTION DECLARATION vs FUNCTION 
+EXPRESSION 
+Function Declaration 
+Function Expression 
+Uses function declaration syntax 
+Function is assigned to a variable 
+Has a function name 
+Can be anonymous 
+Example: function add(){} 
+Example: const add = function(){} 
+ 
+Example 
+Function declaration: 
+function add(a, b) { 
+    return a + b;

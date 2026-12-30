@@ -1,0 +1,502 @@
+import { ModelFields } from "./Learning.jsx";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
+import {
+  LayoutDashboard,
+  Trash2,
+  AudioLines,
+  BookOpen,
+  Check,
+  ChevronRight,
+  ExternalLink,
+  Eye,
+  EyeOff,
+  History,
+  KeyRound,
+  LoaderCircle,
+  Mic2,
+  Pause,
+  Play,
+  Plus,
+  SlidersHorizontal,
+  X,
+} from "lucide-react";
+import { averageGap, clock, metrics, noteConcepts } from "./grader.js";
+
+export const metricNames = {
+  coverage: "Coverage",
+  correctness: "Correctness",
+  clarity: "Clarity",
+};
+export function Brand() {
+  return (
+    <div className="brand">
+      <span className="brand-icon">
+        <AudioLines size={22} strokeWidth={2.3} />
+      </span>
+      Recall<span className="brand-light">Studio</span>
+    </div>
+  );
+}
+export function Header({
+  onNotes,
+  onDashboard,
+  onHistory,
+  onKeys,
+  hasKeys,
+  verified,
+  locked,
+}) {
+  const status = hasKeys
+    ? verified
+      ? "API connected"
+      : "Keys configured"
+    : "Offline free mode";
+  return (
+    <header className="topbar">
+      <div className="nav-inner">
+        <Brand />
+        <div className="nav-actions">
+          <button
+            title="My notes"
+            aria-label="My notes"
+            disabled={locked}
+            onClick={onNotes}
+          >
+            <BookOpen />
+            <span>My notes</span>
+          </button>
+          <button
+            title="Learning dashboard"
+            disabled={locked}
+            onClick={onDashboard}
+          >
+            <LayoutDashboard />
+            <span>Dashboard</span>
+          </button>
+          <button
+            disabled={locked}
+            onClick={onHistory}
+            title="History & Calibration"
+          >
+            <History />
+            <span>History &amp; Calibration</span>
+          </button>
+          <button
+            onClick={onKeys}
+            className="nav-key"
+            aria-label={"API Keys · " + status}
+          >
+            <i
+              className={
+                "dot " + (verified ? "green" : hasKeys ? "slate" : "amber")
+              }
+            />
+            <span>API Keys</span>
+            <small>{status}</small>
+          </button>
+        </div>
+      </div>
+    </header>
+  );
+}
+export function Hero({ session, audio, onNew, locked, playbackError }) {
+  const player = useRef(null);
+  const [playing, setPlaying] = useState(false),
+    [position, setPosition] = useState(0);
+  useEffect(() => {
+    setPosition(0);
+    setPlaying(false);
+  }, [audio, session.id]);
+  useEffect(() => {
+    if (locked) player.current?.pause();
+  }, [locked]);
+  const hasSummary = !!(audio || session.result);
+  const points = useMemo(
+    () => (hasSummary ? noteConcepts(session.notes).length : 0),
+    [hasSummary, session.notes],
+  );
+  const duration = session.duration || 0;
+  async function play() {
+    try {
+      playing ? player.current.pause() : await player.current.play();
+    } catch {
+      playbackError("Playback is unavailable for this recording.");
+    }
+  }
+  return (
+    <>
+      <div className="page-heading">
+        <div>
+          <h1>Recall workspace</h1>
+          <p>Explain a topic from memory. Check it against your notes.</p>
+        </div>
+        <button disabled={locked} className="button white" onClick={onNew}>
+          <Plus size={16} />
+          New session
+        </button>
+      </div>
+      {(audio || session.result) && (
+        <section className="session-hero">
+          <div className="hero-copy">
+            <span className="hero-tag">
+              <span className="small-dot" />
+              {session.result ? "Reviewed session" : "Practice session"}
+            </span>
+            <h2>{session.title || "Untitled recall session"}</h2>
+            <div className="hero-meta">
+              <span>
+                <BookOpen />
+                {points} note {points === 1 ? "point" : "points"}
+              </span>
+              <b>·</b>
+              <span>
+                <Mic2 />
+                {session.source}
+              </span>
+            </div>
+          </div>
+          <div className="hero-audio">
+            <div className="track-label">
+              <span>
+                <AudioLines size={14} />
+                Session audio
+              </span>
+              <span className="mono">
+                {audio ? clock(position) + " / " + clock(duration) : "––:––"}
+              </span>
+            </div>
+            <div className="track">
+              <button
+                className="round-play"
+                onClick={play}
+                disabled={!audio || locked}
+                aria-label={playing ? "Pause playback" : "Play recording"}
+              >
+                {playing ? <Pause size={17} /> : <Play size={17} />}
+              </button>
+              <div className={"wave-track" + (!audio ? " no-audio" : "")}>
+                <div className="progress-track">
+                  <i
+                    style={{
+                      width: (duration ? (position / duration) * 100 : 0) + "%",
+                    }}
+                  />
+                </div>
+                {audio && (
+                  <input
+                    type="range"
+                    aria-label="Seek recording"
+                    min="0"
+                    max={Math.max(0.01, duration)}
+                    step=".1"
+                    value={Math.min(position, duration)}
+                    onChange={(e) => {
+                      const t = Number(e.target.value);
+                      if (player.current) {
+                        player.current.currentTime = t;
+                        setPosition(t);
+                      }
+                    }}
+                  />
+                )}
+              </div>
+            </div>
+            {audio && (
+              <audio
+                ref={player}
+                src={audio}
+                preload="metadata"
+                onPlay={() => setPlaying(true)}
+                onPause={() => setPlaying(false)}
+                onTimeUpdate={(e) => setPosition(e.currentTarget.currentTime)}
+                onEnded={() => setPlaying(false)}
+              />
+            )}
+            <small>
+              {audio
+                ? "Drag the timeline to seek."
+                : session.audioSaved
+                  ? "Opening saved recording…"
+                  : session.duration
+                    ? "No audio attached to this session."
+                    : "Record a take to enable playback."}
+            </small>
+          </div>
+        </section>
+      )}
+    </>
+  );
+}
+export function Dialog({ title, drawer, close, children, locked = false }) {
+  const ref = useRef(null),
+    id = useId();
+  useEffect(() => {
+    const el = ref.current;
+    const prior = document.activeElement;
+    el.showModal();
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      el.close();
+      document.body.style.overflow = prev;
+      prior?.focus?.();
+    };
+  }, []);
+  return (
+    <dialog
+      ref={ref}
+      aria-label={title}
+      id={id}
+      className={drawer ? "drawer" : "modal"}
+      onCancel={(e) => {
+        e.preventDefault();
+        if (!locked) close();
+      }}
+      onClick={(e) => {
+        if (!locked && e.target === ref.current) {
+          const box = ref.current.getBoundingClientRect();
+          if (
+            e.clientX < box.left ||
+            e.clientX > box.right ||
+            e.clientY < box.top ||
+            e.clientY > box.bottom
+          )
+            close();
+        }
+      }}
+    >
+      <button
+        type="button"
+        className={"icon-button dialog-x" + (!drawer ? " inverse" : "")}
+        onClick={close}
+        disabled={locked}
+        aria-label="Close dialog"
+      >
+        <X size={17} />
+      </button>
+      {children}
+    </dialog>
+  );
+}
+export function KeysDialog({ keys, save, close, managed, models }) {
+  const [chosen, setChosen] = useState(models);
+  const [draft, setDraft] = useState(keys),
+    [show, setShow] = useState({}),
+    [checking, setChecking] = useState(false);
+  async function apply() {
+    setChecking(true);
+    await save(
+      { groq: draft.groq.trim(), gemini: draft.gemini.trim() },
+      chosen,
+    );
+  }
+  if (managed)
+    return (
+      <Dialog title="Provider settings" close={close}>
+        <div className="question-box">
+          <h2>Server-managed providers</h2>
+          <p>
+            Provider keys and models are configured on the server. Personal
+            coaching sessions stay in this browser.
+          </p>
+          <ModelFields models={models} managed />
+        </div>
+      </Dialog>
+    );
+  return (
+    <Dialog title="API Keys" close={close} locked={checking}>
+      <div className="modal-banner">
+        <div className="modal-key">
+          <KeyRound size={23} />
+        </div>
+      </div>
+      <div className="modal-main">
+        <h2>Your API keys</h2>
+        <p className="muted modal-lede">
+          Start free with local grading, or connect a provider for AI feedback
+          on your explanations.
+        </p>
+        {[
+          [
+            "groq",
+            "Groq",
+            "Whisper transcription & optional grading",
+            "https://console.groq.com/keys",
+          ],
+          [
+            "gemini",
+            "Google Gemini",
+            "Preferred AI grader",
+            "https://aistudio.google.com/apikey",
+          ],
+        ].map(([id, label, detail, href]) => (
+          <div className="key-field" key={id}>
+            <div className="field-top">
+              <label htmlFor={"key-" + id}>{label}</label>
+              <a href={href} target="_blank" rel="noreferrer">
+                Get key <ExternalLink size={12} />
+              </a>
+            </div>
+            <small>{detail}</small>
+            <div className="secret">
+              <input
+                id={"key-" + id}
+                type={show[id] ? "text" : "password"}
+                autoComplete="off"
+                spellCheck="false"
+                placeholder={"Enter " + label + " API key"}
+                value={draft[id]}
+                onChange={(e) => setDraft({ ...draft, [id]: e.target.value })}
+              />
+              <button
+                className="icon-button"
+                onClick={() => setShow({ ...show, [id]: !show[id] })}
+                aria-label={(show[id] ? "Hide " : "Show ") + label + " key"}
+              >
+                {show[id] ? <EyeOff /> : <Eye />}
+              </button>
+            </div>
+          </div>
+        ))}
+        <ModelFields models={chosen} change={setChosen} />
+        <p className="privacy-note">
+          <KeyRound size={14} />
+          Keys stay in this browser. Connected providers receive the audio or
+          text they process.
+        </p>
+        <div className="modal-actions">
+          <button
+            disabled={checking}
+            className="button white"
+            onClick={async () => {
+              setChecking(true);
+              await save({ groq: "", gemini: "" });
+            }}
+          >
+            {keys.groq || keys.gemini
+              ? "Switch to offline"
+              : "Continue offline"}
+          </button>
+          <button
+            className="button blue"
+            disabled={checking || !(draft.groq.trim() || draft.gemini.trim())}
+            onClick={apply}
+          >
+            {checking ? <LoaderCircle className="spin" /> : <Check />}Save keys
+          </button>
+        </div>
+      </div>
+    </Dialog>
+  );
+}
+export function HistoryDrawer({ history, close, open, remove }) {
+  const [deleting, setDeleting] = useState(""),
+    [message, setMessage] = useState("");
+  async function erase(item) {
+    if (
+      !window.confirm(
+        "Delete the session “" +
+          item.title +
+          "”, including its saved recording, feedback and hand scores?",
+      )
+    )
+      return;
+    setDeleting(item.id);
+    try {
+      setMessage(await remove(item));
+    } catch (e) {
+      setMessage(e.message);
+    } finally {
+      setDeleting("");
+    }
+  }
+  const gap = averageGap(history),
+    marked = history.filter((s) => s.manual).length;
+  return (
+    <Dialog
+      title="History & Calibration"
+      close={close}
+      drawer
+      locked={!!deleting}
+    >
+      <div className="drawer-head">
+        <span className="tile">
+          <History />
+        </span>
+        <h2>History &amp; calibration</h2>
+        <p className="muted">Sessions saved in this browser.</p>
+      </div>
+      <div className="history-summary">
+        <div>
+          <strong>{history.length}</strong>
+          <small>Saved sessions</small>
+        </div>
+        <div>
+          <strong>{marked}</strong>
+          <small>Hand-graded</small>
+        </div>
+        <div>
+          <strong>{gap ?? "—"}</strong>
+          <small>Mean gap · pts</small>
+        </div>
+      </div>
+      <div className="drawer-content">
+        {message && (
+          <p role="status" className="shelf-message">
+            {message}
+          </p>
+        )}
+        {history.length ? (
+          history.map((s) => (
+            <div className="history-record" key={s.id}>
+              <button
+                className="history-item"
+                disabled={!!deleting}
+                onClick={() => open(s)}
+              >
+                <span className="field-top">
+                  <small>
+                    {new Date(s.date).toLocaleString([], {
+                      month: "short",
+                      day: "numeric",
+                      hour: "2-digit",
+                      minute: "2-digit",
+                    })}
+                  </small>
+                  <ChevronRight size={16} />
+                </span>
+                <strong>{s.title}</strong>
+                <span className="history-scores">
+                  {metrics.map((k) => (
+                    <span key={k}>
+                      {metricNames[k]} <b>{s.result[k] ?? "—"}</b>
+                    </span>
+                  ))}
+                </span>
+                <small>
+                  {s.result.engine}
+                  {s.manual ? " · Marked by hand" : ""}
+                </small>
+              </button>
+              <button
+                className="delete-action"
+                disabled={!!deleting}
+                aria-label={"Delete session " + s.title}
+                onClick={() => erase(s)}
+              >
+                <Trash2 />
+                Delete session
+              </button>
+            </div>
+          ))
+        ) : (
+          <div className="empty-history">
+            <SlidersHorizontal />
+            <h3>No saved sessions yet</h3>
+            <p>Grade your first recall to see it here.</p>
+          </div>
+        )}
+      </div>
+    </Dialog>
+  );
+}

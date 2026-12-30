@@ -1,0 +1,51 @@
+JavaScript
+HTML
+JavaScript
+HTML
+Definition: createElement() is a DOM method used to create a new HTML element using JavaScript. 
+Example 
+const paragraph = document.createElement("p"); 
+ 
+paragraph.textContent = "This is a new paragraph."; 
+The element has been created in memory, but it is not yet added to the webpage. 
+ 
+14. ADDING ELEMENTS TO THE DOM 
+14.1 appendChild() 
+Definition: appendChild() adds a node as the last child of a specified parent element. 
+Example 
+<ul id="list"></ul> 
+ 
+const list = document.getElementById("list"); 
+ 
+const item = document.createElement("li"); 
+ 
+item.textContent = "New Item"; 
+ 
+list.appendChild(item); 
+The final HTML becomes approximately: 
+<ul id="list"> 
+    <li>New Item</li>
+
+HTML
+JavaScript
+</ul> 
+Step-by-step 
+1. Select the parent element. 
+2. Create a new element. 
+3. Add content to the new element. 
+4. Append it to the parent. 
+ 
+15. REMOVING ELEMENTS FROM THE DOM 
+15.1 remove() 
+Definition: remove() is a DOM method used to remove an element from the document. 
+Example 
+HTML: 
+<p id="message">Delete this paragraph</p> 
+JavaScript: 
+const message = document.getElementById("message"); 
+ 
+message.remove(); 
+The paragraph is removed from the page. 
+ 
+16. COMPLETE DOM MANIPULATION EXAMPLE 
+Consider:

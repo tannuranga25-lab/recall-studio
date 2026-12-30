@@ -1,0 +1,114 @@
+None
+CSS
+   ↙        ↘ 
+Success    Failure 
+  ↓           ↓ 
+Data        Error 
+  ↓           ↓ 
+Display     Display 
+data        error 
+ 
+25. STYLING IN REACT 
+React components can be styled using different approaches. 
+This unit focuses on: 
+1. CSS Modules 
+2. Tailwind CSS 
+ 
+26. CSS MODULES 
+26.1 Definition 
+CSS Modules are a styling technique in which CSS class names are locally scoped to a component, 
+helping prevent naming conflicts between components. 
+Suppose we create: 
+Button.module.css 
+CSS: 
+.button { 
+    background-color: blue;
+
+None
+None
+    color: white; 
+    padding: 10px; 
+} 
+React component: 
+import styles from "./Button.module.css"; 
+ 
+function Button() { 
+    return ( 
+        <button className={styles.button}> 
+            Click Me 
+        </button> 
+    ); 
+} 
+The class is accessed through: 
+styles.button 
+Benefits of CSS Modules 
+● Styles are scoped to the component. 
+● Class-name conflicts are reduced. 
+● CSS remains separate from component logic. 
+● Components can have their own styles. 
+ 
+27. TAILWIND CSS 
+27.1 Definition 
+Tailwind CSS is a utility-first CSS framework that provides predefined utility classes for styling 
+elements directly in markup.
+
+CSS
+None
+Instead of creating a custom CSS class: 
+.button { 
+    background-color: blue; 
+    color: white; 
+    padding: 10px; 
+} 
+Tailwind allows styles to be applied using utility classes. 
+Example 
+function Button() { 
+    return ( 
+        <button className="bg-blue-500 text-white p-2"> 
+            Click Me 
+        </button> 
+    ); 
+} 
+Here: 
+● bg-blue-500 → background color 
+● text-white → text color 
+● p-2 → padding 
+Benefits 
+● Fast development 
+● Reusable utility classes 
+● Styling can be written directly in JSX 
+● Responsive design utilities are available 
+ 
+28. CSS MODULES VS TAILWIND CSS 
+CSS Modules 
+Tailwind CSS
+
+None
+Uses separate CSS files 
+Uses utility classes 
+Styles are scoped to components 
+Utilities are applied directly in JSX 
+Good for component-specific CSS 
+Good for rapid UI development 
+Developers write their own CSS rules Provides predefined utility classes 
+ 
+29. OPTIMIZATION IN REACT 
+29.1 What is Optimization? 
+Definition: Optimization is the process of improving an application's performance and reducing unnecessary 
+work while maintaining the required functionality. 
+React applications can sometimes render components more often than necessary. 
+React provides tools such as React.memo to help reduce unnecessary component rendering in suitable 
+cases. 
+ 
+30. React.memo 
+30.1 Definition 
+React.memo is a React optimization technique that allows a component to skip re-rendering when its 
+props have not changed. 
+Example 
+import { memo } from "react"; 
+ 
+const Student = memo(function Student({ name }) { 
+    console.log("Student rendered"); 
+ 
+    return <h2>{name}</h2>; 
+});

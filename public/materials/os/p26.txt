@@ -1,0 +1,84 @@
+None
+rm 
+Removes files. 
+rm file.txt 
+rm -r 
+Removes directories and contents 
+recursively. 
+rm -r folder 
+Important: rm permanently removes files in the normal command-line workflow. Always check 
+the path before deleting files. 
+5. User and Permissions 
+File Permission Model 
+Linux uses permissions to control who can read, write or execute files. 
+There are three permission groups: 
+● User (u): File owner. 
+● Group (g): Users belonging to the file's group. 
+● Others (o): All other users. 
+There are three basic permissions: 
+Permissio
+n 
+Symbo
+l 
+Numeric Value 
+Read 
+r 
+4 
+Write 
+w 
+2 
+Execute 
+x 
+1 
+Example: 
+-rwxr-xr--
+
+None
+None
+ 
+Group Permissio
+n 
+Meaning 
+Owner rwx 
+Read, write and 
+execute. 
+Group r-x 
+Read and execute. 
+Others r-- 
+Read only. 
+chmod 
+chmod changes file or directory permissions. 
+Example: 
+chmod 755 file.sh 
+● 
+Owner: 7 = read + write + execute. 
+● Group: 5 = read + execute. 
+● Others: 5 = read + execute. 
+Another example: 
+chmod +x script.sh 
+Explanation: Adds execute permission to the file. 
+chown 
+chown changes the ownership of a file or directory.
+
+None
+None
+sudo chown user file.txt 
+To change both owner and group: 
+sudo chown user:group file.txt 
+System Configuration: /etc 
+The /etc directory contains important system configuration files. 
+File 
+Purpose 
+/etc/passwd Contains user account information. 
+/etc/group Contains group information. 
+/etc/hostna
+me 
+Contains the system hostname. 
+/etc/hosts Maps hostnames to IP addresses locally. 
+/etc/fstab Contains filesystem mounting configuration. 
+Security: User Privilege and Access Control 
+● Regular User: Performs normal tasks without unrestricted system privileges. 
+● Root User: Has extensive administrative privileges. 
+● sudo: Allows authorized users to execute commands with elevated privileges. 
+● Access Control: Permissions determine who can read, write or execute files. 
+Example:

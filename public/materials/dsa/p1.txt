@@ -1,0 +1,110 @@
+Data Structures and Algorithms (DSA) – 
+1. Strings, Searching & Sorting 
+String Algorithms 
+A string is a sequence of characters. String algorithms are used to process, compare, search 
+and manipulate text. 
+Example: "Hello World" 
+Common string operations: 
+● Length: Find the number of characters. 
+● Concatenation: Join two strings. 
+● Comparison: Compare two strings. 
+● Substring: Extract part of a string. 
+● Searching: Find a character or pattern within a string. 
+String Processing Applications 
+String processing is used in: 
+● Text editors. 
+● Search engines. 
+● Spell checkers. 
+● Password validation. 
+● Text analysis. 
+● Data processing. 
+String Algorithms 
+Algorithm 
+Purpose 
+Naive String Matching 
+Checks a pattern at each possible position in a text. 
+KMP (Knuth-Morris-Pratt) Searches a pattern efficiently using previously matched 
+information.
+
+Rabin-Karp 
+Uses hashing to search for patterns. 
+Advanced Pattern Matching 
+Pattern matching finds a particular sequence of characters inside a larger string. 
+Example: 
+Text: HELLO WORLD 
+Pattern: WORLD 
+Result: Pattern is found inside the text. 
+● KMP: Avoids unnecessary comparisons using a prefix information table. 
+● Rabin-Karp: Uses hash values to compare candidate substrings. 
+● Pattern Matching: Used in searching, text processing and data retrieval. 
+Searching Algorithms 
+Searching algorithms find a specific element within a collection of data. 
+Linear Vs Binary Search via JavaScript 
+Binary Search - COMPUTER SCIENCE 
+Hunting Bugs with Git Bisect | Interrupt 
+8 
+Algorithm 
+Description 
+Time Complexity 
+Linear 
+Search 
+Checks elements one by one. 
+O(n) 
+Binary 
+Search 
+Repeatedly divides a sorted collection into 
+halves. 
+O(log n) 
+Important: Binary Search requires sorted data. 
+Sorting Algorithms 
+Sorting arranges data in a specific order, such as ascending or descending.
+
+Part 4.1: Mastering Sorting Algorithms: A Comprehensive Guide for Developers | by Afrahshaikh 
+| Medium 
+Algorithm 
+Description 
+Average Time 
+Complexity 
+Bubble Sort Repeatedly swaps adjacent elements when they are 
+out of order. 
+O(n²) 
+Selection 
+Sort 
+Selects the smallest element and places it in the 
+correct position. 
+O(n²) 
+Insertion 
+Sort 
+Inserts elements into their correct positions within a 
+sorted portion. 
+O(n²) 
+Merge Sort Divides the data and merges sorted parts. 
+O(n log n) 
+Quick Sort 
+Partitions data around a pivot. 
+O(n log n) 
+Heap Sort 
+Uses a heap to sort elements. 
+O(n log n) 
+Algorithm Comparisons 
+Algorithm 
+Best 
+Case 
+Average 
+Case 
+Worst 
+Case 
+Linear 
+Search 
+O(1) 
+O(n) 
+O(n) 
+Binary 
+Search 
+O(1) 
+O(log n) 
+O(log n) 
+Bubble Sort 
+O(n)* 
+O(n²) 
+O(n²)

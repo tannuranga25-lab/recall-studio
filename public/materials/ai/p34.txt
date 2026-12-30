@@ -1,0 +1,39 @@
+Students receive structured career suggestions, skill recommendations and interview preparation guidance. 
+6. Using Copilot 
+Meaning: 
+Microsoft Copilot is an AI-powered assistant developed by Microsoft that helps users perform tasks, generate 
+content, find information and improve productivity. 
+It uses artificial intelligence and natural language processing to understand user instructions and generate 
+responses. 
+Features of Microsoft Copilot: 
+1. Content Generation: Creates articles, emails, reports and summaries. 
+2. Question Answering: Answers questions using natural language. 
+3. Idea Generation: Suggests ideas for projects and activities. 
+4. Text Summarisation: Converts lengthy information into short summaries. 
+5. Image Generation: Can generate images from text prompts in supported experiences. 
+6. Productivity Support: Helps with tasks in supported Microsoft applications. 
+7. Code Assistance: Helps explain, generate and debug code through supported Copilot experiences. 
+Applications of Copilot 
+A. Microsoft Word 
+● Drafting documents. 
+● Correcting grammar. 
+● Summarising content. 
+● Rewriting paragraphs. 
+B. Microsoft Excel 
+● Analysing data. 
+● Creating formulas. 
+● Identifying trends. 
+● Summarising spreadsheets. 
+C. Microsoft PowerPoint 
+● Creating presentation drafts. 
+● Summarising documents into slides. 
+● Generating presentation content. 
+● Improving slide structure. 
+D. Microsoft Outlook 
+● Drafting professional emails. 
+● Summarising email conversations. 
+● Improving email tone. 
+● Preparing replies. 
+Note: Features and availability depend on the Copilot version, account, subscription and application. 
+Example of Using Copilot 
+Suppose a student wants to create a presentation about environmental protection.

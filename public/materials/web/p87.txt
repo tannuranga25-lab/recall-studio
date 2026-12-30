@@ -1,0 +1,28 @@
+None
+Shell
+Shell
+Shell
+None
+The command asks for project options. 
+Select: 
+Framework: React 
+Variant: JavaScript 
+Then move into the project: 
+cd my-react-app 
+Install dependencies: 
+npm install 
+Start the development server: 
+npm run dev 
+Vite then provides a local address where the React application can be opened in a browser. 
+Basic Process 
+Install Node.js 
+      ↓ 
+npm available 
+      ↓ 
+Create Vite project 
+      ↓ 
+Select React 
+      ↓ 
+npm install 
+      ↓ 
+npm run dev

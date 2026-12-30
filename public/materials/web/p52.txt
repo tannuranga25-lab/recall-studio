@@ -1,0 +1,52 @@
+None
+JavaScript
+1250 
+ 
+52. map() vs filter() vs reduce() 
+Method 
+Purpose 
+Returns 
+map() 
+Transform every element 
+New array 
+filter() 
+Select elements based on condition 
+New array 
+reduce() 
+Combine elements into one accumulated result 
+Single result/value 
+Simple way to remember 
+map → Transform 
+filter → Select 
+reduce → Combine 
+ 
+53. Combining map(), filter() AND reduce() 
+These methods can be chained. 
+Example 
+Suppose we have: 
+let numbers = [1, 2, 3, 4, 5, 6]; 
+We want to: 
+1. Select even numbers. 
+2. Double them. 
+3. Find their total.
+
+JavaScript
+None
+let result = numbers 
+    .filter(number => number % 2 === 0) 
+    .map(number => number * 2) 
+    .reduce((sum, number) => sum + number, 0); 
+ 
+console.log(result); 
+Step-by-step: 
+Original: 
+[1, 2, 3, 4, 5, 6] 
+ 
+filter(): 
+[2, 4, 6] 
+ 
+map(): 
+[4, 8, 12] 
+ 
+reduce(): 
+24

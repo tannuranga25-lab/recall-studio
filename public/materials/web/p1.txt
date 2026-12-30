@@ -1,0 +1,162 @@
+JavaScript
+  1. INTRODUCTION TO JAVASCRIPT 
+1.1 Definition of JavaScript 
+JavaScript is a high-level, interpreted programming language mainly used to add interactivity, dynamic 
+behavior, and logic to web pages and web applications. 
+JavaScript can run inside a web browser and can also run outside the browser using environments such as 
+Node.js. 
+In simple words 
+HTML defines the structure of a webpage. 
+CSS defines the appearance of a webpage. 
+JavaScript defines the behavior and functionality of a webpage. 
+Example 
+Consider a button on a webpage: 
+● HTML creates the button. 
+● CSS makes the button attractive. 
+● JavaScript can perform an action when the user clicks the button. 
+function showMessage() { 
+    alert("Welcome to JavaScript!"); 
+} 
+ 
+1.2 Why JavaScript is Used 
+JavaScript is commonly used to: 
+1. Make web pages interactive. 
+2. Validate user input. 
+3. Change webpage content dynamically. 
+4. Perform calculations. 
+5. Create animations and interactive interfaces. 
+6. Communicate with servers asynchronously.
+
+JavaScript
+JavaScript
+JavaScript
+7. Build complete web applications. 
+Examples of JavaScript usage 
+Example 1 – Button click 
+function greet() { 
+    alert("Hello Student!"); 
+} 
+Example 2 – Simple calculation 
+let price = 100; 
+let quantity = 3; 
+ 
+let total = price * quantity; 
+ 
+console.log(total); 
+ 
+1.3 Characteristics of JavaScript 
+Important characteristics include: 
+1. High-Level Language 
+JavaScript provides simple programming constructs that are easier for humans to understand. 
+2. Interpreted / Just-in-Time Executed 
+JavaScript code is executed by a JavaScript engine. Modern engines use techniques such as Just-In-Time 
+(JIT) compilation to improve performance. 
+3. Dynamically Typed 
+A variable does not need to be declared with a fixed data type. 
+let value = 10; 
+value = "Hello";
+
+JavaScript
+JavaScript
+The same variable can later contain a different type of value. 
+4. Case-Sensitive 
+JavaScript treats uppercase and lowercase letters differently. 
+let name = "Rahul"; 
+let Name = "Amit"; 
+name and Name are different variables. 
+5. Supports Object-Oriented Programming 
+JavaScript supports objects and concepts such as objects, methods, and prototypes. 
+6. Supports Functional Programming 
+Functions can be stored in variables, passed as arguments, and returned from other functions. 
+ 
+ 
+2. VARIABLES IN JAVASCRIPT 
+2.1 Definition 
+A variable is a named storage location used to store a value that can be accessed and used during 
+program execution. 
+JavaScript provides three main ways to declare variables: 
+1. var 
+2. let 
+3. const 
+ 
+Syntax 
+let variableName = value;
+
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+Example: 
+let age = 20; 
+Here: 
+● let → keyword 
+● age → variable name 
+● 20 → value 
+ 
+ 
+3. var, let and const 
+3.1 var 
+var is the older way of declaring variables in JavaScript. 
+Example 
+var name = "Rahul"; 
+console.log(name); 
+A var variable can be reassigned. 
+var age = 20; 
+age = 21; 
+console.log(age); 
+A var variable can also be redeclared within the same function/global scope. 
+var x = 10; 
+var x = 20; 
+console.log(x);
+
+None
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+Output: 
+20 
+3.2 let 
+let was introduced in ES6. 
+It is used when the value of a variable may change. 
+let age = 20; 
+age = 21; 
+console.log(age); 
+However, a let variable cannot be redeclared in the same scope. 
+let x = 10; 
+// let x = 20;   // Error 
+3.3 const 
+const is used when a variable should not be reassigned after initialization. 
+const pi = 3.14; 
+console.log(pi); 
+The following is not allowed: 
+const pi = 3.14; 
+// pi = 3.15;   // Error 
+A const variable must normally be initialized when it is declared.
+
+JavaScript
+JavaScript
+JavaScript
+const age = 20; 
+4. Scope of Variables 
+4.1 Definition of Scope 
+Scope is the region of a program in which a variable can be accessed. 
+JavaScript mainly deals with: 
+● Global scope 
+● Function scope 
+● Block scope 
+ 
+4.2 Global Scope 
+A variable declared outside functions or blocks can have global scope. 
+let college = "ABC College"; 
+function showCollege() { 
+    console.log(college); 
+} 
+showCollege(); 
+The function can access college. 
+4.3 Function Scope 
+A variable declared using var inside a function is function-scoped. 
+function test() { 
+    var message = "Hello"; 
+    console.log(message); 
+}

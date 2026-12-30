@@ -1,0 +1,163 @@
+JavaScript
+JavaScript
+let student = { 
+    name: "Rahul" 
+}; 
+ 
+student.course = "BCA"; 
+ 
+console.log(student); 
+ 
+30. ES6+ FEATURES 
+30.1 What is ES6? 
+ES6, also called ECMAScript 2015, is a major version of the ECMAScript standard that introduced 
+many important features to JavaScript. 
+This unit covers: 
+1. Arrow functions 
+2. Template literals 
+3. Destructuring 
+ 
+ 
+31. ARROW FUNCTIONS 
+31.1 Definition 
+An arrow function is a shorter syntax for writing a function expression, introduced in ES6. 
+Normal function 
+const add = function(a, b) { 
+    return a + b;
+
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+}; 
+Arrow function 
+const add = (a, b) => { 
+    return a + b; 
+}; 
+ 
+31.2 Short Arrow Function 
+If an arrow function has a single expression, the braces and return can be omitted. 
+const add = (a, b) => a + b; 
+Examples 
+Example 1 
+const square = n => n * n; 
+ 
+console.log(square(5)); 
+Example 2 
+const greet = name => `Hello ${name}`; 
+ 
+console.log(greet("Rahul")); 
+ 
+32. TEMPLATE LITERALS
+
+JavaScript
+JavaScript
+32.1 Definition 
+Template literals are strings written using backticks ( ) that allow embedded expressions using 
+${expression}. 
+They were introduced in ES6. 
+Traditional string concatenation 
+let name = "Rahul"; 
+let age = 20; 
+ 
+console.log("My name is " + name + " and I am " + age + " years old."); 
+Using template literals 
+let name = "Rahul"; 
+let age = 20; 
+ 
+console.log(`My name is ${name} and I am ${age} years old.`); 
+ 
+ 
+33. DESTRUCTURING 
+33.1 Definition 
+Destructuring is an ES6 feature that allows values from arrays or properties from objects to be 
+extracted and assigned to variables using a concise syntax. 
+There are two important forms: 
+1. Array destructuring 
+2. Object destructuring
+
+JavaScript
+None
+JavaScript
+JavaScript
+34. ARRAY DESTRUCTURING 
+Example 
+let numbers = [10, 20, 30]; 
+ 
+let [a, b, c] = numbers; 
+ 
+console.log(a); 
+console.log(b); 
+console.log(c); 
+Output: 
+10 
+20 
+30 
+ 
+ 
+Example 2 – Skipping values 
+let numbers = [10, 20, 30]; 
+ 
+let [a, , c] = numbers; 
+ 
+console.log(a); 
+console.log(c); 
+Example 3 
+let colors = ["Red", "Green", "Blue"];
+
+JavaScript
+JavaScript
+let [first, second] = colors; 
+ 
+console.log(first); 
+console.log(second); 
+Example 4 – Default value 
+let numbers = [10]; 
+ 
+let [a, b = 20] = numbers; 
+ 
+console.log(a); 
+console.log(b); 
+ 
+ 
+ 
+35. OBJECT DESTRUCTURING 
+Object destructuring extracts values from object properties. 
+Example 1 
+let student = { 
+    name: "Rahul", 
+    age: 20 
+}; 
+ 
+let { name, age } = student; 
+ 
+console.log(name);
+
+JavaScript
+JavaScript
+JavaScript
+console.log(age); 
+Example 2 – Renaming 
+let student = { 
+    name: "Rahul" 
+}; 
+ 
+let { name: studentName } = student; 
+ 
+console.log(studentName); 
+Example 4 – Default value 
+let student = { 
+    name: "Rahul" 
+}; 
+ 
+let { name, course = "BCA" } = student; 
+ 
+console.log(course); 
+36. ASYNCHRONOUS JAVASCRIPT 
+36.1 Synchronous vs Asynchronous 
+Synchronous JavaScript 
+Synchronous execution means statements are generally executed one after another in sequence, with 
+the current operation completing before the next relevant operation proceeds. 
+Example: 
+console.log("First"); 
+console.log("Second");

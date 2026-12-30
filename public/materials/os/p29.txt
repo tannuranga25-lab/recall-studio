@@ -1,0 +1,25 @@
+None
+sudo apt update 
+Security principle: Use the minimum privileges necessary to complete a task. Avoid running 
+commands as root unless required. 
+6. Package Management in Linux 
+What is Package Management? 
+Package management is the process of installing, updating, configuring and removing software 
+in Linux. 
+Repositories 
+Repositories are software storage locations containing packages that can be downloaded and 
+installed. 
+APT (Advanced Package Tool) 
+APT is a package management tool used in Debian and Ubuntu-based Linux distributions. 
+Command 
+Purpose 
+sudo apt update 
+Refreshes package information. 
+sudo apt upgrade 
+Upgrades installed packages. 
+sudo apt install 
+package 
+Installs software. 
+sudo apt remove 
+package 
+Removes installed software.

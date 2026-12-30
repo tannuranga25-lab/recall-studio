@@ -1,0 +1,135 @@
+○ Divided into network and host portions. 
+2. IPv6 
+○ 128-bit address 
+○ Vast address space (~3.4×10³⁸ addresses). 
+○ Supports modern networking needs (IoT, mobile). 
+3. Basics of How Data Finds Its Way on the Internet 
+3.1 Routing 
+● Data is sent in packets with a source IP and destination IP. 
+● Routers forward packets towards the destination based on IP address. 
+Steps: 
+1. Source device creates a packet with destination IP. 
+2. Packet is sent to default gateway/router. 
+3. Each router consults its routing table to decide the next hop. 
+4. Packet continues hopping until it reaches the destination network. 
+5. Destination host receives the packet and reassembles it. 
+Routers and Common Network Tools 
+1. Routers: Simple Idea 
+1.1 Definition 
+● A router is a network device that forwards data packets between different networks. 
+● Operates mainly at the Network Layer (Layer 3) of the OSI model. 
+1.2 Key Functions 
+1. Packet Forwarding 
+○ Determines best path for packets using routing tables. 
+2. Inter-network Communication 
+○ Connects multiple networks (LANs, WANs, Internet). 
+3. NAT (Network Address Translation) 
+○ Allows multiple devices in a private network to share a single public IP. 
+4. Firewall & Security 
+○ Some routers provide filtering, blocking, or VPN support.
+
+2. DHCP (Dynamic Host Configuration Protocol) 
+2.1 Definition 
+● DHCP automatically assigns IP addresses and network configuration to devices. 
+● Eliminates manual configuration of IP addresses. 
+2.2 How DHCP Works 
+1. Device sends DHCPDISCOVER broadcast. 
+2. DHCP server responds with DHCPOFFER (IP + config). 
+3. Device requests lease with DHCPREQUEST. 
+4. Server acknowledges with DHCPACK. 
+Info provided by DHCP: 
+● IP address 
+● Subnet mask 
+● Default gateway 
+● DNS servers 
+Benefit: Avoids IP conflicts and simplifies network management. 
+
+Difference Between IPv4 and IPv6 
+What is IPv4? 
+IPv4, or Internet Protocol version 4, is the original addressing system of the Internet, introduced 
+in 1983. It uses a 32-bit address scheme, which theoretically allows for over 4 billion unique 
+addresses (232). IPv4 addresses are typically displayed in decimal format, divided into four 
+octets separated by dots. For example, 192.168.1.1 is a common IPv4 address you might find in a 
+home network. 
+Characteristics of IPv4 
+● 32-bit address length: Allows for approximately 4.3 billion unique addresses. 
+● Dot-decimal notation: IP addresses are written in a format of four decimal numbers 
+separated by dots, such as 192.168.1.1.
+
+● Packet structure: Includes a header and payload; the header contains information 
+essential for routing and delivery. 
+● Checksum fields: Uses checksums in the header for error-checking the header 
+integrity. 
+Drawbacks of IPv4 
+● Limited Address Space : IPv4 has a limited number of addresses, which is not 
+enough for the growing number of devices connecting to the internet. 
+● Complex Configuration : IPv4 often requires manual configuration or DHCP to 
+assign addresses, which can be time-consuming and prone to errors. 
+● Less Efficient Routing : The IPv4 header is more complex, which can slow down 
+data processing and routing. 
+● Security Issues : IPv4 does not have built-in security features, making it more 
+vulnerable to attacks unless extra security measures are added. 
+What is IPv6? 
+It is a widely used version of the Internet Protocol today is IPv6. It is becoming more common, 
+especially in areas like mobile networks, where the demand for IP addresses keeps growing. IPv6 
+was developed by the Internet Engineering Task Force (IETF) in December 1998 to replace IPv4, 
+which couldn’t handle the rapidly increasing number of internet users and connected devices. 
+Characteristics of IPv6 
+● 128-bit Addressing: Uses a 128-bit address format, allowing for an almost unlimited 
+number of unique IP addresses. 
+● Hexadecimal Notation: IP addresses are written in eight groups of four hexadecimal 
+digits, separated by colons (e.g., 2001:0db8:85a3::8a2e:0370:7334).
+
+● Connectionless and Connection-Oriented Support: Supports both connectionless 
+(like UDP) and connection-oriented (like TCP) communications. 
+● No Broadcast: Does not use broadcasting; instead, uses multicast and anycast for 
+efficient data delivery. 
+● Support for New Services: Designed to work better with modern internet services 
+like mobile IP, VoIP, and IoT devices. 
+Benefits of IPv6 over IPv4 
+● Larger Address Space: IPv6 has a greater address space than IPv4, which is 
+required for expanding the IP Connected Devices. IPv6 has 128 bit IP Address rather 
+and IPv4 has a 32-bit Address. 
+● Improved Security: IPv6 has some improved security which is built in with it. IPv6 
+offers security like Data Authentication, Data Encryption, etc. Here, an Internet 
+Connection is more Secure. 
+ 
+● Prioritize: IPv6 contains stronger and more reliable support for QoS features, which 
+helps in increasing traffic over websites and increases audio and video quality on 
+pages. 
+Difference Between IPv4 and IPv6 
+The below table shows the difference between the IPV4 and IPV6 addressing : 
+Feature 
+IPv4 
+IPv6
+
+Address Length 
+32-bit address 
+128-bit address 
+Address Format 
+Decimal format (e.g., 
+192.168.0.1) 
+Hexadecimal format (e.g., 
+2001:0db8::1) 
+Configuration 
+Manual and DHCP 
+configuration 
+Auto-configuration and 
+renumbering supported 
+Connection Integrity 
+End-to-end integrity is 
+unachievable 
+End-to-end integrity is 
+achievable 
+Security 
+No built-in security; 
+external tools like IPSec 
+needed 
+IPSec is built-in for 
+encryption and 
+authentication 
+Fragmentation 
+Performed by sender and 
+routers 
+Performed only by the 
+sender

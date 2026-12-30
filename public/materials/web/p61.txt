@@ -1,0 +1,174 @@
+JavaScript
+None
+Accessing an Element 
+console.log(messages[0]); 
+This accesses the first selected element. 
+Important Point 
+querySelectorAll() is useful when multiple elements need to be selected using a CSS selector. 
+ 
+7. COMPARISON OF DOM SELECTION METHODS 
+Method 
+Purpose 
+Result 
+getElementById() 
+Select element by ID 
+Single element 
+getElementsByTagN
+ame() 
+Select elements by tag name 
+Collection of elements 
+querySelector() 
+Select first matching CSS 
+selector 
+First matching element 
+querySelectorAll(
+) 
+Select all matching CSS 
+selectors 
+Collection of matching 
+elements 
+Easy way to remember 
+getElementById()       → ID 
+getElementsByTagName() → Tag 
+querySelector()        → First CSS match 
+querySelectorAll()     → All CSS matches 
+ 
+8. DOM MANIPULATION 
+8.1 Definition
+
+HTML
+JavaScript
+DOM manipulation is the process of using JavaScript to change the content, attributes, styles, or 
+structure of elements in a web page. 
+JavaScript can manipulate a page without requiring the entire page to be reloaded. 
+The important DOM manipulation operations in this unit are: 
+● Changing HTML content 
+● Changing text 
+● Modifying attributes 
+● Modifying styles 
+● Creating elements 
+● Adding elements 
+● Removing elements 
+ 
+9. CHANGING innerHTML 
+9.1 Definition 
+innerHTML is a property used to get or set the HTML content inside an element. 
+Example 
+HTML: 
+<div id="message"></div> 
+JavaScript: 
+const box = document.getElementById("message"); 
+ 
+box.innerHTML = "<strong>Hello Student!</strong>"; 
+The browser interprets <strong> as HTML. 
+The output appears as: 
+Hello Student!
+
+JavaScript
+HTML
+JavaScript
+None
+Another Example 
+const heading = document.querySelector("h1"); 
+ 
+heading.innerHTML = "Welcome <em>Students</em>"; 
+The <em> tag is interpreted as HTML. 
+ 
+10. CHANGING textContent 
+10.1 Definition 
+textContent is a property used to get or set the text content of an element. 
+Example 
+HTML: 
+<p id="message"></p> 
+JavaScript: 
+const message = document.getElementById("message"); 
+ 
+message.textContent = "Welcome to JavaScript"; 
+The paragraph displays: 
+Welcome to JavaScript 
+Difference Between innerHTML and textContent
+
+JavaScript
+JavaScript
+element.innerHTML = "<b>Hello</b>"; 
+The <b> tag is interpreted as HTML. 
+But: 
+element.textContent = "<b>Hello</b>"; 
+The <b> tag is treated as ordinary text. 
+innerHTML 
+textContent 
+Works with HTML markup 
+Works with text 
+HTML tags are interpreted 
+HTML tags are treated as text 
+Used when HTML content needs to be 
+inserted 
+Used when plain text needs to be 
+inserted 
+ 
+11. MODIFYING HTML ATTRIBUTES 
+HTML elements contain attributes such as: 
+● id 
+● class 
+● src 
+● href 
+● title 
+JavaScript can read and modify these attributes. 
+11.1 setAttribute() 
+Definition: setAttribute() is a DOM method used to set or change the value of an HTML attribute. 
+Example
+
+HTML
+JavaScript
+JavaScript
+JavaScript
+<img id="photo" src="old.jpg"> 
+ 
+const image = document.getElementById("photo"); 
+ 
+image.setAttribute("src", "new.jpg"); 
+The image source is changed. 
+ 
+11.2 getAttribute() 
+Definition: getAttribute() is a DOM method used to read the value of an HTML attribute. 
+const image = document.getElementById("photo"); 
+ 
+console.log(image.getAttribute("src")); 
+It returns the current value of the src attribute. 
+Example 
+const link = document.querySelector("a"); 
+ 
+link.setAttribute("href", "https://example.com"); 
+ 
+console.log(link.getAttribute("href")); 
+ 
+12. MODIFYING STYLES 
+JavaScript can modify the inline CSS style of an element using the style property. 
+Example
+
+HTML
+JavaScript
+JavaScript
+CSS
+JavaScript
+<h1 id="title">Welcome</h1> 
+ 
+const heading = document.getElementById("title"); 
+ 
+heading.style.color = "blue"; 
+heading.style.fontSize = "30px"; 
+The heading's color and font size are changed. 
+Another Example 
+const box = document.querySelector(".box"); 
+ 
+box.style.backgroundColor = "yellow"; 
+box.style.padding = "20px"; 
+Important Point 
+CSS properties containing a hyphen are generally written in JavaScript using camelCase. 
+For example: 
+background-color 
+becomes: 
+element.style.backgroundColor 
+ 
+13. CREATING DOM ELEMENTS 
+13.1 createElement()

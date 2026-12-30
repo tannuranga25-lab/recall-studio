@@ -1,0 +1,92 @@
+JavaScript
+None
+return () => { 
+    clearInterval(id); 
+}; 
+is a cleanup function. 
+Important Point 
+Cleanup helps prevent unnecessary timers, listeners, or other resources from continuing after the component 
+no longer needs them. 
+ 
+32. STATE, PROPS AND useEffect TOGETHER 
+Consider a simple component: 
+import { useEffect, useState } from "react"; 
+ 
+function Student({ name }) { 
+    const [count, setCount] = useState(0); 
+ 
+    useEffect(() => { 
+        console.log(`${name} has count ${count}`); 
+    }, [name, count]); 
+ 
+    return ( 
+        <div> 
+            <h2>{name}</h2> 
+ 
+            <p>Count: {count}</p> 
+ 
+            <button onClick={() => setCount(count + 1)}> 
+                Increase 
+            </button> 
+        </div> 
+    );
+
+} 
+Here: 
+● name is a prop. 
+● count is state. 
+● useEffect performs a side effect. 
+● onClick handles a user event. 
+● Updating count causes the component to render again. 
+This example combines several important concepts from this unit. 
+ 
+33. IMPORTANT REACT CONCEPTS AT A 
+GLANCE 
+Concept 
+Purpose 
+Component 
+Reusable part of the UI 
+JSX 
+HTML-like syntax used inside JavaScript 
+Virtual DOM 
+Representation used by React to manage UI 
+updates 
+State 
+Component data that can change 
+useState 
+Hook used to manage state 
+Props 
+Data passed from parent to child 
+Event handling 
+Responding to user actions 
+Conditional rendering 
+Showing UI based on conditions 
+useEffect 
+Performs side effects 
+Lifecycle 
+Stages a component goes through during its 
+existence
+
+34. UNIT SUMMARY 
+● React is a JavaScript library used to build user interfaces. 
+● React applications are organized using reusable components. 
+● React follows a component-based and declarative approach. 
+● The Virtual DOM is an in-memory representation used by React to manage UI updates. 
+● JSX allows HTML-like markup to be written inside JavaScript. 
+● JSX normally requires a single root element. 
+● JSX uses camelCase for many properties and event names. 
+● Node.js provides the JavaScript runtime used by React development tools. 
+● npm is used to manage JavaScript packages. 
+● Vite can be used to create and run a React development project. 
+● Functional components are JavaScript functions that return JSX. 
+● State represents changing data managed by a component. 
+● useState is used to manage state in functional components. 
+● Props allow a parent component to pass data to a child component. 
+● React follows unidirectional data flow, where data generally moves from parent to child through 
+props. 
+● React supports event handling using properties such as onClick. 
+● Conditional rendering displays different UI based on conditions. 
+● A component goes through stages such as creation, updating, and removal. 
+● useEffect is used to perform side effects in functional components. 
+● Dependencies determine when an effect should run again. 
+● Cleanup functions can be used to clean up resources created by an effect.

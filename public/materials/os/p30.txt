@@ -1,0 +1,82 @@
+None
+sudo apt purge 
+package 
+Removes a package and its package configuration files. 
+sudo apt autoremove 
+Removes automatically installed packages no longer 
+required. 
+Example: 
+sudo apt install git 
+Explanation: Installs Git using the configured package repositories. 
+7. Process Concepts 
+What is a Process? 
+A process is a program that is currently executing. A program is a file containing instructions, 
+whereas a process is an active instance of those instructions. 
+Example: Opening a browser creates a process. 
+Process States 
+Solved Write short notes about the banker's algorithm.Study | Chegg.com 
+State 
+Description 
+New 
+Process is being created. 
+Ready 
+Process is waiting for CPU time. 
+Running 
+Process is currently executing.
+
+Waiting / Blocked Process is waiting for an event or 
+resource. 
+Terminated 
+Process has finished execution. 
+Process Control Block (PCB) 
+A Process Control Block (PCB) is a data structure maintained by the operating system to store 
+information about a process. 
+It typically contains: 
+● Process ID (PID). 
+● Process state. 
+● CPU registers. 
+● Program counter. 
+● Scheduling information. 
+● Memory management information. 
+● I/O and resource information. 
+Process Creation: fork() and exec() 
+● fork(): Creates a new process by duplicating the calling process. The new process is 
+called the child process. 
+● exec(): Replaces the current process's program with a new program. 
+Process management and fork-exec - CS101 - Discuss School 
+CITS2002 Systems Programming, Lecture 9, 
+PPT - Lecture 4: Processes PowerPoint Presentation, free download - ID:1781570 
+9 
+In a common Linux workflow, a parent process calls fork() to create a child and the child calls 
+an exec() function to run another program. 
+Process Scheduling 
+Process scheduling determines which process gets CPU time.
+
+None
+Algorithm 
+Description 
+FCFS (First Come First 
+Serve) 
+Processes execute in the order they arrive. 
+SJF (Shortest Job First) 
+Selects the process with the shortest expected execution 
+time. 
+Round Robin 
+Gives each process a time slice. 
+Priority Scheduling 
+Selects processes based on priority. 
+Completely Fair Scheduler (CFS) 
+CFS is a Linux CPU scheduling approach designed to distribute CPU time fairly among 
+runnable tasks. 
+● Tracks the CPU time received by runnable tasks. 
+● Uses virtual runtime to help determine which task should run next. 
+● Attempts to provide fair CPU allocation among eligible tasks. 
+Inter-Process Communication (IPC) 
+IPC allows processes to communicate and share information. 
+1. Pipes 
+Pipes allow one process to send data to another process. 
+Example: 
+ls | grep txt 
+2. Semaphores 
+Semaphores are synchronization mechanisms used to control access to shared resources by 
+multiple processes or threads.

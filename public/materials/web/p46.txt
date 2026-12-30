@@ -1,0 +1,169 @@
+JavaScript
+None
+Used for async 
+work 
+Yes 
+Yes 
+Yes 
+47. ADVANCED ARRAY METHODS 
+JavaScript provides methods that make it easier to process arrays. 
+This unit focuses on: 
+1. map() 
+2. filter() 
+3. reduce() 
+These methods are especially useful for processing collections of data. 
+ 
+48. map() 
+48.1 Definition 
+The map() method creates a new array by applying a callback function to every element of an existing 
+array. 
+Syntax 
+array.map(callback); 
+The callback normally receives: 
+element 
+index 
+array 
+The most important part for beginners is the element.
+
+JavaScript
+None
+JavaScript
+JavaScript
+Example 1 – Double numbers 
+let numbers = [1, 2, 3, 4]; 
+ 
+let doubled = numbers.map(number => number * 2); 
+ 
+console.log(doubled); 
+Output: 
+[2, 4, 6, 8] 
+Example 2 – Convert names to uppercase 
+let names = ["rahul", "amit", "priya"]; 
+ 
+let upperNames = names.map(name => name.toUpperCase()); 
+ 
+console.log(upperNames); 
+Example 3 – Extract student names 
+let students = [ 
+    { name: "Rahul", age: 20 }, 
+    { name: "Amit", age: 21 }, 
+    { name: "Priya", age: 20 } 
+]; 
+ 
+let names = students.map(student => student.name); 
+ 
+console.log(names); 
+Important Point
+
+JavaScript
+JavaScript
+None
+map() returns a new array. 
+ 
+ 
+49. filter() 
+49.1 Definition 
+The filter() method creates a new array containing only the elements that satisfy a specified 
+condition. 
+Syntax 
+array.filter(callback); 
+If the callback returns: 
+● true → element is included 
+● false → element is excluded 
+ 
+Example 1 – Even numbers 
+let numbers = [1, 2, 3, 4, 5, 6]; 
+ 
+let evenNumbers = numbers.filter(number => number % 2 === 0); 
+ 
+console.log(evenNumbers); 
+Output: 
+[2, 4, 6]
+
+JavaScript
+JavaScript
+Example 2 – Adults 
+let ages = [15, 18, 20, 12, 25]; 
+ 
+let adults = ages.filter(age => age >= 18); 
+ 
+console.log(adults); 
+Example 3 – Filter products 
+let products = [ 
+    { name: "Laptop", price: 50000 }, 
+    { name: "Mouse", price: 500 }, 
+    { name: "Phone", price: 30000 } 
+]; 
+ 
+let expensive = products.filter(product => product.price > 10000); 
+ 
+console.log(expensive); 
+ 
+Important Point 
+filter() also returns a new array. 
+ 
+50. reduce() 
+50.1 Definition 
+The reduce() method processes all elements of an array and reduces them to a single accumulated 
+result. 
+The result can be:
+
+JavaScript
+None
+JavaScript
+None
+● Number 
+● String 
+● Object 
+● Array 
+● Other values 
+Syntax 
+array.reduce(callback, initialValue); 
+The callback commonly receives: 
+accumulator 
+currentValue 
+ 
+51. How reduce() Works 
+Consider: 
+let numbers = [10, 20, 30]; 
+ 
+let total = numbers.reduce( 
+    (sum, number) => sum + number, 
+    0 
+); 
+ 
+console.log(total); 
+Step-by-step: 
+Initial sum = 0 
+ 
+0 + 10 = 10 
+10 + 20 = 30
+
+None
+JavaScript
+JavaScript
+30 + 30 = 60 
+Final result: 
+60 
+ 
+reduce() Examples 
+Example 1 – Sum 
+let numbers = [10, 20, 30, 40]; 
+let total = numbers.reduce( 
+    (sum, number) => sum + number, 
+    0 
+); 
+console.log(total); 
+Example 2 – Calculate total price 
+let products = [ 
+    { name: "Book", price: 200 }, 
+    { name: "Pen", price: 50 }, 
+    { name: "Bag", price: 1000 } 
+]; 
+let total = products.reduce( 
+    (sum, product) => sum + product.price, 
+    0 
+); 
+console.log(total); 
+ 
+Output:

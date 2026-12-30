@@ -1,0 +1,177 @@
+1. “Based on the following article [paste text], summarize the main points.”
+ 
+2. Role-Based Context
+ 
+○ Ask AI to assume a role to interpret new information.
+ 
+○ Example: “You are a historian. Using the provided text, summarize the causes of World War I.”
+ 
+3. Progressive Context
+ 
+○ Build on previous outputs by incrementally adding information.
+ 
+○ Example:
+ 
+1. Summarize chapter 1
+ 
+2. Use that summary to summarize chapter 2
+ 
+3. Finally, combine both summaries
+ 
+Best Practices 
+● Be explicit about new information and how it should be used.
+ 
+● Avoid assuming the AI remembers previous sessions (unless using memory-enabled models).
+ 
+● Use examples or formatting hints to guide interpretation.
+ 
+ 
+Prompt Engineering: Reusable and Scalable Prompt 
+Structures 
+Reusable and scalable prompts are techniques that allow you to efficiently use prompts across multiple tasks or contexts 
+and scale AI usage for larger projects without rewriting everything from scratch. 
+1. Definition 
+● Reusable prompts: Prompts designed in a way that they can be applied to different but related tasks with minimal 
+modifications.
+ 
+● Scalable prompts: Prompts structured to handle larger, more complex tasks or higher volumes of requests 
+without loss of quality.
+ 
+Goal: Minimize repetition, maximize efficiency, and maintain output consistency. 
+ 
+2. Characteristics of Reusable Prompts
+
+None
+1. Generalized Instructions
+ 
+○ Avoid task-specific details that limit reuse.
+ 
+○ Example:
+ 
+■ Generic: “Summarize the following text in 3 bullet points.”
+ 
+■ Task-specific: “Summarize this biology article in 3 bullet points.”
+ 
+○ The first prompt can be reused for any text type.
+ 
+2. Clear Structure
+ 
+○ Always maintain the same format for outputs.
+ 
+○ Example: Specify the output as a numbered list, table, or paragraph.
+ 
+3. Parameterization
+ 
+○ Use placeholders for variables that can change per task.
+ 
+○ Example:
+ 
+Task: {task_name}   
+Input: {input_text}   
+Format: {output_format} 
+○ 
+When reusing, just replace {task_name}, {input_text}, or {output_format}.
+ 
+4. Explicit Constraints
+ 
+○ Keep constraints consistent across tasks (e.g., tone, style, length).
+ 
+○ Example: “Keep responses under 100 words in a professional tone.”
+ 
+ 
+3. Characteristics of Scalable Prompts 
+1. Modularity
+ 
+○ Break complex tasks into smaller, manageable prompts that can be chained or combined.
+ 
+○ Example:
+ 
+■ Step 1: Extract key facts
+
+JSON
+■ Step 2: Summarize facts
+ 
+■ Step 3: Generate insights or recommendations
+ 
+2. Template-Based Design
+ 
+○ Create prompt templates that can handle large datasets or repeated tasks.
+ 
+○ Example: A template for summarization can be applied to hundreds of documents automatically.
+ 
+3. Automation-Friendly
+ 
+○ Structured prompts allow API integration for batch processing.
+ 
+○ Example: Using a JSON structure with placeholders:
+ 
+{ 
+  "task": "summarize", 
+  "input_text": "{text_here}", 
+  "output_format": "bullet_points" 
+} 
+4. 
+Robustness
+ 
+○ Scalable prompts must work well with slightly varied input data without breaking.
+ 
+○ Example: Summarization prompt should handle articles of varying lengths and styles.
+ 
+ 
+4. Strategies for Building Reusable and Scalable Prompts 
+1. Use Placeholders
+ 
+○ Replace specifics with variables.
+ 
+○ Example:
+ 
+■ “Translate the following {language} text into English: {input_text}”
+ 
+2. Design for Modularity
+ 
+○ Build small prompts for subtasks and combine them for complex tasks.
+ 
+○ Example:
+ 
+■ Step 1: Extract names from text
+
+None
+■ Step 2: Generate a summary about each person
+ 
+3. Maintain Standardized Output Formats
+ 
+○ Ensures consistency across tasks and simplifies post-processing.
+ 
+○ Example: Always output JSON for API usage.
+ 
+4. Document Templates
+ 
+○ Keep a library of reusable prompts for future reference.
+ 
+○ Include notes on purpose, parameters, and best practices.
+ 
+5. Test for Edge Cases
+ 
+○ Ensure prompts are robust with different input lengths, content types, or domains.
+ 
+ 
+5. Examples 
+Reusable Prompt Example 
+● Template:
+ 
+Task: Summarize the text below in {number_of_sentences} sentences.   
+Text: {input_text}   
+Style: {style} 
+● 
+Usage: Change {input_text}, {number_of_sentences}, {style} for different documents.
+ 
+Scalable Prompt Example 
+● Chaining prompts:
+ 
+1. Extract facts from multiple articles.
+ 
+2. Summarize extracted facts.
+ 
+3. Generate combined insights in a report format.
+
+Introduction to ChatGPT

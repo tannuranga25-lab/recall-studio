@@ -1,0 +1,96 @@
+● Priority queues. 
+● Heap Sort. 
+● Task scheduling. 
+● Finding the largest or smallest elements. 
+3. Graphs and Traversal Techniques 
+Graph Fundamentals 
+A graph is a data structure consisting of vertices (nodes) and edges (connections) between 
+them. 
+PPT - Graphs PowerPoint Presentation, free download - ID:9245196 
+Graph Theory Basics for Developers: Traversals, Cycles, and Real-World Applications | Let’s 
+Code Future 
+Data Structure: Introduction To Graphs 
+7 
+● Vertex: A node in a graph. 
+● Edge: A connection between two vertices. 
+● Directed Graph: Edges have a direction. 
+● Undirected Graph: Edges do not have a direction. 
+● Weighted Graph: Edges have numerical values such as distance or cost. 
+● Unweighted Graph: Edges do not have assigned weights. 
+Graph Representations 
+1. Adjacency Matrix 
+A graph is represented using a two-dimensional matrix. 
+AlgoDaily - Software interview prep made easy. Coding Interview Questions. 
+PPT - Graph Algorithms: An Introduction to Terminology and Basic Concepts PowerPoint 
+Presentation - ID:3222321 
+Graph Data Structure - Scaler Topics 
+6 
+● Rows and columns represent vertices. 
+● A cell indicates whether an edge exists. 
+● Can store edge weights. 
+● Requires O(V²) space. 
+2. Adjacency List
+
+A graph is represented using a list of neighboring vertices for each vertex. 
+Graph Data Structure - Scaler Topics 
+PPT - Graphs PowerPoint Presentation, free download - ID:1526069 
+8.5. An Adjacency List — Problem Solving with Algorithms and Data Structures 
+6 
+● Stores neighbors for each vertex. 
+● Uses less space for sparse graphs. 
+● Requires O(V + E) space. 
+V = Number of vertices, E = Number of edges. 
+Graph Traversals 
+Graph traversal is the process of visiting vertices in a graph. 
+BFS (Breadth-First Search) 
+BFS explores neighboring vertices first before moving to the next level. 
+Breadth First Search in Python with Examples | FavTutor 
+Virtual Labs 
+Breadth First Search (BFS) in Graph 
+7 
+● Uses a queue. 
+● Visits vertices level by level. 
+● Finds shortest paths in unweighted graphs. 
+Time Complexity: O(V + E) using an adjacency list. 
+DFS (Depth-First Search) 
+DFS explores as far as possible along a path before backtracking. 
+How to traverse Graph, DFS and BFS · Maratom's Study Blog 
+Virtual Labs 
+Introduction to Graph data structure 
+8 
+● Uses recursion or a stack. 
+● Explores one path deeply before exploring another. 
+● Useful for cycle detection and graph exploration. 
+Time Complexity: O(V + E) using an adjacency list.
+
+Path Algorithms 
+Dijkstra's Algorithm 
+Dijkstra's algorithm finds shortest paths from a starting vertex to other vertices in a weighted 
+graph with non-negative edge weights. 
+다익스트라(Dijkstra) 알고리즘 완벽정리 (우선순위 큐 응용) 
+PPT - Shortest Paths (Review) PowerPoint Presentation, free download - ID:5727760 
+PPT - COMP2012 Discrete Mathematics PowerPoint Presentation, free download - ID:3814799 
+8 
+Steps: 
+1. Start with a source vertex. 
+2. Set the source distance to zero. 
+3. Select the unprocessed vertex with the smallest known distance. 
+4. Update distances to its neighbors if a shorter path is found. 
+5. Repeat until the required vertices are processed. 
+Time Complexity: O((V + E) log V) with an adjacency list and binary heap implementation. 
+Floyd-Warshall Algorithm 
+Floyd-Warshall finds shortest paths between all pairs of vertices. 
+● Uses Dynamic Programming. 
+● Updates shortest paths using intermediate vertices. 
+● Can handle negative edge weights, but not negative-weight cycles. 
+Time Complexity: O(V³). 
+Minimum Spanning Tree (MST) 
+A Minimum Spanning Tree is a spanning tree of a connected, undirected, weighted graph with 
+the minimum total edge weight. 
+Difference Between Prim's and Dijkstra's Algorithms | Baeldung on Computer Science 
+Kruskal's Algorithm - My notes 🧑🏻‍💻 
+PPT - Minimum Spanning Tree (MST) PowerPoint Presentation, free download - ID:4925760 
+8 
+Kruskal's Algorithm 
+● Sorts edges by weight. 
+● Selects the smallest edge that does not create a cycle.

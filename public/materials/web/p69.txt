@@ -1,0 +1,131 @@
+HTML
+JavaScript
+<ul id="students"></ul> 
+JavaScript: 
+const list = document.getElementById("students"); 
+ 
+const student = document.createElement("li"); 
+ 
+student.textContent = "Rahul"; 
+ 
+list.appendChild(student); 
+What happens? 
+1. getElementById() selects the list. 
+2. createElement() creates an li. 
+3. textContent adds text. 
+4. appendChild() adds the new element to the list. 
+ 
+17. EVENT HANDLING 
+17.1 What is an Event? 
+Definition: An event is an action or occurrence detected by the browser, such as a mouse click, mouse 
+movement, or keyboard action. 
+Examples include: 
+● Clicking a button 
+● Moving the mouse over an element 
+● Pressing a keyboard key 
+JavaScript can respond to these events by executing a function.
+
+JavaScript
+HTML
+JavaScript
+JavaScript
+18. EVENT LISTENERS 
+18.1 addEventListener() 
+Definition: An event listener is a function attached to an element that executes when a specified event occurs. 
+The addEventListener() method is commonly used to attach event listeners. 
+Syntax 
+element.addEventListener(event, function); 
+Example 
+<button id="btn">Click Me</button> 
+ 
+const button = document.getElementById("btn"); 
+ 
+button.addEventListener("click", function() { 
+    alert("Button clicked!"); 
+}); 
+When the button is clicked, the function runs. 
+ 
+19. COMMON EVENTS 
+19.1 click Event 
+The click event occurs when an element is clicked. 
+button.addEventListener("click", () => {
+
+JavaScript
+JavaScript
+None
+    console.log("Button clicked"); 
+}); 
+ 
+19.2 mouseover Event 
+The mouseover event occurs when the mouse pointer moves over an element. 
+const box = document.querySelector("#box"); 
+ 
+box.addEventListener("mouseover", () => { 
+    console.log("Mouse is over the box"); 
+}); 
+ 
+19.3 keydown Event 
+The keydown event occurs when a keyboard key is pressed. 
+document.addEventListener("keydown", (event) => { 
+    console.log(event.key); 
+}); 
+If the user presses the A key, event.key may contain: 
+a 
+ 
+20. THE EVENT OBJECT 
+20.1 Definition
+
+JavaScript
+JavaScript
+JavaScript
+The event object is an object automatically provided to an event handler that contains information 
+about the event that occurred. 
+The event object is commonly represented by the parameter: 
+event 
+Example 
+document.addEventListener("keydown", (event) => { 
+    console.log(event.key); 
+}); 
+Here: 
+● event → event object 
+● event.key → key that was pressed 
+Another Example 
+button.addEventListener("click", (event) => { 
+    console.log(event); 
+}); 
+This displays information about the click event in the browser console. 
+ 
+21. EVENT BUBBLING 
+21.1 Definition 
+Event bubbling is the process in which an event starts at the target element and then travels upward 
+through its parent elements. 
+Consider:
+
+HTML
+JavaScript
+None
+<div id="parent"> 
+    <button id="child">Click Me</button> 
+</div> 
+JavaScript: 
+const parent = document.getElementById("parent"); 
+const child = document.getElementById("child"); 
+ 
+parent.addEventListener("click", () => { 
+    console.log("Parent clicked"); 
+}); 
+ 
+child.addEventListener("click", () => { 
+    console.log("Button clicked"); 
+}); 
+When the button is clicked, the output can be: 
+Button clicked 
+Parent clicked 
+The event first occurs at the button and then bubbles to the parent. 
+ 
+22. EVENT CAPTURING 
+22.1 Definition 
+Event capturing is the process in which an event travels from an outer parent element toward the 
+target element. 
+Capturing occurs before the event reaches the target. 
+Example

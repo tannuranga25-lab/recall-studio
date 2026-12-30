@@ -1,0 +1,97 @@
+None
+7. Recipe Pattern 
+Meaning: 
+The Recipe Pattern is a prompting technique in which the AI is asked to provide a step-by-step process to 
+complete a particular task. 
+It is similar to following a cooking recipe, where each step is explained in a particular order. 
+Example: 
+Prompt: 
+Give me a recipe for making vegetable pulao. 
+ 
+Include: 
+1. Ingredients. 
+2. Preparation time. 
+3. Cooking steps. 
+4. Cooking time. 
+5. Serving instructions. 
+The AI Output Includes: 
+● List of ingredients. 
+● Preparation instructions. 
+● Step-by-step cooking process. 
+● Cooking duration. 
+● Final serving suggestions. 
+Advantages: 
+1. Provides organised instructions. 
+2. Makes complex tasks easier. 
+3. Helps users follow a process. 
+4. Saves time. 
+5. Improves clarity. 
+Applications: 
+● Cooking instructions. 
+● Project planning. 
+● Learning new skills. 
+● Software installation. 
+● Daily task management. 
+8. Alternative Approaches Pattern 
+Meaning: 
+The Alternative Approaches Pattern is a prompting technique in which AI is asked to provide multiple possible 
+solutions or methods for solving a particular problem.
+
+None
+It allows users to compare different options and select the most suitable one. 
+Example: 
+Prompt: 
+I want to improve my English communication skills. 
+ 
+Suggest three different approaches: 
+1. Self-learning. 
+2. Group activities. 
+3. Learning through online courses. 
+ 
+Explain the advantages and disadvantages of each. 
+Expected Output: 
+The AI provides three different approaches with their benefits and limitations. 
+Advantages: 
+1. Provides multiple solutions. 
+2. Encourages creative thinking. 
+3. Helps compare different options. 
+4. Supports decision-making. 
+5. Helps identify suitable strategies. 
+Applications: 
+● Career planning. 
+● Problem-solving. 
+● Business decisions. 
+● Education. 
+● Personal development. 
+Important Differences – Unit III 
+1. Zero-Shot, One-Shot and Few-Shot Prompting 
+Zero-Shot 
+One-Shot 
+Few-Shot 
+No examples are 
+provided. 
+One example is provided. 
+Multiple examples are provided. 
+Relies on 
+instructions. 
+Learns the expected pattern from 
+one example. 
+Learns the expected pattern from 
+several examples. 
+Simple tasks. 
+Basic pattern-based tasks. 
+More specific pattern-based tasks.
+
+2. Chain-of-Thought vs ReAct 
+Chain-of-Thought 
+ReAct 
+Focuses on reasoning through a problem. 
+Combines reasoning with actions. 
+May solve a problem using the information 
+in the prompt. 
+Can use external tools to gather information or 
+perform actions. 
+Useful for logical problems. 
+Useful for real-world tasks. 
+Example: Solving a maths problem. 
+Example: Searching for current weather.

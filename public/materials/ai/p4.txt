@@ -1,0 +1,129 @@
+Prompt Engineering: Advanced Concepts 
+Prompt engineering is not just about asking questions; it’s about strategically designing prompts to guide AI toward useful 
+and accurate outputs. The following sections cover crafting prompts, understanding them, developing intuition, and 
+introducing new information effectively. 
+ 
+1. Crafting First Prompts 
+Definition 
+● A “first prompt” is the initial instruction or query you give to an AI model to begin a task.
+ 
+● It sets the context, tone, and scope of the AI’s response.
+ 
+Key Principles 
+1. Clarity
+ 
+○ Be precise about the task.
+ 
+○ Avoid ambiguity.
+ 
+○ Example:
+ 
+■ ❌ “Tell me about space.”
+ 
+■ ✅ “Summarize the main discoveries of the Hubble Space Telescope in 3 bullet points.”
+ 
+2. Context
+ 
+○ Provide any background information the AI needs.
+ 
+○ Example:
+ 
+■ “Assume the audience is 12 years old. Explain quantum physics simply.”
+ 
+3. Constraints
+ 
+○ Specify output format, length, style, or tone.
+ 
+○ Example: “Write a formal email of no more than 100 words.”
+ 
+4. Stepwise Instructions
+ 
+○ For complex tasks, break instructions into steps.
+ 
+○ Example: “First summarize the article, then list three key points, then provide a conclusion.”
+ 
+Tips
+
+● Avoid vague prompts—LLMs follow patterns, not intent.
+ 
+● Experiment with different wording to see which generates the best output.
+ 
+● Initial prompts may require iterative refinement.
+ 
+ 
+2. Understanding Prompts 
+Definition 
+● Understanding prompts means interpreting how the AI model reads and reacts to your instructions.
+ 
+● A well-understood prompt ensures predictable and useful outputs.
+ 
+Components of a Prompt 
+1. Instruction – What the AI should do.
+ 
+2. Context / Background – Any prior information needed.
+ 
+3. Constraints / Format – Output length, style, tone, or structure.
+ 
+4. Examples (Optional) – Demonstrations of expected output (few-shot learning).
+ 
+How AI Interprets Prompts 
+● LLMs work by pattern recognition and predicting probable next tokens.
+ 
+● The AI does not “understand” meaning in the human sense but uses statistical relationships.
+ 
+● Implications: The clearer and more structured your prompt, the closer the output aligns with expectations.
+ 
+Prompt Pitfalls 
+● Being too vague → generic or incorrect responses.
+ 
+● Overloading → AI may ignore some instructions.
+ 
+● Ambiguous context → AI may guess incorrectly.
+ 
+ 
+3. Developing Prompt Intuition 
+Definition
+
+● Prompt intuition is the skill of knowing how to phrase prompts to reliably get desired outputs.
+ 
+● It develops with practice, observation, and analysis.
+ 
+Strategies to Build Intuition 
+1. Experimentation
+ 
+○ Test different phrasing and observe changes in outputs.
+ 
+○ Example: “Explain AI to a beginner” vs. “Explain AI as if teaching a 10-year-old.”
+ 
+2. Chunking Tasks
+ 
+○ Break down complex queries into smaller, manageable prompts.
+ 
+○ Helps control output quality.
+ 
+3. Iteration
+ 
+○ Adjust prompts based on AI responses to refine accuracy.
+ 
+4. Studying Patterns
+ 
+○ Notice what types of instructions yield clear, coherent, or creative results.
+ 
+Signs of Good Prompt Intuition 
+● Minimal revisions required.
+ 
+● Consistently high-quality outputs.
+ 
+● Ability to predict how AI might misinterpret vague instructions.
+ 
+ 
+4. Introducing New Information 
+Definition 
+● Introducing new information is the act of feeding AI additional context or facts within a prompt to guide output.
+ 
+Methods 
+1. Direct Injection
+ 
+○ Include new data explicitly in the prompt.
+ 
+○ Example:

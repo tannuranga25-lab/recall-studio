@@ -1,0 +1,71 @@
+None
+None
+Unmounting: Detaches a mounted filesystem. 
+sudo umount /mnt 
+Important: Ensure that the filesystem is not actively being used before unmounting it. 
+Disk Usage Analysis 
+Command 
+Purpose 
+df 
+Displays filesystem disk space usage. 
+df -h 
+Displays disk space in human-readable 
+format. 
+du 
+Displays disk usage of files and directories. 
+du -sh 
+folder 
+Displays total size of a directory. 
+Example: 
+df -h 
+du -sh /home 
+11. Practical Service Management with systemd 
+What is systemd? 
+systemd is a system and service manager used by many Linux distributions to manage system 
+initialization, services and other system components. 
+systemctl
+
+None
+systemctl is used to manage systemd services. 
+Command 
+Purpose 
+systemctl status service 
+Displays service status. 
+sudo systemctl start 
+service 
+Starts a service. 
+sudo systemctl stop 
+service 
+Stops a service. 
+sudo systemctl restart 
+service 
+Restarts a service. 
+sudo systemctl enable 
+service 
+Enables a service to start automatically at 
+boot. 
+sudo systemctl disable 
+service 
+Disables automatic startup at boot. 
+Example: 
+systemctl status ssh 
+journalctl 
+journalctl is used to view logs collected by the systemd journal. 
+Command 
+Purpose
+
+None
+journalctl 
+Displays journal logs. 
+journalctl -b 
+Displays logs from the current boot. 
+journalctl -u 
+ssh 
+Displays logs for a specific service. 
+journalctl -f 
+Follows logs in real time. 
+Example: 
+journalctl -u ssh 
+Purpose: Helps administrators monitor services, troubleshoot errors and understand system 
+activity. 
+End of Operating Systems and Linux Fundamentals Notes.

@@ -1,0 +1,146 @@
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+let age = 20; 
+if (age >= 18) { 
+    console.log("Adult"); 
+} 
+14. if...else STATEMENT 
+The if...else statement provides two possible execution paths. 
+Syntax 
+if (condition) { 
+    // true block 
+} else { 
+    // false block 
+} 
+Example 
+let age = 16; 
+ 
+if (age >= 18) { 
+    console.log("Eligible to vote"); 
+} else { 
+    console.log("Not eligible to vote"); 
+} 
+ 
+15. else if STATEMENT 
+else if is used when multiple conditions need to be checked. 
+Example 
+let marks = 75;
+
+JavaScript
+ 
+if (marks >= 90) { 
+    console.log("A+"); 
+} else if (marks >= 75) { 
+    console.log("A"); 
+} else if (marks >= 60) { 
+    console.log("B"); 
+} else { 
+    console.log("C"); 
+} 
+ 
+16. switch STATEMENT 
+Definition 
+The switch statement selects one block of code from multiple possible cases based on the value of an 
+expression. 
+Syntax 
+switch (expression) { 
+    case value1: 
+        // statements 
+        break; 
+ 
+    case value2: 
+        // statements 
+        break; 
+ 
+    default: 
+        // statements 
+} 
+Example 1
+
+JavaScript
+let day = 2; 
+ 
+switch (day) { 
+    case 1: 
+        console.log("Monday"); 
+        break; 
+ 
+    case 2: 
+        console.log("Tuesday"); 
+        break; 
+ 
+    case 3: 
+        console.log("Wednesday"); 
+        break; 
+ 
+    default: 
+        console.log("Invalid day"); 
+} 
+Important Point: break 
+break stops execution of the switch after the matching case. 
+Without break, execution may continue into subsequent cases. This is called fall-through. 
+17. LOOPS 
+17.1 Definition 
+A loop is a control structure used to repeatedly execute a block of code while a specified condition or 
+iteration rule is satisfied. 
+Common loops include: 
+● for 
+● while 
+● do...while
+
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+18. for LOOP 
+The for loop is commonly used when the number of iterations is known or controlled by a counter. 
+Syntax 
+for (initialization; condition; update) { 
+    // statements 
+} 
+Example 1 
+for (let i = 1; i <= 5; i++) { 
+    console.log(i); 
+} 
+Example 2 
+for (let i = 0; i < 3; i++) { 
+    console.log("Hello"); 
+} 
+ 
+19. while LOOP 
+The while loop executes a block as long as the condition is true. 
+Syntax 
+while (condition) { 
+    // statements 
+} 
+Example
+
+JavaScript
+JavaScript
+JavaScript
+let i = 1; 
+ 
+while (i <= 5) { 
+    console.log(i); 
+ 
+    i++; 
+} 
+ 
+20. do...while LOOP 
+The do...while loop executes the body at least once before checking the condition. 
+Syntax 
+do { 
+    // statements 
+} while (condition); 
+Example 
+let i = 1; 
+ 
+do { 
+    console.log(i); 
+    i++; 
+} while (i <= 5); 
+ 
+ 
+21. Difference Between for, while and do...while

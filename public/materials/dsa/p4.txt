@@ -1,0 +1,147 @@
+Selection 
+Sort 
+O(n²) 
+O(n²) 
+O(n²) 
+Insertion Sort O(n) 
+O(n²) 
+O(n²) 
+Merge Sort 
+O(n log n) O(n log n) 
+O(n log n) 
+Quick Sort 
+O(n log n) O(n log n) 
+O(n²) 
+Heap Sort 
+O(n log n) O(n log n) 
+O(n log n) 
+*Bubble Sort best case is O(n) when implemented with an early-exit optimization. 
+2. Hashing and Trees 
+Hash Table Fundamentals 
+A hash table is a data structure that stores data using a hash function to map keys to positions 
+in an array. 
+A Beginner’s Guide to Data Structure and Algorithm (DSA) 
+● Key: The value used to identify data. 
+● Hash Function: Converts a key into an index. 
+● Bucket: A location used to store data. 
+● Hash Table: Stores key-value pairs for efficient access. 
+Example: 
+A hash function might map the key 25 to index 5. 
+Collision Resolution Techniques 
+A collision occurs when two different keys produce the same hash index. 
+เมื่อ Hash เกิดการชนกัน (Hash Collisions) และวิธีรับมือไม่ให้ระบบพัง | Wisit Knowledge Base 
+1. Separate Chaining 
+Stores multiple elements at the same index using a collection such as a linked list.
+
+None
+2. Linear Probing 
+If a location is occupied, searches the next available position. 
+3. Quadratic Probing 
+Uses quadratic increments to search for an available position. 
+Dictionaries 
+A dictionary is a data structure that stores information as key-value pairs. 
+Example: 
+student = { 
+    "name": "Aman", 
+    "age": 20 
+} 
+ 
+print(student["name"]) 
+Output: Aman 
+Applications: 
+● Storing student records. 
+● Looking up usernames. 
+● Counting words. 
+● Storing configuration data. 
+Advanced Hashing Concepts 
+● Load Factor: Ratio of stored elements to the number of slots in the hash table. 
+● Rehashing: Rebuilding the hash table when its size or load factor requires adjustment. 
+● Hash Function: Converts a key into a hash value or table index. 
+● Hash Collision: Occurs when different keys map to the same location. 
+Tree Fundamentals 
+A tree is a hierarchical data structure consisting of nodes connected by edges. 
+Virtual Labs
+
+Tree terminology: 
+Term 
+Meaning 
+Root The topmost node. 
+Node An element of a tree. 
+Edge Connection between two nodes. 
+Parent A node that has child nodes. 
+Child A node connected below another node. 
+Leaf 
+A node with no children. 
+Height The length of the longest path from a node to a leaf, measured in 
+edges. 
+Depth The number of edges from the root to a node. 
+Binary Tree 
+A binary tree is a tree in which each node has at most two children: left and right. 
+Tree Traversals 
+Tree traversal is the process of visiting all nodes in a tree in a specific order. 
+A Comprehensive Tree Traversal Guide in Javascript — General and Binary Tree Traversals | 
+by Şahin Arslan | Medium 
+PPT - Understanding Binary Trees: Traversals and Applications PowerPoint Presentation - 
+ID:4473803 
+[자료구조] 이진 탐색 트리 (Binary Search Tree): 개념, 순회, 연산과 시간 복잡도 — 깃짱코딩 
+7 
+Consider this tree:
+
+None
+        A 
+       / \ 
+      B   C 
+     / \ 
+    D   E 
+1. Inorder (Left – Root – Right) 
+● Visit left subtree. 
+● Visit root. 
+● Visit right subtree. 
+Output: D B E A C 
+2. Preorder (Root – Left – Right) 
+● Visit root. 
+● Visit left subtree. 
+● Visit right subtree. 
+Output: A B D E C 
+3. Postorder (Left – Right – Root) 
+● Visit left subtree. 
+● Visit right subtree. 
+● Visit root. 
+Output: D E B C A 
+Specialized Trees 
+AVL Tree 
+An AVL tree is a self-balancing Binary Search Tree (BST). 
+● Keeps the tree balanced after insertion or deletion. 
+● Uses rotations to maintain balance. 
+● Supports search, insertion and deletion in O(log n) time. 
+PPT - AVL Trees PowerPoint Presentation, free download - ID:6763161 
+AVL Tree - Computer Geek
+
+Insertion in AVL Tree - Programming and Data Structures - Computer Science 
+9 
+B-Tree 
+A B-Tree is a balanced tree that can have multiple keys and multiple children per node. 
+● Maintains balanced height. 
+● Supports efficient searching and insertion. 
+● Commonly used in database and storage systems. 
+PPT - B-Trees PowerPoint Presentation, free download - ID:9242335 
+B trees | PPT 
+The Index is the Database. The hidden workhorse of your database | by Hari Krishna Sunder | 
+Medium 
+9 
+Heap Structures and Applications 
+A heap is a complete binary tree that satisfies a heap-order property. 
+The 12 Data Structures Every Developer Should Master Before an Interview | by Noah 
+Byteforge | Medium 
+Types of Heaps: 
+● Min Heap: Parent node is less than or equal to its children. 
+● Max Heap: Parent node is greater than or equal to its children. 
+Operation 
+Time Complexity 
+Find minimum in Min Heap O(1) 
+Find maximum in Max Heap O(1) 
+Insert 
+O(log n) 
+Remove root 
+O(log n) 
+Applications:

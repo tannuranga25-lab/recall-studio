@@ -1,0 +1,57 @@
+Operating Systems (OS) and Linux 
+Fundamentals – Student Notes 
+1. Introduction to Operating System 
+What is an Operating System (OS)? 
+An Operating System (OS) is system software that manages computer hardware and software 
+resources and provides an environment for users and applications to interact with the computer. 
+Examples: Windows, Linux, macOS, Android and iOS. 
+Core Functions and Services of an OS 
+● Process Management: Manages running programs and processes. 
+● Memory Management: Allocates and manages RAM for applications. 
+● File Management: Organizes, stores and retrieves files. 
+● Device Management: Controls hardware devices such as printers, keyboards and 
+disks. 
+● Security: Protects data and controls access to system resources. 
+● User Interface: Provides a way for users to interact with the computer. 
+● Resource Management: Allocates CPU, memory and other resources to programs. 
+Types of Operating Systems 
+Les systèmes d'exploitation 
+1. Batch Operating System 
+Executes a group of jobs in batches without requiring continuous user interaction. 
+Example: Payroll processing or large-scale data processing. 
+Teach-ICT A Level Computer Science OCR H446 operating system multi user 
+2. Time-Sharing Operating System 
+Allows multiple users or programs to share CPU time. Each process gets a small amount of 
+CPU time. 
+Example: Multi-user Unix systems.
+
+Distributed System Diagram 
+3. Distributed Operating System 
+Coordinates resources across multiple connected computers to work together. 
+Example: Distributed computing environments. 
+Fanless Industrial Edge PC KGEC-6310: 8-bit DIO, DIN-Rail 
+4. Real-Time Operating System (RTOS) 
+Processes data and responds to events within a defined time limit. 
+Example: Systems used in industrial control and robotics. 
+OS Architecture: Monolithic vs Microkernel 
+Monolithic Kernel 
+Microkernel 
+Most OS services run inside the kernel. 
+Only essential services run inside the kernel. 
+Generally provides fast communication 
+between services. 
+Services communicate through mechanisms such 
+as message passing. 
+Larger kernel with many integrated 
+components. 
+Smaller kernel with fewer core responsibilities. 
+Example: Linux (monolithic with modular 
+support). 
+Example: MINIX 3. 
+System Structures: Kernel and Shell 
+● Kernel: The core component of an OS that manages hardware, processes, memory and 
+system resources. 
+● Shell: An interface that allows users to communicate with the operating system through 
+commands. 
+Understanding the Operating System as a Backend Engineer | by The Backend Grip | Medium 
+CSE321 Realtime and Embedded Systems

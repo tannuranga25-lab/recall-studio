@@ -1,0 +1,140 @@
+● In CRC, a sequence of redundant bits, called cyclic redundancy check bits, are 
+appended to the end of the data unit so that the resulting data unit becomes exactly 
+divisible by a second, predetermined binary number. 
+● At the destination, the incoming data unit is divided by the same number. If at this 
+step there is no remainder, the data unit is assumed to be correct and is therefore 
+accepted. 
+● A remainder indicates that the data unit has been damaged in transit and therefore 
+must be rejected. 
+. 
+Advantages of Error Detection 
+● Increased Data Reliability: Error detection ensures that the data transmitted over the 
+network is reliable, accurate, and free from errors. This ensures that the recipient 
+receives the same data that was transmitted by the sender. 
+● Improved Network Performance: Error detection mechanisms can help to identify 
+and isolate network issues that are causing errors. This can help to improve the 
+overall performance of the network and reduce downtime. 
+● Enhanced Data Security: Error detection can also help to ensure that the data 
+transmitted over the network is secure and has not been tampered with. 
+●  
+3.Error Correction
+
+Error correction involves techniques to correct errors that may occur during data transmission 
+between two nodes in a network. Common error-correction methods include: 
+1. Automatic Repeat Request (ARQ): This technique uses a feedback mechanism to 
+ensure data is received correctly. If an error is detected, the receiver sends a request 
+for the sender to retransmit the data. Common ARQ types include: 
+● In Stop-and-Wait ARQ, the sender waits for an acknowledgment (ACK) 
+before sending the next frame. 
+● In Go-Back-N ARQ, the sender can send multiple frames, but if one is 
+lost or has error, all subsequent frames must be retransmitted. 
+● In Selective Repeat ARQ, only the frames with errors or lost frames are 
+retransmitted, improving efficiency. 
+2. Forward Error Correction (FEC): It involves adding redundant data 
+(error-correcting codes) to the transmission so that the receiver can detect and correct 
+certain types of errors without needing retransmission. Examples include: 
+● Hamming Code: It corrects single-bit errors and detects two-bit errors. 
+● Reed-Solomon Code: A more advanced error-correcting code that can 
+correct multiple errors in the data. 
+4.Flow Control 
+It is a method to manage the rate of data transmission between sender and receiver in order to 
+prevent buffer overflow or congestion. Flow control methods include: 
+1. In Stop-and-Wait, the sender transmits one frame at a time and waits for an 
+acknowledgment (ACK) from the receiver before sending the next frame. 
+2. In Sliding Window, this method allows the sender to transmit multiple frames before 
+waiting for ACKs. The sender can transmit a set number of frames (determined by the 
+window size) while the receiver sends back ACKs for successfully received frames. 
+This provides better efficiency compared to Stop-and-Wait. 
+5.Addressing 
+Addressing at the Data Link Layer is used for identifying devices within a local network or link. 
+It uses physical or MAC (Media Access Control) addresses to ensure that data is delivered to the 
+correct device.
+
+1. MAC Address is a hardware address associated to network interface card (NIC) or 
+network device. The MAC address is used to route frames between devices within the 
+same local network or between connected networks in a point-to-point link. 
+2. Logical addressing can also be used with MAC addressing to provide higher-level 
+services such as multiplexing or identifying different protocols (Ethernet, Wi-Fi, etc.). 
+Limitations of Data Link Layer 
+● It lacks encryption and authentication mechanisms hence, it is vulnerable to attacks 
+such as MAC address spoofing and eavesdropping. 
+● It operates within a local network (LAN) or a direct point-to-point connection. It 
+cannot handle routing across multiple networks like the Network Layer (Layer 3). 
+Devices Sharing a Connection in Computer Networks 
+In a computer network, multiple devices (computers, mobiles, printers, IoT devices) often need 
+to access a shared medium (like a cable or radio frequency). Since only one device can 
+successfully transmit data at a time, networks use protocols to manage access and avoid 
+collisions.
+ This process is called Media Access Control (MAC). 
+● Key Concept: Sharing a connection means ensuring that devices can communicate 
+fairly, efficiently, and without interference.
+ 
+Methods of Sharing: 
+1. Time Sharing – Each device takes turns (example: polling in token ring).
+ 
+2. Frequency Sharing – Different frequency channels are used (common in Wi-Fi).
+ 
+3. Collision Management – If two devices transmit together, collisions are detected or 
+avoided (Ethernet uses CSMA/CD, Wi-Fi uses CSMA/CA).
+ 
+Basics of Ethernet 
+Ethernet is the most common wired LAN technology. 
+● Medium: Twisted-pair copper cables or fiber optic. 
+● Topology: Logically a bus (all devices share the medium), physically a star (with 
+switches).
+
+● Speed: 10 Mbps → 100 Mbps → 1 Gbps → 10+ Gbps. 
+Working Principle: 
+● Uses CSMA/CD (Carrier Sense Multiple Access with Collision Detection): 
+○ Device checks if medium is free. 
+○ If free → sends data. 
+○ If collision occurs → devices stop, wait random time, and retransmit. 
+Characteristics: 
+● Reliable, high-speed, and secure (since it’s wired). 
+● Limited by cable length and need for physical wiring. 
+Basics of Wi-Fi (Wireless LAN) 
+Wi-Fi is the most widely used wireless LAN technology. 
+● Medium: Radio waves (2.4 GHz, 5 GHz, and newer 6 GHz bands). 
+● Topology: Star topology with an Access Point (AP). 
+● Standard: IEEE 802.11 family. 
+● Speed: Ranges from Mbps (older standards) to multi-Gbps (Wi-Fi 6, Wi-Fi 7). 
+Working Principle: 
+● Uses CSMA/CA (Collision Avoidance): 
+○ Devices sense channel before transmitting. 
+○ If busy → wait, else transmit. 
+○ Uses acknowledgements to confirm successful delivery. 
+Characteristics: 
+● Provides mobility and ease of access. 
+● More prone to interference and security issues compared to Ethernet. 
+What is MAC (Media Access Control) Address? 
+MAC Addresses are unique 48-bit hardware numbers of a computer that are embedded into a 
+network card (known as a Network Interface Card) during manufacturing. The MAC Address 
+is also known as the Physical Address of a network device. In the IEEE 802 standard, the data 
+link layer is divided into two sublayers: 
+1. Logical Link Control (LLC) Sublayer 
+2. Media Access Control (MAC) Sublayer
+
+The MAC address is used by the Media Access Control (MAC) sublayer of the Data-Link 
+Layer. MAC Address is worldwide unique since millions of network devices exist and we need 
+to uniquely identify each.  
+A MAC address uniquely identifies network interfaces. For more on networking fundamentals 
+and concepts like MAC addresses, the GATE CS Self-Paced Course is a comprehensive guide. 
+ 
+Format of MAC Address 
+To understand what is MAC address is, it is very important that first you understand the format 
+of the MAC Address. So a MAC Address is a 12-digit hexadecimal number (48-bit binary 
+number), which is mostly represented by Colon-Hexadecimal notation. 
+The First 6 digits (say 00:40:96) of the MAC Address identify the manufacturer, called the OUI 
+(Organizational Unique Identifier). IEEE Registration Authority Committee assigns these 
+MAC prefixes to its registered vendors.  
+The rightmost six digits represent Network Interface Controller, which is assigned by the 
+manufacturer.  
+Types of MAC Address 
+1. Unicast: A Unicast-addressed frame is only sent out to the interface leading to a specific NIC. 
+If the LSB (least significant bit) of the first octet of an address is set to zero, the frame is meant 
+to reach only one receiving NIC. The MAC Address of the source machine is always Unicast.
+
+2. Multicast: The multicast address allows the source to send a frame to a group of devices. In 
+Layer-2 (Ethernet) Multicast address, the LSB (least significant bit) of the first octet of an 
+address is set to one. IEEE has allocated the address block 01-80-C2-xx-xx-xx 
+(01-80-C2-00-00-00 to 01-80-C2-FF-FF-FF) for group addresses for use by standard protocols.

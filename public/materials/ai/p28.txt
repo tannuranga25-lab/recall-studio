@@ -1,0 +1,221 @@
+None
+None
+UNIT IV 
+ REFINEMENT, REAL-WORLD USE AND CAPSTONE APPLICATION 
+1. Introduction to Prompt Refinement 
+Meaning: 
+Prompt refinement is the process of improving or modifying a prompt to get more accurate, relevant, clear and 
+useful responses from an AI model. 
+Sometimes the first prompt does not produce the expected result. In such situations, we improve the instructions 
+by adding details, examples, context or formatting requirements. 
+Example: 
+Initial Prompt: 
+Write about communication skills. 
+This prompt is too general. 
+Refined Prompt: 
+Act as a communication skills trainer. 
+Explain 5 important communication skills 
+for college students. 
+ 
+Use simple English and provide 
+one practical example for each skill. 
+The refined prompt gives clearer instructions and produces a more useful response. 
+2. Prompt Refinement Strategies 
+Prompt refinement strategies are methods used to improve the quality of AI-generated responses. 
+A. Be Specific and Clear 
+Give clear instructions instead of general statements. 
+Example: 
+● Weak: Explain technology. 
+● Strong: Explain the importance of artificial intelligence in education with five examples.
+
+None
+None
+None
+None
+B. Provide Context 
+Give background information so AI understands the situation. 
+Example: 
+I am a college student preparing for exams. 
+Explain this topic in simple English 
+with examples. 
+C. Assign a Role 
+Tell AI what role it should perform. 
+Example: 
+Act as an experienced English teacher 
+and explain grammar rules. 
+D. Define the Output Format 
+Tell AI how you want the response. 
+Example: 
+Provide the answer in a table 
+with three columns: 
+Topic, Explanation and Example. 
+E. Set Constraints 
+Mention specific limitations. 
+Example: 
+Explain the topic in 150 words. 
+Use simple language and avoid technical terms. 
+F. Provide Examples 
+Give examples of the output you expect. 
+Example:
+
+None
+Example: 
+Question: What is teamwork? 
+Answer: Teamwork means working together 
+to achieve a common goal. 
+ 
+Now explain leadership in the same format. 
+G. Test and Improve 
+Check the generated answer and make necessary changes. 
+For example: 
+● Add missing information. 
+● Remove irrelevant content. 
+● Correct factual errors. 
+● Improve clarity. 
+● Change the tone. 
+Benefits of Prompt Refinement: 
+1. Improves response quality. 
+2. Reduces misunderstanding. 
+3. Saves time. 
+4. Produces relevant answers. 
+5. Increases consistency. 
+6. Helps achieve the desired outcome. 
+3. Evaluating Prompt Effectiveness 
+Meaning: 
+Evaluating prompt effectiveness means checking whether a prompt produces accurate, relevant, clear and useful 
+responses according to the user's requirements. 
+A good prompt should generate an answer that meets the purpose of the task. 
+Important Evaluation Criteria: 
+Criteria 
+Meaning 
+Accuracy 
+Is the information correct? 
+Relevance 
+Does the response answer the question? 
+Clarity 
+Is the response easy to understand?
+
+Completenes
+s 
+Does it cover all important points? 
+Consistency Does it follow the required format? 
+Efficiency 
+Does it achieve the result without unnecessary 
+complexity? 
+Creativity 
+Does it provide useful and original ideas where needed? 
+Steps to Evaluate a Prompt: 
+1. Define the purpose of the prompt. 
+2. Generate an AI response. 
+3. Compare the response with the expected result. 
+4. Identify missing or incorrect information. 
+5. Modify the prompt. 
+6. Test it again. 
+7. Select the most effective prompt. 
+Example: 
+Suppose we want AI to create a weekly study timetable. 
+● First prompt: Create a study timetable. 
+● Problem: The timetable does not include breaks or subjects. 
+● Improved prompt: Create a seven-day study timetable for a college student, including four subjects, 
+revision time, meals and short breaks. 
+The second prompt is more effective because it provides specific requirements. 
+4. Real-World Applications of Prompt Engineering 
+Prompt engineering is used in different industries and areas of daily life. 
+A. Education 
+● Preparing study notes. 
+● Creating quizzes. 
+● Explaining difficult topics. 
+● Generating assignments. 
+● Supporting personalised learning. 
+Example: Asking AI to explain photosynthesis in simple language. 
+B. Healthcare 
+● Preparing general health awareness content. 
+● Organising medical information. 
+● Creating patient education materials. 
+● Supporting administrative documentation.
+
+Example: Asking AI to prepare a general awareness poster about healthy eating. 
+AI-generated health information should be verified by qualified healthcare professionals. 
+C. Business 
+● Writing professional emails. 
+● Preparing business reports. 
+● Generating marketing content. 
+● Analysing customer feedback. 
+● Brainstorming business ideas. 
+D. Human Resources (HR) 
+● Preparing job descriptions. 
+● Creating interview questions. 
+● Writing recruitment emails. 
+● Preparing employee training materials. 
+● Drafting performance feedback. 
+E. Software Development 
+● Generating code. 
+● Finding programming errors. 
+● Explaining code. 
+● Writing documentation. 
+● Creating test cases. 
+F. Personal Productivity 
+● Creating daily schedules. 
+● Planning activities. 
+● Preparing travel itineraries. 
+● Managing tasks. 
+● Learning new skills. 
+Importance of Prompt Engineering in Real Life: 
+1. Saves time and effort. 
+2. Improves productivity. 
+3. Supports creativity. 
+4. Simplifies complex tasks. 
+5. Helps in decision-making. 
+6. Improves communication. 
+5. Capstone Integration 
+Meaning: 
+A Capstone Project is a final practical project in which students combine the knowledge and skills learned 
+throughout a course to solve a real-world problem. 
+In prompt engineering, capstone integration means using different prompting techniques together to develop a 
+complete AI-based solution. 
+Steps Involved in a Capstone Project:
+
+None
+1. Identify the Problem
+Select a real-world problem that needs a solution. 
+2. Set the Objective
+Decide what the AI system should achieve. 
+3. Design the Prompt
+Use role, context, task and output format. 
+4. Apply Prompting Techniques
+Use few-shot, template, recipe or other suitable patterns. 
+5. Generate the Output
+Test the prompt using an AI tool. 
+6. Evaluate and Refine
+Check the accuracy and improve the prompt. 
+7. Present the Final Project
+Demonstrate the solution and explain its usefulness. 
+Example of a Capstone Project: AI-Based Student Career Guidance Assistant 
+Problem: Students are confused about career choices and job preparation. 
+Objective: Develop an AI assistant that helps students understand career options and prepare for interviews. 
+Prompt: 
+Act as a professional career counsellor. 
+ 
+Ask the student about: 
+1. Educational background. 
+2. Interests. 
+3. Skills. 
+4. Career goals. 
+ 
+Suggest three suitable career options. 
+ 
+For each career, provide: 
+- Required skills. 
+- Learning resources. 
+- Career opportunities. 
+- Interview preparation tips. 
+ 
+Use simple English. 
+Present the results in a table. 
+Prompting Techniques Used: 
+● Role Prompting: Professional career counsellor. 
+● Few-Shot Prompting: Examples of career recommendations can be provided. 
+● Template Pattern: Structured output. 
+● Alternative Approaches: Three career options. 
+● Prompt Refinement: Improving the prompt after testing. 
+Expected Outcome:

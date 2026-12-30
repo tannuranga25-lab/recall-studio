@@ -1,0 +1,79 @@
+None
+The parent passes name to the child. 
+Important Point 
+A child component does not directly modify the parent's state. When communication from child to parent is 
+required, the parent can pass a function as a prop. 
+ 
+21. COMPONENT RENDERING 
+21.1 What is Rendering? 
+Definition: Rendering is the process of producing the user interface based on the current state and props of a 
+React component. 
+For example: 
+function App() { 
+    return <h1>Hello React</h1>; 
+} 
+React uses this component to determine what should appear in the UI. 
+When relevant state changes, React renders the component again to reflect the new data. 
+ 
+22. HANDLING USER EVENTS IN REACT 
+React supports event handling for user actions such as: 
+● Clicking 
+● Typing 
+● Mouse movement 
+● Form interaction 
+Event names in JSX are generally written using camelCase. 
+Example
+
+None
+None
+None
+None
+function App() { 
+    function handleClick() { 
+        alert("Button clicked"); 
+    } 
+ 
+    return ( 
+        <button onClick={handleClick}> 
+            Click Me 
+        </button> 
+    ); 
+} 
+Here: 
+onClick={handleClick} 
+connects the button's click event to the handleClick function. 
+Important Point 
+The function should normally be passed, not immediately called. 
+Correct: 
+onClick={handleClick} 
+Not: 
+onClick={handleClick()} 
+ 
+23. CONDITIONAL RENDERING 
+23.1 Definition
+
+None
+None
+None
+None
+Conditional rendering is the process of displaying different UI elements based on a condition. 
+React commonly uses JavaScript conditions for conditional rendering. 
+Example Using if 
+function Welcome({ loggedIn }) { 
+    if (loggedIn) { 
+        return <h1>Welcome back!</h1>; 
+    } 
+ 
+    return <h1>Please log in.</h1>; 
+} 
+If: 
+loggedIn = true 
+the user sees: 
+Welcome back! 
+Otherwise: 
+Please log in. 
+ 
+24. CONDITIONAL RENDERING USING TERNARY 
+OPERATOR 
+The ternary operator can be used for simple conditions. 
+Example

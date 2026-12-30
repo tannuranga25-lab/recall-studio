@@ -1,0 +1,78 @@
+JavaScript
+JavaScript
+None
+JavaScript
+} 
+Function expression: 
+const add = function(a, b) { 
+    return a + b; 
+}; 
+ 
+28. ARRAYS 
+28.1 Definition 
+An array is an ordered collection of values stored under a single variable name. 
+An array can contain multiple values. 
+Example 
+let fruits = ["Apple", "Mango", "Banana"]; 
+Indexes begin at 0. 
+Apple   → index 0 
+Mango   → index 1 
+Banana  → index 2 
+ 
+28.2 Accessing Array Elements 
+let fruits = ["Apple", "Mango", "Banana"];
+
+JavaScript
+JavaScript
+None
+console.log(fruits[0]); 
+console.log(fruits[1]); 
+ 
+28.3 Changing Array Elements 
+let fruits = ["Apple", "Mango", "Banana"]; 
+ 
+fruits[1] = "Orange"; 
+ 
+console.log(fruits); 
+ 
+28.4 Array Length 
+The length property returns the number of elements. 
+let numbers = [10, 20, 30, 40]; 
+ 
+console.log(numbers.length); 
+Output: 
+4 
+ 
+29. OBJECTS 
+29.1 Definition 
+An object is a collection of related data and functionality represented using properties and methods. 
+Object properties are generally stored as key-value pairs.
+
+JavaScript
+JavaScript
+JavaScript
+JavaScript
+Example 
+let student = { 
+    name: "Rahul", 
+    age: 20, 
+    course: "BCA" 
+}; 
+ 
+29.2 Accessing Object Properties 
+Dot notation 
+console.log(student.name); 
+Bracket notation 
+console.log(student["name"]); 
+ 
+29.3 Updating Object Properties 
+let student = { 
+    name: "Rahul", 
+    age: 20 
+}; 
+ 
+student.age = 21; 
+ 
+console.log(student.age); 
+ 
+29.4 Adding a Property

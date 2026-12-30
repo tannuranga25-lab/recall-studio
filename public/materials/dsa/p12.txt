@@ -1,0 +1,143 @@
+● Uses Disjoint Set Union (DSU) to manage connected components. 
+Prim's Algorithm 
+● Starts from a selected vertex. 
+● Repeatedly adds the smallest edge connecting the current tree to a new vertex. 
+Advanced Graph Concepts 
+● Cycle: A path that returns to its starting vertex. 
+● Connected Graph: Every vertex can be reached from every other vertex in an 
+undirected graph. 
+● Connected Components: Separate connected parts of an undirected graph. 
+● Strongly Connected Graph: In a directed graph, every vertex can reach every other 
+vertex. 
+● Weighted Graph: Graph with edge weights. 
+Topological Sorting 
+Topological sorting arranges vertices of a directed acyclic graph (DAG) in an order where every 
+directed edge points from an earlier vertex to a later vertex. 
+7 Graph Algorithms You Should Know for Coding Interviews in 2026 
+Topological Sorting 
+Topological Sorting Python Cheatsheet | by nokhinto | Medium 
+9 
+Applications: 
+● Course prerequisite planning. 
+● Task scheduling. 
+● Dependency management. 
+● Build systems. 
+Applications of Graphs 
+● Social networks. 
+● Maps and navigation. 
+● Computer networks. 
+● Recommendation systems. 
+● Flight route planning. 
+● Dependency management. 
+4. Algorithmic Paradigms and Advanced Algorithms
+
+An algorithmic paradigm is a general strategy used to design and solve computational 
+problems. 
+Divide and Conquer 
+Divide and Conquer breaks a problem into smaller subproblems, solves them and combines 
+their results. 
+Top Problem-Solving Approaches to Crack DSA Interview | EnjoyAlgorithms 
+divide and conquer algorithm | Shapes AI 
+Introduction and brief to Divide and Conquer Algorithms | by DHRUV KHASHU | Medium 
+5 
+Steps: 
+1. Divide the problem into smaller parts. 
+2. Solve the smaller problems. 
+3. Combine their results. 
+Examples: 
+● Merge Sort. 
+● Quick Sort. 
+● Binary Search. 
+Greedy Algorithms 
+Greedy algorithms make the best local choice at each step to try to achieve an overall optimal 
+solution. 
+Prim’s and Kruskal’s Algorithm. An overview of two of the most popular… | by ahnaf rehan shah 
+| Medium 
+Kruskal's Algorithm – Minimum Spanning Tree (MST) - Complete Implementation 
+Prim's Algorithm - Minimum Spanning Tree 
+9 
+Examples: 
+● Kruskal's Algorithm. 
+● Prim's Algorithm. 
+● Dijkstra's Algorithm. 
+● Activity Selection. 
+Note: A greedy approach does not guarantee an optimal solution for every problem.
+
+Dynamic Programming (DP) 
+Dynamic Programming solves problems by storing results of overlapping subproblems to avoid 
+repeated computation. 
+Dissecting Dynamic Programming — Top Down & Bottom Up | by Hien Luu | Medium 
+Dynamic Programming (DP) Introduction - GeeksforGeeks 
+Programming Blog & Tutorials - Unwired Learning 
+7 
+Two common approaches: 
+● Memoization: Top-down approach that stores previously computed results. 
+● Tabulation: Bottom-up approach that builds a solution using a table. 
+Examples: 
+● Fibonacci sequence. 
+● Knapsack Problem. 
+● Longest Common Subsequence. 
+● Coin Change Problem. 
+Backtracking 
+Backtracking explores possible solutions and abandons a path when it cannot lead to a valid 
+solution. 
+Depth First Search: What It Is & How's It Work in 2026 
+Backtracking - Rat In A Maze Puzzle 
+Recursive Backtracking For Combinatorial, Path Finding, and Sudoku Solver Algorithms - DEV 
+Community 
+9 
+Steps: 
+1. Choose a possible solution. 
+2. Check whether it is valid. 
+3. Continue if valid. 
+4. Backtrack if the choice fails. 
+Examples: 
+● Sudoku. 
+● N-Queens Problem. 
+● Maze solving. 
+● Permutations.
+
+String Algorithms 
+String algorithms are used to process and analyze character sequences. 
+Common algorithms: 
+Algorithm 
+Purpose 
+KMP 
+Efficient pattern matching. 
+Rabin-Karp Pattern matching using hashes. 
+Z Algorithm Finds prefix-related pattern information. 
+Trie 
+Stores strings for prefix-based 
+searching. 
+Numerical Algorithms 
+Numerical algorithms solve mathematical and numerical problems using computational 
+techniques. 
+Examples: 
+● Euclidean Algorithm – Finds the greatest common divisor (GCD). 
+● Sieve of Eratosthenes – Finds prime numbers. 
+● Binary Exponentiation – Computes powers efficiently. 
+● Numerical approximation methods. 
+Geometric Algorithms 
+Geometric algorithms solve problems involving points, lines, polygons and spatial objects. 
+Examples: 
+● Convex Hull. 
+● Closest Pair of Points. 
+● Line Intersection. 
+● Point-in-Polygon.
+
+NP-Complete Problems 
+NP-Complete problems are computational problems that: 
+● Belong to NP, meaning their proposed solutions can be verified in polynomial time. 
+● Are as hard as every problem in NP under polynomial-time reductions. 
+What is Complexity Theory?. Complexities in various sectors, Tools… | by Akaash Dudwani | 
+Pensieve by Philosophical Junkies | Medium 
+Traveling Salesperson Problem (TSP), Explained with Examples | Learn Graph Theory 
+PPT - Traveling Salesman Problem PowerPoint Presentation, free download - ID:1242408 
+11 
+Examples: 
+● Traveling Salesman Problem (decision version). 
+● Boolean Satisfiability Problem (SAT). 
+● 3-SAT. 
+● Clique Problem (decision version). 
+Important: NP-Complete problems have no known polynomial-time algorithm that solves every 
+instance of all NP-Complete problems, and whether P = NP remains an open question.

@@ -1,0 +1,150 @@
+None
+None
+None
+function App() { 
+    const isLoggedIn = true; 
+ 
+    return ( 
+        <h1> 
+            {isLoggedIn ? "Welcome" : "Please Login"} 
+        </h1> 
+    ); 
+} 
+The structure is: 
+condition ? value_if_true : value_if_false 
+ 
+25. CONDITIONAL RENDERING USING && 
+The logical AND operator can be used when something should be displayed only when a condition is true. 
+function App() { 
+    const isAdmin = true; 
+ 
+    return ( 
+        <div> 
+            {isAdmin && <p>Admin Panel</p>} 
+        </div> 
+    ); 
+} 
+If isAdmin is true, the Admin Panel is displayed. 
+ 
+26. COMPONENT LIFECYCLE
+
+None
+None
+26.1 What is Component Lifecycle? 
+Definition: The component lifecycle refers to the stages a React component goes through during its existence, 
+including being created, updated, and removed from the UI. 
+A simple view of the lifecycle is: 
+Component Created 
+       ↓ 
+   Rendered 
+       ↓ 
+    Updated 
+       ↓ 
+    Removed 
+In modern functional components, lifecycle-related behavior can be handled using Hooks such as useEffect. 
+ 
+27. useEffect HOOK 
+27.1 Definition 
+useEffect is a React Hook used to perform side effects in functional components. 
+A side effect is an operation that happens outside the simple process of calculating and returning the UI. 
+Examples include: 
+● Updating the document title 
+● Starting a timer 
+● Fetching data 
+● Setting up an event listener 
+Basic Syntax 
+useEffect(() => { 
+    // side effect 
+});
+
+None
+None
+ 
+28. BASIC useEffect EXAMPLE 
+import { useEffect } from "react"; 
+ 
+function App() { 
+    useEffect(() => { 
+        document.title = "My React App"; 
+    }); 
+ 
+    return <h1>Welcome</h1>; 
+} 
+The effect changes the browser tab's title. 
+ 
+29. useEffect WITH AN EMPTY DEPENDENCY 
+ARRAY 
+An empty dependency array can be used when an effect should run after the initial render. 
+import { useEffect } from "react"; 
+ 
+function App() { 
+    useEffect(() => { 
+        console.log("Component rendered"); 
+    }, []); 
+ 
+    return <h1>Hello React</h1>; 
+} 
+The empty array:
+
+JavaScript
+None
+[] 
+means that the effect does not depend on changing state or props. 
+ 
+30. useEffect WITH STATE 
+An effect can respond to a state value. 
+import { useEffect, useState } from "react"; 
+ 
+function Counter() { 
+    const [count, setCount] = useState(0); 
+ 
+    useEffect(() => { 
+        document.title = `Count: ${count}`; 
+    }, [count]); 
+ 
+    return ( 
+        <button onClick={() => setCount(count + 1)}> 
+            Count: {count} 
+        </button> 
+    ); 
+} 
+Whenever count changes, the effect runs again and updates the document title. 
+ 
+31. BASIC COMPONENT LIFECYCLE WITH 
+useEffect 
+For this unit, the basic idea can be understood as:
+
+None
+None
+Component renders 
+       ↓ 
+useEffect runs 
+       ↓ 
+State/props change 
+       ↓ 
+Component renders again 
+       ↓ 
+Effect may run again if its dependencies changed 
+       ↓ 
+Component is removed 
+       ↓ 
+Cleanup can be performed when required 
+Example with Cleanup 
+Some effects create resources such as timers or event listeners. These should be cleaned up when they are 
+no longer needed. 
+import { useEffect } from "react"; 
+ 
+function Timer() { 
+    useEffect(() => { 
+        const id = setInterval(() => { 
+            console.log("Running..."); 
+        }, 1000); 
+ 
+        return () => { 
+            clearInterval(id); 
+        }; 
+    }, []); 
+ 
+    return <h1>Timer Component</h1>; 
+} 
+Here:

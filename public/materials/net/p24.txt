@@ -1,0 +1,30 @@
+Module 3 
+ 
+Network Layer Functions and IP Addresses 
+ 
+1. Network Layer Functions 
+1.1 Overview 
+● The Network Layer (Layer 3 of OSI model) is responsible for moving data packets 
+across networks. 
+● Ensures that data reaches the correct destination, even across multiple networks 
+(routing). 
+1.2 Key Functions 
+1. Logical Addressing 
+○ Assigns IP addresses to devices. 
+○ Ensures unique identification on the network. 
+2. Routing 
+○ Determines the best path for data to travel from source to destination. 
+○ Uses routing tables and routing protocols. 
+3. Packet Forwarding 
+○ Moves packets from one router to the next until they reach the destination. 
+4. Fragmentation & Reassembly 
+○ Splits large packets into smaller units if needed. 
+○ Reassembles them at the destination. 
+2. IP Addresses 
+2.1 Definition 
+● IP address: Unique numerical label assigned to a device on a network. 
+● Used for device identification and addressing in data delivery. 
+2.2 Versions 
+1. IPv4 
+○ 32-bit address 
+○ Supports ~4.3 billion addresses.

@@ -1,0 +1,125 @@
+● Transmission Control Protocol/Internet Protocol (TCP/IP):TCP/IP is the 
+foundational protocol suite of the internet, enabling reliable communication. TCP 
+Ensures data is delivered reliably and in order and IP routes data packets to their 
+destination based on IP addresses. 
+● Hypertext Transfer Protocol (HTTP) and HTTPS: HTTP and HTTPS protocols 
+used for transmitting web pages. In HTTP communication is unsecured and in 
+HTTPS secured communication using SSL/TLS encryption. 
+● Simple Mail Transfer Protocol (SMTP): SMTP protocol used to send email. SMTP 
+protocol works with other protocols like POP3 and IMAP for email retrieval. 
+● File Transfer Protocol (FTP): FTP protocol used for transferring files between 
+computers. Includes commands for uploading, downloading, and managing files on a 
+remote server. 
+● Dynamic Host Configuration Protocol (DHCP): DHCPprotocolautomatically 
+assigns IP addresses to devices on a network. Reduces manual configuration and IP 
+address conflicts. 
+● Domain Name System (DNS): DNSTranslates human-friendly domain names into IP 
+addresses. Ensures seamless navigation on the internet. 
+Types of Networks 
+● A computer network is a collection of interconnected devices that share resources and 
+data. 
+● Networks can be classified based on:
+ 
+○ Scale/Range (LAN, MAN, WAN). 
+○ Connection Type (wired, wireless). 
+○ Purpose (enterprise, personal, internet). 
+1. PAN (Personal Area Network) 
+● Definition:
+ A small network designed for personal use, connecting devices within a very limited 
+area (usually within a few meters). 
+● Characteristics: 
+○ Coverage: Around 1–10 meters 
+○ Used for communication between personal devices like laptops, mobile phones, 
+tablets, printers, and wearables. 
+○ Can be wired (USB) or wireless (Bluetooth, Infrared, Wi-Fi). 
+○ Very low cost and easy to set up.
+
+● Examples: 
+○ Bluetooth connection between smartphone and wireless earphones 
+○ Personal hotspot from a mobile phone 
+○ Smartwatch connected to a phone
+ 
+2. LAN (Local Area Network) 
+● Definition:
+ A network that connects computers within a limited geographical area, such as a home, 
+office, or a campus. 
+● Characteristics: 
+○ Coverage: Few meters to a few kilometers 
+○ High data transfer speed (up to 1 Gbps or more) 
+○ Privately owned and managed by organizations or individuals 
+○ Low cost compared to MAN and WAN 
+○ Provides resource sharing (printers, files, internet)
+ 
+● Examples: 
+○ Wi-Fi in a home or office 
+○ Computer labs in schools/colleges 
+○ Small campus networks 
+3. MAN (Metropolitan Area Network) 
+● Definition:
+ A network that spans across a city or a large campus, larger than LAN but smaller than 
+WAN. 
+● Characteristics: 
+○ Coverage: 10–50 km approx. 
+○ Moderate data transfer speed 
+○ Can be private or public 
+○ Often managed by service providers (ISPs) or government organizations 
+○ Used to connect multiple LANs within a city
+ 
+● Examples: 
+○ Cable TV networks 
+○ Broadband services in a city 
+○ City-wide Wi-Fi projects
+
+4. WAN (Wide Area Network) 
+● Definition:
+ A network that covers a large geographical area, such as countries, continents, or the 
+whole world. 
+● Characteristics: 
+○ Coverage: Thousands of kilometers 
+○ Uses satellites, fiber optics, routers, and public communication lines 
+○ Relatively lower speed compared to LAN and MAN 
+○ Very expensive to set up and maintain 
+○ Allows global communication and resource sharing 
+● Examples: 
+○ The Internet (largest WAN) 
+○ Multinational bank networks 
+○ Global corporate networks 
+Comparison Table of PAN, LAN, MAN, and WAN 
+Feature 
+PAN 
+LAN 
+MAN 
+WAN 
+Full Form 
+Personal Area 
+Network 
+Local Area 
+Network 
+Metropolitan Area 
+Network 
+Wide Area 
+Network 
+Coverage Area 1–10 meters 
+Up to few km 
+Up to 50 km 
+Country / 
+Worldwide 
+Ownership 
+Personal 
+Private 
+Private / Public 
+Mostly Public 
+Speed 
+Very High 
+High 
+Medium 
+Low 
+Cost 
+Very Low 
+Low 
+Medium 
+Very High 
+Example 
+Bluetooth, Hotspot Office Wi-Fi 
+Cable TV, City Wi-Fi 
+Internet

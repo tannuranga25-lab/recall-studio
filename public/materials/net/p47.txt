@@ -1,0 +1,193 @@
+Cipher Suite 
+Combination of encryption algorithms, key exchange, and hash 
+functions 
+Certificate Authority 
+(CA) 
+Trusted organization that validates identity 
+ 
+5. Advantages of SSL/TLS 
+1. Data confidentiality – Protects against eavesdropping.
+ 
+2. Authentication – Ensures the server is genuine.
+ 
+3. Data integrity – Detects tampering during transmission.
+ 
+4. User trust – HTTPS websites indicate safe browsing.
+ 
+Practical Networking Exercises and Projects 
+ 
+1. Practice Making a Small Network 
+1.1 Overview 
+● A small network helps understand networking fundamentals like IP addressing, 
+routing, and connectivity.
+ 
+● Can be physical (routers, switches, PCs) or virtual (VMs, containers, network 
+simulators).
+ 
+ 
+1.2 Steps to Build a Small Network 
+1. Define Network Layout
+
+○ Decide number of devices (computers, servers, routers).
+ 
+○ Create a diagram showing connections.
+ 
+2. Assign IP Addresses
+ 
+○ Use private IP ranges (e.g., 192.168.x.x).
+ 
+○ Configure subnet mask, gateway.
+ 
+3. Connect Devices
+ 
+○ Physical: Ethernet cables or Wi-Fi.
+ 
+○ Virtual: Use VMs, Docker containers, or simulation tools (Cisco Packet Tracer, 
+GNS3).
+ 
+4. Test Connectivity
+ 
+○ Use ping to check if devices can reach each other.
+ 
+○ Use traceroute to see the path packets take.
+ 
+ 
+1.3 Tools 
+● Ping, traceroute, ifconfig/ip, netstat
+ 
+● Network simulators: Packet Tracer, GNS3
+ 
+● Virtual environments: VirtualBox, VMware, Docker
+ 
+ 
+2. Watching How Data Moves 
+2.1 Overview
+
+● Monitoring network traffic helps understand data flow, protocols, and routing.
+ 
+2.2 Techniques 
+1. Packet Sniffing
+ 
+○ Captures network packets for inspection.
+ 
+○ Tools: Wireshark, tcpdump
+ 
+○ Example: Capture HTTP traffic or DNS requests.
+ 
+2. Logging & Monitoring
+ 
+○ Monitor active connections: netstat -tulnp
+ 
+○ Track bandwidth: iftop, nload
+ 
+3. Traceroute
+ 
+○ Shows hops between devices and path of packets.
+ 
+○ Command: traceroute google.com
+ 
+ 
+2.3 Learning Outcomes 
+● Identify protocols used in communication (TCP, UDP).
+ 
+● Observe packet headers, source/destination IPs, ports.
+ 
+● Understand delays, routing, and network behavior.
+ 
+ 
+3. Building Simple Tools 
+3.1 Chat Applications
+
+● Client-server model: Server relays messages between clients.
+ 
+● Protocol: TCP (reliable delivery) or UDP (fast, optional reliability).
+ 
+● Example workflow:
+ 
+1. Server listens on a port.
+ 
+2. Client connects and sends messages.
+ 
+3. Server broadcasts messages to all connected clients.
+ 
+3.2 File Sharing 
+● Send files between devices over network.
+ 
+● Steps:
+ 
+1. Server hosts files or receives uploads.
+ 
+2. Clients request files or upload files.
+ 
+3. Use TCP for reliable file transfer.
+ 
+● Optional: Add progress indicators and encryption (SSL/TLS).
+ 
+3.3 Tools / Languages 
+● Python (socket library), Java, Node.js
+ 
+● Optional GUI: Tkinter (Python), Electron (JS)
+
+Top 30 Computer Networking Interview Questions 
+1. What is a computer network?
+ 
+2. What are the different types of networks (LAN, WAN, MAN, PAN)?
+ 
+3. What is network topology? Explain types like star, mesh, ring, and bus.
+ 
+4. What is an IP address?
+ 
+5. What is a subnet mask?
+ 
+6. What is the difference between IPv4 and IPv6?
+ 
+7. What is NAT (Network Address Translation)?
+ 
+8. What is CIDR (Classless Inter-Domain Routing)?
+ 
+9. What is a router? What is its role in a network?
+ 
+10.What is a switch? How does it differ from a hub?
+ 
+11.What is a firewall and how does it protect the network?
+ 
+12.What is DNS and how does it work?
+ 
+13.What is DHCP and how does it assign IP addresses?
+ 
+14.What is the OSI model? Name and explain its 7 layers.
+ 
+15.What is the difference between TCP and UDP?
+ 
+16.What are port numbers and why are they important?
+ 
+17.What is ICMP? How do ping and traceroute work?
+ 
+18.What is ARP (Address Resolution Protocol)? What is an ARP cache?
+ 
+19.What is a VPN and how does it ensure secure communication?
+
+20.What is PAT (Port Address Translation)?
+ 
+21.What is VLAN (Virtual LAN) and VLAN tagging (802.1Q)?
+ 
+22.What is the Spanning Tree Protocol (STP)?
+ 
+23.What is QoS (Quality of Service) in networking?
+ 
+24.What is SSL/TLS and how does it secure web traffic?
+ 
+25.What are proxy servers and load balancers?
+ 
+26.What is the difference between IDS and IPS?
+ 
+27.What is a DMZ (Demilitarized Zone) in networking?
+ 
+28.What is ARP poisoning or a man-in-the-middle attack?
+ 
+29.What is SDN (Software Defined Networking)?
+ 
+30.What is the difference between OSPF and BGP?
+
++ 
+Every OSI layer’s working and property

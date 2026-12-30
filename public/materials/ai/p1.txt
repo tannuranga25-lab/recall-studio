@@ -1,0 +1,133 @@
+Intro to ChatGPT
+
+Module 1
+
+Foundations of Prompt Engineering 
+Prompt engineering is the practice of designing effective inputs (prompts) to get desired outputs from AI models, 
+particularly Large Language Models (LLMs) like ChatGPT. 
+ 
+1. Large Language Models (LLMs) 
+Definition 
+● LLMs are AI models trained on massive datasets of text to understand, generate, and manipulate human language.
+ 
+● They predict the next word or token in a sequence based on context.
+ 
+Key Characteristics 
+1. Scale
+ 
+○ “Large” refers to the number of parameters (weights) in the model, often in billions.
+ 
+○ More parameters = better contextual understanding but higher computational cost.
+ 
+2. Pretraining & Fine-tuning
+ 
+○ Pretraining: LLMs are trained on vast amounts of general text data (books, articles, websites) using 
+unsupervised learning.
+ 
+○ Fine-tuning: Models are adjusted with specific datasets to improve performance on targeted tasks (e.g., 
+summarization, question-answering).
+ 
+3. Capabilities
+ 
+○ Text generation (stories, essays, code)
+ 
+○ Summarization
+ 
+○ Translation
+ 
+○ Question answering
+ 
+○ Sentiment analysis
+ 
+○ Conversational AI
+ 
+4. Limitations
+
+○ Can produce incorrect or biased outputs.
+ 
+○ Knowledge cutoff: LLMs know information only up to their training date.
+ 
+○ Lack of true reasoning or understanding (pattern-based responses).
+ 
+Example LLMs 
+● GPT series (ChatGPT, GPT-4)
+ 
+● BERT, RoBERTa
+ 
+● LLaMA, Claude
+ 
+ 
+2. Randomness in AI Outputs 
+Definition 
+● LLMs do not always produce the same output for the same prompt.
+ 
+● This variation is due to stochasticity (randomness) in their text generation process.
+ 
+Factors Affecting Randomness 
+1. Temperature
+ 
+○ Controls randomness of responses.
+ 
+○ Low temperature (0–0.3) → deterministic, focused output.
+ 
+○ High temperature (0.7–1.0) → more creative, diverse output.
+ 
+2. Top-k and Top-p Sampling
+ 
+○ Top-k: Only the top-k most probable words are considered for the next token.
+ 
+○ Top-p (nucleus sampling): Chooses from the smallest set of words whose cumulative probability ≥ p.
+ 
+○ Both control randomness and creativity.
+ 
+3. Seed
+ 
+○ Random number seed can make outputs reproducible or variable.
+ 
+Implications 
+● Useful for creative tasks (storytelling, ideation) where diversity is desired.
+
+None
+● For precise answers (math, definitions), lower randomness is preferred.
+ 
+ 
+3. Setting Up ChatGPT 
+ChatGPT is a conversational AI built on GPT architecture, accessible via web, mobile apps, or API. 
+Steps to Set Up 
+1. Access
+ 
+○ Sign up at OpenAI’s website.
+ 
+○ Optionally use integrated apps like Microsoft Copilot or third-party tools.
+ 
+2. Choose Version
+ 
+○ Free tier → GPT-3.5
+ 
+○ Paid subscription → GPT-4 (more advanced reasoning)
+ 
+3. Interface Options
+ 
+○ Web UI: Direct chat interface
+ 
+○ API Access: For integration with apps or automation
+ 
+■ Requires API key from OpenAI
+ 
+■ Supports prompt engineering with parameters like temperature, max_tokens, top_p, etc.
+ 
+4. Prompting Best Practices
+ 
+○ Be clear and specific.
+ 
+○ Provide context if necessary.
+ 
+○ Use step-by-step instructions for complex tasks.
+ 
+○ Experiment with temperature and max tokens for optimal results.
+ 
+Example Prompt Setup 
+Task: Summarize the following article in 3 sentences. 
+Temperature: 0.2 (to reduce randomness) 
+Max tokens: 150 
+Context: [Insert article text here]

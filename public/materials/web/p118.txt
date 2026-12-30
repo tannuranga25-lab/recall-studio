@@ -1,0 +1,164 @@
+12. ROUTING COMPONENTS AT A GLANCE 
+Component / Hook 
+Purpose 
+BrowserRouter 
+Enables routing 
+Routes 
+Contains route definitions 
+Route 
+Maps a URL path to a component 
+Link 
+Provides navigation between routes 
+useNavigate 
+Performs navigation through 
+JavaScript 
+ 
+13. HANDLING FORMS IN REACT 
+Forms are commonly used to collect information from users. 
+Examples include: 
+● Login forms 
+● Registration forms 
+● Search forms 
+● Contact forms 
+● Feedback forms 
+React provides a predictable way to manage form input using controlled components. 
+ 
+14. CONTROLLED COMPONENTS 
+14.1 Definition 
+A controlled component is a form element whose value is controlled by React state. 
+The input value is stored in state, and changes to the input update that state. 
+Example
+
+None
+None
+import { useState } from "react"; 
+ 
+function Login() { 
+    const [username, setUsername] = useState(""); 
+ 
+    return ( 
+        <input 
+            value={username} 
+            onChange={(event) => 
+                setUsername(event.target.value) 
+            } 
+        /> 
+    ); 
+} 
+How it works 
+User types 
+    ↓ 
+onChange event 
+    ↓ 
+setUsername() 
+    ↓ 
+State changes 
+    ↓ 
+Component renders 
+    ↓ 
+Input displays updated value 
+This makes the input behavior predictable because React state contains the current value. 
+ 
+15. MANAGING FORM STATE 
+A form may contain several fields.
+
+None
+Example 
+import { useState } from "react"; 
+ 
+function Registration() { 
+    const [name, setName] = useState(""); 
+    const [email, setEmail] = useState(""); 
+ 
+    return ( 
+        <form> 
+            <input 
+                value={name} 
+                onChange={(e) => setName(e.target.value)} 
+            /> 
+ 
+            <input 
+                value={email} 
+                onChange={(e) => setEmail(e.target.value)} 
+            /> 
+        </form> 
+    ); 
+} 
+Here: 
+● name stores the name. 
+● email stores the email. 
+● setName() updates the name. 
+● setEmail() updates the email. 
+ 
+16. HANDLING FORM SUBMISSION 
+The onSubmit event can be used to handle form submission. 
+Example
+
+None
+JavaScript
+function Login() { 
+    function handleSubmit(event) { 
+        event.preventDefault(); 
+ 
+        console.log("Form submitted"); 
+    } 
+ 
+    return ( 
+        <form onSubmit={handleSubmit}> 
+            <input type="text" /> 
+            <button type="submit"> 
+                Login 
+            </button> 
+        </form> 
+    ); 
+} 
+Why use preventDefault()? 
+Normally, submitting an HTML form can cause the browser to perform its default submission behavior. 
+event.preventDefault(); 
+prevents that default behavior so React can handle the form submission. 
+ 
+17. USER INPUT VALIDATION 
+17.1 Definition 
+Input validation is the process of checking whether data entered by a user satisfies the required 
+conditions before it is processed or submitted. 
+Examples: 
+● Name should not be empty. 
+● Email should have a valid format.
+
+None
+● Password should have a minimum length. 
+Example 
+import { useState } from "react"; 
+ 
+function Login() { 
+    const [email, setEmail] = useState(""); 
+    const [error, setError] = useState(""); 
+ 
+    function handleSubmit(event) { 
+        event.preventDefault(); 
+ 
+        if (email === "") { 
+            setError("Email is required"); 
+            return; 
+        } 
+ 
+        setError(""); 
+        console.log("Form submitted"); 
+    } 
+ 
+    return ( 
+        <form onSubmit={handleSubmit}> 
+            <input 
+                value={email} 
+                onChange={(e) => setEmail(e.target.value)} 
+            /> 
+ 
+            <button type="submit"> 
+                Submit 
+            </button> 
+ 
+            {error && <p>{error}</p>} 
+        </form> 
+    ); 
+} 
+Here, the error message is displayed when the user submits an empty email field.

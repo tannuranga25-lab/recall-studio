@@ -1,0 +1,120 @@
+3. Wi-Fi (Wireless LAN / WLAN) 
+● Definition: Wi-Fi is a form of LAN that uses wireless radio signals (instead of cables) to 
+connect devices. 
+● Characteristics: 
+○ Range typically 10–100 meters, depending on router power. 
+○ Uses IEEE 802.11 standards (e.g., Wi-Fi 4, 5, 6). 
+○ Provides flexibility for laptops, smartphones, IoT devices. 
+○ Access controlled by Wi-Fi password/encryption (WPA2/WPA3). 
+● Advantages: 
+○ No physical cables required. 
+○ Easy to expand and connect new devices. 
+○ Allows mobility within coverage area. 
+● Disadvantages: 
+○ Slower and less reliable than wired LAN. 
+○ More vulnerable to security threats (eavesdropping, hacking). 
+○ Performance affected by interference (walls, other signals). 
+Network Devices 
+Types of Network Devices 
+Functions of Network Devices 
+● Network devices help to send and receive data between different devices. 
+● Network devices allow devices to connect to the network efficiently and securely. 
+● Network devices improves network speed and manage data flow better.
+
+● It protects the network by controlling access and preventing threats. 
+● Expand the network range and solve signal problems. 
+Common Types of Networking Devices and Their Uses 
+Network devices work as a mediator between two devices for transmission of data, and thus play 
+a very important role in the functioning of a computer network. Below are some common 
+network devices used in modern networks: 
+Hub 
+A hub is a multiport repeater. A hub connects multiple wires coming from different branches, for 
+example, the connector in star topology which connects different stations. Hubs cannot filter 
+data, so data packets are sent to all connected devices.  In other words, the collision domain of all 
+hosts connected through Hub remains one.  Also, they do not have the intelligence to find out the 
+best path for data packets which leads to inefficiencies and wastage. 
+Types of Hub 
+● Active Hub: These are the hubs that have their power supply and can clean, boost, 
+and relay the signal along with the network. It serves both as a repeater as well as a 
+wiring center. These are used to extend the maximum distance between nodes. 
+● Passive Hub: These are the hubs that collect wiring from nodes and power supply 
+from the active hub. These hubs relay signals onto the network without cleaning and 
+boosting them and can't be used to extend the distance between nodes. 
+● Intelligent Hub: It works like an active hub and includes remote management 
+capabilities. They also provide flexible data rates to network devices. It also enables 
+an administrator to monitor the traffic passing through the hub and to configure each 
+port in the hub. 
+Switch 
+A switch is a multiport bridge with a buffer designed that can boost its efficiency(a large number 
+of ports imply less traffic) and performance. A switch is a data link layer device. The switch can 
+perform error checking before forwarding data, which makes it very efficient as it does not 
+forward packets that have errors and forward good packets selectively to the correct port only.  In 
+other words, the switch divides the collision domain of hosts, but the broadcast domain remains 
+the same. 
+Types of  Switch
+
+● Unmanaged Switches: These switches have a simple plug-and-play design and do 
+not offer advanced configuration options. They are suitable for small networks or for 
+use as an expansion to a larger network. 
+● Managed Switches: These switches offer advanced configuration options such as 
+VLANs, QoS, and link aggregation. They are suitable for larger, more complex 
+networks and allow for centralized management. 
+● Smart Switches: These switches have features similar to managed switches but are 
+typically easier to set up and manage. They are suitable for small- to medium-sized 
+networks. 
+● Layer 2 Switches: These switches operate at the Data Link layer of the OSI model 
+and are responsible for forwarding data between devices on the same network 
+segment. 
+● Layer 3 switches: These switches operate at the Network layer of the OSI model and 
+can route data between different network segments. They are more advanced than 
+Layer 2 switches and are often used in larger, more complex networks. 
+● PoE Switches: These switches have Power over Ethernet capabilities, which allows 
+them to supply power to network devices over the same cable that carries data. 
+Router 
+A router is a device like a switch that routes data packets based on their IP addresses. The router 
+is mainly a Network Layer device. Routers normally connect LANs and WANs and have a 
+dynamically updating routing table based on which they make decisions on routing the data 
+packets. The router divides the broadcast domains of hosts connected through it. 
+ 
+Internet Speed 
+● Definition: Internet speed is the rate at which data is transferred between a computer 
+and the Internet.
+ 
+● Measured in: 
+1. Bits per second (bps), usually shown as: 
+■ Kbps → Kilobits per second (1,000 bps). 
+■ Mbps → Megabits per second (1 million bps). 
+■ Gbps → Gigabits per second (1 billion bps). 
+● Two Components: 
+1. Download speed → how fast data is received from the Internet (e.g., streaming a 
+video).
+
+2. Upload speed → how fast data is sent to the Internet (e.g., sending an email, 
+video call). 
+Factors affecting Internet speed: 
+● Bandwidth of the connection (maximum capacity). 
+● Network congestion (how many users share the network). 
+● Distance from server. 
+● Hardware quality (router, cables, device). 
+● ISP limitations. 
+2. Internet Delay (Latency) 
+● Definition: Delay (or latency) is the time taken for data to travel from source to 
+destination across a network. 
+● Measured in: milliseconds (ms). 
+● Low latency = fast response, High latency = noticeable lag. 
+Types of Delay in Networks: 
+1. Propagation delay → time taken for signals to travel across the medium (depends on 
+distance & speed of signal). 
+2. Transmission delay → time taken to push all packet bits onto the link. 
+3. Processing delay → time routers/switches take to examine packet headers and make 
+forwarding decisions. 
+4. Queuing delay → time spent waiting in router/switch queues when the network is 
+congested. 
+3. Relationship Between Speed and Delay 
+● Speed (Bandwidth) = how much data can flow per second. 
+● Delay (Latency) = how long it takes for data to arrive. 
+● High speed does not always mean low delay. Example: 
+○ A 100 Mbps satellite connection may still have high delay (~600 ms) due to 
+distance to satellites. 
+● For real-time applications (video calls, gaming), low delay is more important than 
+high speed.

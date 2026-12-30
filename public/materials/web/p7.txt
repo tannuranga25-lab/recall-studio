@@ -1,0 +1,77 @@
+JavaScript
+test(); 
+message cannot normally be accessed outside the function. 
+4.4 Block Scope 
+A block is code surrounded by { }. 
+Variables declared using let and const are block-scoped. 
+if (true) { 
+    let x = 10; 
+    const y = 20; 
+    console.log(x); 
+    console.log(y); 
+} 
+x and y are available only inside that block. 
+ 
+ 
+ 
+ 
+4.5 var vs let vs const 
+Feature 
+var 
+let 
+const 
+ 
+Introduced 
+Older JavaScript 
+ES6 
+ES6 
+ 
+Reassignment 
+Yes 
+Yes 
+No 
+ 
+Redeclaration in same scope 
+Yes 
+No 
+No 
+ 
+Function scoped 
+Yes 
+No 
+No
+
+JavaScript
+JavaScript
+None
+JavaScript
+Block scoped 
+No 
+Yes 
+Yes 
+ 
+Must initialize immediately 
+No 
+No 
+Yes 
+ 
+ 
+ 
+4.6 Hoisting 
+Hoisting is JavaScript's behavior of processing declarations before executing the code in their current 
+scope. 
+var declarations are hoisted and initialized with undefined. 
+console.log(x); 
+var x = 10; 
+Conceptually, it behaves approximately like: 
+var x; 
+console.log(x); 
+x = 10; 
+Output: 
+undefined 
+let and const are also hoisted in terms of their bindings, but they cannot be accessed before their 
+declaration because they are in the Temporal Dead Zone (TDZ). 
+console.log(x); 
+let x = 10; 
+This results in a ReferenceError. 
+5. DATA TYPES IN JAVASCRIPT

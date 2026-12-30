@@ -1,0 +1,103 @@
+3.3 Use Case 
+● Website updates, file sharing.
+ 
+ 
+4. SMTP (Simple Mail Transfer Protocol) 
+4.1 Overview 
+● Protocol to send emails between servers.
+ 
+● Works over TCP port 25.
+ 
+4.2 Features 
+● Push protocol: pushes email to recipient’s server.
+ 
+● Often used with POP3/IMAP for retrieving emails.
+ 
+4.3 Use Case 
+● Email sending from clients or servers.
+ 
+ 
+5. POP3 (Post Office Protocol v3) & IMAP (Internet Message Access Protocol) 
+Protocol Port 
+Function 
+Features 
+POP3 
+110 
+Download emails from server Downloads and often deletes from server 
+IMAP 
+143 
+Access emails on server 
+Syncs mailboxes, keeps emails on server 
+ 
+Common Internet Services and Data Security Basics 
+1. Common Internet Services
+
+1.1 Websites 
+● Websites are collections of web pages accessible via the internet.
+ 
+● Protocols involved:
+ 
+1. HTTP (Hypertext Transfer Protocol): Sends web pages from server to client.
+ 
+2. HTTPS (HTTP Secure): Encrypts web traffic using TLS/SSL.
+ 
+● Components:
+ 
+1. Web server: Hosts website files (e.g., Apache, Nginx).
+ 
+2. Browser: Client that requests and displays web pages.
+ 
+3. Domain name: Human-readable address (e.g., google.com).
+ 
+● Process:
+ 
+1. User enters URL.
+ 
+2. Browser sends request to web server.
+ 
+3. Server responds with HTML, CSS, JavaScript.
+ 
+4. Browser renders the page.
+ 
+ 
+1.2 Email 
+● Email allows sending and receiving messages digitally.
+ 
+● Protocols:
+ 
+○ SMTP (Simple Mail Transfer Protocol): Sending emails.
+ 
+○ POP3 (Post Office Protocol 3): Download emails to client.
+
+○ IMAP (Internet Message Access Protocol): Access emails on server, sync 
+across devices.
+ 
+● Security:
+ 
+○ TLS/SSL encrypts email traffic.
+ 
+○ SPF, DKIM, DMARC help prevent spoofing and phishing.
+ 
+ 
+1.3 DNS (Domain Name System) 
+● Converts domain names to IP addresses for routing.
+ 
+● Structure:
+ 
+○ Root server → Top-level domains (TLD) → Authoritative domain server.
+ 
+● Protocols:
+ 
+○ UDP port 53 (queries)
+ 
+○ TCP port 53 (zone transfers)
+ 
+● Features:
+ 
+○ Caching for faster resolution.
+ 
+○ Distributed system prevents single points of failure.
+ 
+ 
+2. Basics of Keeping Data Safe 
+2.1 Firewalls

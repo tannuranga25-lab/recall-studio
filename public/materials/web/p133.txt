@@ -1,0 +1,136 @@
+Shell
+None
+Shell
+If the parent component renders again but the name prop remains the same, React can reuse the previous 
+result of the memoized component. 
+Important Point 
+React.memo does not mean that a component will never render again. It mainly helps skip rendering when its 
+props are unchanged. 
+ 
+31. BUILDING A REACT APPLICATION FOR 
+PRODUCTION 
+31.1 Development vs Production 
+During development, React applications are normally run using a development server. 
+Before deployment, the application should be built into optimized production files. 
+Build Command 
+For a Vite React project: 
+npm run build 
+This creates a production build, commonly in the: 
+dist 
+directory. 
+Previewing the Production Build 
+A Vite project can also provide a preview command: 
+npm run preview
+
+None
+This allows the production build to be tested locally before deployment. 
+ 
+32. DEPLOYING A REACT APPLICATION 
+32.1 What is Deployment? 
+Definition: Deployment is the process of making an application available to users through a server or hosting 
+platform. 
+A React application can be deployed using cloud hosting services such as: 
+● Vercel 
+● Netlify 
+ 
+33. DEPLOYMENT WITH VERCEL 
+Vercel is a cloud platform commonly used for deploying frontend applications. 
+A basic deployment process is: 
+React Project 
+      ↓ 
+Create Production Build 
+      ↓ 
+Connect Project to Vercel 
+      ↓ 
+Build and Deploy 
+      ↓ 
+Application Available Online 
+The project can be connected to a Git repository and deployed through the Vercel platform. 
+ 
+34. DEPLOYMENT WITH NETLIFY
+
+None
+None
+Netlify is another cloud platform that can be used to host frontend applications. 
+A basic deployment process is: 
+React Project 
+      ↓ 
+npm run build 
+      ↓ 
+Production files 
+      ↓ 
+Upload / Connect Repository 
+      ↓ 
+Netlify Deployment 
+      ↓ 
+Application Available Online 
+For a Vite project, the generated production files are commonly found in the dist directory. 
+ 
+35. BASIC REACT APPLICATION DEVELOPMENT 
+FLOW 
+The concepts covered in this unit can be viewed as one development process: 
+React Application 
+       | 
+       +── State Management 
+       |      | 
+       |      └── useContext 
+       | 
+       +── Routing 
+       |      | 
+       |      ├── BrowserRouter 
+       |      ├── Route 
+       |      ├── Link 
+       |      └── useNavigate
+
+| 
+       +── Forms 
+       |      | 
+       |      ├── Controlled Components 
+       |      └── Validation 
+       | 
+       +── API Integration 
+       |      | 
+       |      ├── fetch() 
+       |      ├── async/await 
+       |      ├── Loading 
+       |      └── Error 
+       | 
+       +── Styling 
+       |      | 
+       |      ├── CSS Modules 
+       |      └── Tailwind CSS 
+       | 
+       +── Optimization 
+       |      | 
+       |      └── React.memo 
+       | 
+       └── Deployment 
+              | 
+              ├── Production Build 
+              ├── Vercel 
+              └── Netlify 
+36. UNIT SUMMARY 
+● Prop drilling occurs when data is passed through multiple components using props even though 
+intermediate components do not need that data. 
+● useContext allows shared data to be accessed without passing it through every intermediate 
+component. 
+● Routing determines which UI should be displayed for a particular URL. 
+● React Router provides components and Hooks for client-side routing. 
+● BrowserRouter enables routing. 
+● Route connects a URL path with a component.
+
+● Link provides navigation between routes. 
+● useNavigate performs navigation programmatically. 
+● A controlled component is a form element whose value is controlled by React state. 
+● Form state can be managed using useState. 
+● onSubmit can be used to handle form submission. 
+● preventDefault() prevents the browser's default form submission behavior. 
+● Input validation checks whether user-provided data satisfies required conditions. 
+● The Fetch API is used to make HTTP requests. 
+● async/await makes asynchronous API code easier to read. 
+● Loading and error states provide feedback while an API request is running or fails. 
+● CSS Modules provide component-scoped CSS. 
+● Tailwind CSS provides utility classes for styling. 
+● React.memo can reduce unnecessary rendering when a component's props have not changed. 
+● npm run build creates a production build for a Vite React application. 
+● React applications can be deployed to cloud platforms such as Vercel and Netlify.
